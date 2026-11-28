@@ -1,26 +1,27 @@
 {
- "started": "2026-11-29T03:09:44",
+ "started": "2026-11-29T09:12:02",
  "dates": [
   "2026-11-29",
   "2026-11-30",
   "2026-12-01"
  ],
- "reason": "overnight harvest",
+ "reason": "retry: Traralgon Heavy 8 -> Soft 7; Traralgon scratched R1 #7, R3 #1/9, R4 #6, R5 #3/7, R6 #4/5/6/12/14, R7 #1/2/5/9/11/12, R8 #7/11; Warrnambool Soft 6 -> Soft 7; Warrnambool scra",
  "status": "ok",
  "acceptors": 775,
- "rider_share": 0.91,
+ "rider_share": 0.95,
  "extract_max_date": "2026-12-01",
  "card_source": "toprate",
- "extract": "2026-11-28T16:08:01+00:00",
- "finished": "2026-11-29T04:17:06",
+ "extract": "2026-11-28T21:24:26+00:00",
+ "finished": "2026-11-29T09:31:49",
  "going": {
-  "Warrnambool": "Soft 6",
-  "Traralgon": "Heavy 8",
-  "Newcastle": "Good 4",
-  "Grafton": "Soft 7",
-  "Hobart": "Soft 7"
+  "Warrnambool": "Soft 7",
+  "Traralgon": "Soft 7",
+  "Newcastle": "Soft 6",
+  "Sunshine Coast": "Soft 6",
+  "Hobart": "Soft 7",
+  "Grafton": "Soft 7"
  },
- "scratchings": 35,
+ "scratchings": 147,
  "dashboard": "toprate_week_v2_2026-11-29.html",
- "fingerprint": "ee42628d3e55"
+ "fingerprint": "14f03d56c7ad"
 }
