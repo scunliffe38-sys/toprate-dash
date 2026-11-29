@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:30:47.149Z",
+ "saved": "2026-11-29T07:30:55.033Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -725,6 +725,15 @@
    "sp": 13.65,
    "fair": 6.53,
    "rating": 71.7
+  },
+  "Sha Tin|11|ABSOLUTEHEART": {
+   "on": 1,
+   "t": 1795937452190,
+   "name": "Absolute Heart",
+   "tab": 1,
+   "sp": 3.9,
+   "fair": 2.4,
+   "rating": 74.3
   }
  }
 }
