@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T01:16:05.904Z",
+ "saved": "2026-11-29T01:16:09.564Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -91,6 +91,15 @@
    "sp": 9,
    "fair": 10.24,
    "rating": 80.8
+  },
+  "Warrnambool|4|LIGHTNINGEXPRESS": {
+   "on": 1,
+   "t": 1795914966510,
+   "name": "Lightning Express",
+   "tab": 5,
+   "sp": 14,
+   "fair": 13.04,
+   "rating": 80.05
   }
  }
 }
