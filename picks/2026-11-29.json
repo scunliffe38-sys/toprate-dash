@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T01:15:33.789Z",
+ "saved": "2026-11-29T01:15:41.136Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -19,6 +19,24 @@
    "sp": 7,
    "fair": 6.25,
    "rating": 72.48
+  },
+  "Warrnambool|2|VENETOSTREET": {
+   "on": 1,
+   "t": 1795914935532,
+   "name": "Veneto Street",
+   "tab": 10,
+   "sp": 7.5,
+   "fair": 9.17,
+   "rating": 71.3
+  },
+  "Warrnambool|2|BRAZENPANDA": {
+   "on": 1,
+   "t": 1795914937920,
+   "name": "Brazen Panda",
+   "tab": 8,
+   "sp": 4.4,
+   "fair": 10.16,
+   "rating": 70.97
   }
  }
 }
