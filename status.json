@@ -1,29 +1,23 @@
 {
- "started": "2026-11-29T15:34:02",
+ "started": "2026-11-30T03:09:47",
  "dates": [
-  "2026-11-29",
   "2026-11-30",
   "2026-12-01"
  ],
- "reason": "Newcastle scratched R4 #10",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 775,
- "rider_share": 0.95,
+ "acceptors": 304,
+ "rider_share": 0.84,
  "extract_max_date": "2026-12-01",
  "card_source": "toprate",
- "extract": "2026-11-28T21:24:26+00:00",
- "finished": "2026-11-29T15:51:21",
+ "extract": "2026-11-29T16:08:02+00:00",
+ "finished": "2026-11-30T04:02:51",
  "going": {
-  "Warrnambool": "Soft 6",
-  "Traralgon": "Heavy 8",
-  "Newcastle": "Soft 6",
-  "Sunshine Coast": "Soft 6",
-  "Bunbury": "Good 4",
-  "Hobart": "Good 4",
-  "Sha Tin": "Good",
-  "Grafton": "Soft 7"
+  "Kyneton": "Heavy 10",
+  "Sapphire Coast": "Soft 7",
+  "Tamworth": "Soft 7"
  },
- "scratchings": 154,
- "dashboard": "toprate_week_v2_2026-11-29.html",
- "fingerprint": "18b2dbe20034"
+ "scratchings": 65,
+ "dashboard": "toprate_week_v2_2026-11-30.html",
+ "fingerprint": "c66d515302ac"
 }
