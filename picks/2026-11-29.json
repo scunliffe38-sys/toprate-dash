@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:23:44.247Z",
+ "saved": "2026-11-29T03:26:18.655Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -262,6 +262,15 @@
    "sp": 7.5,
    "fair": 5.91,
    "rating": 80.12
+  },
+  "Warrnambool|6|SOUTHERNCRESCENT": {
+   "on": 1,
+   "t": 1795922775603,
+   "name": "Southern Crescent",
+   "tab": 1,
+   "sp": 6.5,
+   "fair": 5.39,
+   "rating": 86.02
   }
  }
 }
