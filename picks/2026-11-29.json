@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T06:09:33.615Z",
+ "saved": "2026-11-29T06:09:38.104Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -491,6 +491,24 @@
    "sp": 8.55,
    "fair": 7.66,
    "rating": 53.6
+  },
+  "Sha Tin|6|ALLAREMINE": {
+   "on": 1,
+   "t": 1795932573953,
+   "name": "All Are Mine",
+   "tab": 14,
+   "sp": 10.75,
+   "fair": 8.92,
+   "rating": 53.1
+  },
+  "Sha Tin|6|TYCOONEXPRESS": {
+   "on": 1,
+   "t": 1795932574803,
+   "name": "Tycoon Express",
+   "tab": 12,
+   "sp": 5.95,
+   "fair": 9.24,
+   "rating": 52.9
   }
  }
 }
