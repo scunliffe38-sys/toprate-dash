@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:28:50.317Z",
+ "saved": "2026-11-29T07:30:06.863Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -653,6 +653,15 @@
    "sp": 8.5,
    "fair": 8.08,
    "rating": 81.25
+  },
+  "Sha Tin|8|CENTRALBANK": {
+   "on": 1,
+   "t": 1795937404326,
+   "name": "Central Bank",
+   "tab": 11,
+   "sp": 4.95,
+   "fair": 3.94,
+   "rating": 75
   }
  }
 }
