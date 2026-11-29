@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:23:03.392Z",
+ "saved": "2026-11-29T03:23:08.507Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -208,6 +208,15 @@
    "sp": 31,
    "fair": 60.34,
    "rating": 86.41
+  },
+  "Traralgon|7|OCEANADREAM": {
+   "on": 1,
+   "t": 1795922585414,
+   "name": "Oceana Dream",
+   "tab": 8,
+   "sp": 2.4,
+   "fair": 2.97,
+   "rating": 96.74
   }
  }
 }
