@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:30:06.863Z",
+ "saved": "2026-11-29T07:30:10.946Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -662,6 +662,15 @@
    "sp": 4.95,
    "fair": 3.94,
    "rating": 75
+  },
+  "Sha Tin|8|PEJIBAYE": {
+   "on": 1,
+   "t": 1795937408075,
+   "name": "Pejibaye",
+   "tab": 6,
+   "sp": 3.55,
+   "fair": 4.77,
+   "rating": 74.3
   }
  }
 }
