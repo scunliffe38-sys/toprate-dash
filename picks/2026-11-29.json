@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:26:56.729Z",
+ "saved": "2026-11-29T03:27:03.456Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -311,6 +311,33 @@
    "sp": 5.5,
    "fair": 9.12,
    "rating": 84.33
+  },
+  "Warrnambool|7|GWENSGIRL": {
+   "on": 1,
+   "t": 1795922817103,
+   "name": "Gwen's Girl",
+   "tab": 13,
+   "sp": 3.6,
+   "fair": 5.47,
+   "rating": 87.19
+  },
+  "Warrnambool|7|KIDDYNAMITE": {
+   "on": 1,
+   "t": 1795922818768,
+   "name": "Kid Dynamite",
+   "tab": 5,
+   "sp": 5,
+   "fair": 5.48,
+   "rating": 87.17
+  },
+  "Warrnambool|7|WINTERY": {
+   "on": 1,
+   "t": 1795922820378,
+   "name": "Wintery",
+   "tab": 9,
+   "sp": 3.8,
+   "fair": 5.64,
+   "rating": 87.06
   }
  }
 }
