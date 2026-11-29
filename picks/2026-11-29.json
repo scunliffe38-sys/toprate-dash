@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T06:09:49.158Z",
+ "saved": "2026-11-29T07:25:24.368Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -536,6 +536,15 @@
    "sp": 12.3,
    "fair": 7.8,
    "rating": 89.6
+  },
+  "Bunbury|5|LUNAWILLDO": {
+   "on": 1,
+   "t": 1795937121827,
+   "name": "Luna Will Do",
+   "tab": 4,
+   "sp": 2.25,
+   "fair": 1.83,
+   "rating": 69.1
   }
  }
 }
