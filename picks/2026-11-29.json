@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:27:44.271Z",
+ "saved": "2026-11-29T06:09:02.194Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -392,6 +392,24 @@
    "sp": 5,
    "fair": 6.08,
    "rating": 83.79
+  },
+  "Sha Tin|4|TOPTALENT": {
+   "on": 1,
+   "t": 1795932537235,
+   "name": "Top Talent",
+   "tab": 9,
+   "sp": 9.1,
+   "fair": 4.33,
+   "rating": 57.5
+  },
+  "Sha Tin|4|GORGEOUSVICTORY": {
+   "on": 1,
+   "t": 1795932539020,
+   "name": "Gorgeous Victory",
+   "tab": 5,
+   "sp": 3.1,
+   "fair": 5.62,
+   "rating": 56.5
   }
  }
 }
