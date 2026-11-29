@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:27:20.212Z",
+ "saved": "2026-11-29T03:27:28.760Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -365,6 +365,15 @@
    "sp": 7,
    "fair": 10,
    "rating": 76.98
+  },
+  "Warrnambool|8|TEMPESTMOON": {
+   "on": 1,
+   "t": 1795922845549,
+   "name": "Tempest Moon",
+   "tab": 12,
+   "sp": 8,
+   "fair": 16.38,
+   "rating": 75.52
   }
  }
 }
