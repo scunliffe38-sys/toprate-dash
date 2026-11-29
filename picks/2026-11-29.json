@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T06:09:38.104Z",
+ "saved": "2026-11-29T06:09:43.553Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -509,6 +509,24 @@
    "sp": 5.95,
    "fair": 9.24,
    "rating": 52.9
+  },
+  "Sha Tin|7|PACKINGFIGHTER": {
+   "on": 1,
+   "t": 1795932579639,
+   "name": "Packing Fighter",
+   "tab": 5,
+   "sp": 1.75,
+   "fair": 2.44,
+   "rating": 93.8
+  },
+  "Sha Tin|7|BABYSAKURA": {
+   "on": 1,
+   "t": 1795932580394,
+   "name": "Baby Sakura",
+   "tab": 4,
+   "sp": 5.35,
+   "fair": 6.55,
+   "rating": 90.2
   }
  }
 }
