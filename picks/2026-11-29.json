@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:21:40.939Z",
+ "saved": "2026-11-29T03:22:19.765Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -145,6 +145,51 @@
    "sp": 13,
    "fair": 11.87,
    "rating": 75.23
+  },
+  "Traralgon|6|WINTERNIGHTS": {
+   "on": 1,
+   "t": 1795922536541,
+   "name": "Winter Nights",
+   "tab": 2,
+   "sp": 2.7,
+   "fair": 3.8,
+   "rating": 81.52
+  },
+  "Traralgon|6|RAZZOROSSO": {
+   "on": 1,
+   "t": 1795922536541,
+   "name": "Razzo Rosso",
+   "tab": 1,
+   "sp": 7,
+   "fair": 4.04,
+   "rating": 81.29
+  },
+  "Traralgon|6|RICKSCAFE": {
+   "on": 1,
+   "t": 1795922536541,
+   "name": "Rick's Cafe",
+   "tab": 3,
+   "sp": 4.8,
+   "fair": 9.18,
+   "rating": 78.51
+  },
+  "Traralgon|6|DUKEOFCLARENCE": {
+   "on": 1,
+   "t": 1795922536541,
+   "name": "Duke Of Clarence",
+   "tab": 7,
+   "sp": 6,
+   "fair": 9.7,
+   "rating": 78.35
+  },
+  "Traralgon|6|KINGOFSAVOY": {
+   "on": 1,
+   "t": 1795922536541,
+   "name": "King Of Savoy",
+   "tab": 9,
+   "sp": 71,
+   "fair": 90.81,
+   "rating": 70.82
   }
  }
 }
