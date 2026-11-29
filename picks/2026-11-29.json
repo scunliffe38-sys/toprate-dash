@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:27:28.760Z",
+ "saved": "2026-11-29T03:27:44.271Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -374,6 +374,24 @@
    "sp": 8,
    "fair": 16.38,
    "rating": 75.52
+  },
+  "Warrnambool|9|DANTOOINE": {
+   "on": 1,
+   "t": 1795922859787,
+   "name": "Dantooine",
+   "tab": 2,
+   "sp": 1.95,
+   "fair": 2.66,
+   "rating": 86.41
+  },
+  "Warrnambool|9|ASAL": {
+   "on": 1,
+   "t": 1795922861178,
+   "name": "Asal",
+   "tab": 11,
+   "sp": 5,
+   "fair": 6.08,
+   "rating": 83.79
   }
  }
 }
