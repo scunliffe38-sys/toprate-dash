@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:27:25.978Z",
+ "saved": "2026-11-29T07:27:37.979Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -581,6 +581,15 @@
    "sp": 2.6,
    "fair": 3.91,
    "rating": 77.75
+  },
+  "Bunbury|6|SPIRITOFNATTRASS": {
+   "on": 1,
+   "t": 1795937255146,
+   "name": "Spirit Of Nattrass",
+   "tab": 1,
+   "sp": 11,
+   "fair": 9.73,
+   "rating": 74.93
   }
  }
 }
