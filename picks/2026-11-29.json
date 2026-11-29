@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:27:45.796Z",
+ "saved": "2026-11-29T07:28:41.463Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -608,6 +608,24 @@
    "sp": 3.8,
    "fair": 5.53,
    "rating": 82.51
+  },
+  "Bunbury|8|RETURNOFTHEMACH": {
+   "on": 1,
+   "t": 1795937316551,
+   "name": "Return Of The Mach",
+   "tab": 5,
+   "sp": 3.1,
+   "fair": 3.51,
+   "rating": 84.36
+  },
+  "Bunbury|8|QUEDJINUP": {
+   "on": 1,
+   "t": 1795937318245,
+   "name": "Quedjinup",
+   "tab": 11,
+   "sp": 3,
+   "fair": 4.86,
+   "rating": 83.46
   }
  }
 }
