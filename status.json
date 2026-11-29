@@ -1,23 +1,23 @@
 {
- "started": "2026-11-30T03:09:47",
+ "started": "2026-11-30T08:25:17",
  "dates": [
   "2026-11-30",
   "2026-12-01"
  ],
- "reason": "overnight harvest",
+ "reason": "morning harvest",
  "status": "ok",
  "acceptors": 304,
- "rider_share": 0.84,
+ "rider_share": 1.0,
  "extract_max_date": "2026-12-01",
  "card_source": "toprate",
- "extract": "2026-11-29T16:08:02+00:00",
- "finished": "2026-11-30T04:02:51",
+ "extract": "2026-11-29T21:23:37+00:00",
+ "finished": "2026-11-30T09:19:47",
  "going": {
-  "Kyneton": "Heavy 10",
-  "Sapphire Coast": "Soft 7",
-  "Tamworth": "Soft 7"
+  "Kyneton": "Heavy 9",
+  "Tamworth": "Soft 6",
+  "Sapphire Coast": "Soft 7"
  },
- "scratchings": 65,
+ "scratchings": 113,
  "dashboard": "toprate_week_v2_2026-11-30.html",
- "fingerprint": "c66d515302ac"
+ "fingerprint": "41670d13a093"
 }
