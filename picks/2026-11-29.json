@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T06:09:23.061Z",
+ "saved": "2026-11-29T06:09:33.615Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -464,6 +464,33 @@
    "sp": 3.35,
    "fair": 5.82,
    "rating": 91.3
+  },
+  "Sha Tin|6|ABSOLUTEAWAKENED": {
+   "on": 1,
+   "t": 1795932566986,
+   "name": "Absolute Awakened",
+   "tab": 4,
+   "sp": 6.7,
+   "fair": 4.86,
+   "rating": 55.3
+  },
+  "Sha Tin|6|KINGMANREEF": {
+   "on": 1,
+   "t": 1795932569426,
+   "name": "Kingman Reef",
+   "tab": 6,
+   "sp": 2.6,
+   "fair": 7.18,
+   "rating": 53.9
+  },
+  "Sha Tin|6|CHIUCHOWGOLF": {
+   "on": 1,
+   "t": 1795932570459,
+   "name": "Chiu Chow Golf",
+   "tab": 3,
+   "sp": 8.55,
+   "fair": 7.66,
+   "rating": 53.6
   }
  }
 }
