@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T01:15:30.031Z",
+ "saved": "2026-11-29T01:15:33.789Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -10,6 +10,15 @@
    "sp": 2.8,
    "fair": 4.06,
    "rating": 73.81
+  },
+  "Warrnambool|2|NICCOTEIN": {
+   "on": 1,
+   "t": 1795914930578,
+   "name": "Niccotein",
+   "tab": 5,
+   "sp": 7,
+   "fair": 6.25,
+   "rating": 72.48
   }
  }
 }
