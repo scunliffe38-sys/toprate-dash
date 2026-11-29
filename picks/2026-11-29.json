@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T01:16:09.564Z",
+ "saved": "2026-11-29T01:16:16.656Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -100,6 +100,24 @@
    "sp": 14,
    "fair": 13.04,
    "rating": 80.05
+  },
+  "Warrnambool|5|ENDEANACE": {
+   "on": 1,
+   "t": 1795914971203,
+   "name": "Endean Ace",
+   "tab": 2,
+   "sp": 4.6,
+   "fair": 4.74,
+   "rating": 69.21
+  },
+  "Warrnambool|5|HAIIRO": {
+   "on": 1,
+   "t": 1795914973300,
+   "name": "Haiiro",
+   "tab": 1,
+   "sp": 4.4,
+   "fair": 5.39,
+   "rating": 68.78
   }
  }
 }
