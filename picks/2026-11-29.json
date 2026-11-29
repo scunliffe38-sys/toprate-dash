@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:31:00.355Z",
+ "saved": "2026-11-29T07:31:05.479Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -752,6 +752,15 @@
    "sp": 7.45,
    "fair": 13,
    "rating": 68.1
+  },
+  "Sha Tin|11|REGENERATION": {
+   "on": 1,
+   "t": 1795937462539,
+   "name": "Regeneration",
+   "tab": 2,
+   "sp": 5.15,
+   "fair": 13.54,
+   "rating": 68
   }
  }
 }
