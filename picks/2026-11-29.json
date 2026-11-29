@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:30:55.033Z",
+ "saved": "2026-11-29T07:31:00.355Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -734,6 +734,24 @@
    "sp": 3.9,
    "fair": 2.4,
    "rating": 74.3
+  },
+  "Sha Tin|11|ACEEAGLE": {
+   "on": 1,
+   "t": 1795937455106,
+   "name": "Ace Eagle",
+   "tab": 12,
+   "sp": 5.8,
+   "fair": 9.26,
+   "rating": 69.4
+  },
+  "Sha Tin|11|YOUNGARCHER": {
+   "on": 1,
+   "t": 1795937457307,
+   "name": "Young Archer",
+   "tab": 4,
+   "sp": 7.45,
+   "fair": 13,
+   "rating": 68.1
   }
  }
 }
