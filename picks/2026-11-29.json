@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:26:24.465Z",
+ "saved": "2026-11-29T03:26:29.213Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -280,6 +280,15 @@
    "sp": 5.5,
    "fair": 5.7,
    "rating": 85.88
+  },
+  "Warrnambool|6|CRICKWOOD": {
+   "on": 1,
+   "t": 1795922786017,
+   "name": "Crickwood",
+   "tab": 11,
+   "sp": 5.5,
+   "fair": 8.44,
+   "rating": 84.59
   }
  }
 }
