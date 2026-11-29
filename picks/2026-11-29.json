@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:22:19.765Z",
+ "saved": "2026-11-29T03:22:26.317Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -190,6 +190,15 @@
    "sp": 71,
    "fair": 90.81,
    "rating": 70.82
+  },
+  "Traralgon|6|GREATPROSPERITY": {
+   "on": 1,
+   "t": 1795922543263,
+   "name": "Great Prosperity",
+   "tab": 8,
+   "sp": 4.8,
+   "fair": 6.53,
+   "rating": 79.65
   }
  }
 }
