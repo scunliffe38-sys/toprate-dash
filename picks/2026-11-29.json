@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:25:24.368Z",
+ "saved": "2026-11-29T07:25:33.028Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -545,6 +545,15 @@
    "sp": 2.25,
    "fair": 1.83,
    "rating": 69.1
+  },
+  "Bunbury|5|GOLDENDIVA": {
+   "on": 1,
+   "t": 1795937130176,
+   "name": "Golden Diva",
+   "tab": 8,
+   "sp": 2.8,
+   "fair": 5.72,
+   "rating": 65.76
   }
  }
 }
