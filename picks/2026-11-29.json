@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:27:37.979Z",
+ "saved": "2026-11-29T07:27:45.796Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -590,6 +590,24 @@
    "sp": 11,
    "fair": 9.73,
    "rating": 74.93
+  },
+  "Bunbury|7|NOAHQUINTILLY": {
+   "on": 1,
+   "t": 1795937262077,
+   "name": "Noahquintilly",
+   "tab": 2,
+   "sp": 2.7,
+   "fair": 5.12,
+   "rating": 82.71
+  },
+  "Bunbury|7|ENCROACHING": {
+   "on": 1,
+   "t": 1795937262908,
+   "name": "Encroaching",
+   "tab": 11,
+   "sp": 3.8,
+   "fair": 5.53,
+   "rating": 82.51
   }
  }
 }
