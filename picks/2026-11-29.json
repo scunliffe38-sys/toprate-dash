@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:27:03.456Z",
+ "saved": "2026-11-29T03:27:10.366Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -338,6 +338,24 @@
    "sp": 3.8,
    "fair": 5.64,
    "rating": 87.06
+  },
+  "Warrnambool|8|THECUNNINGFOX": {
+   "on": 1,
+   "t": 1795922825839,
+   "name": "The Cunning Fox",
+   "tab": 13,
+   "sp": 3.4,
+   "fair": 3.19,
+   "rating": 80.35
+  },
+  "Warrnambool|8|LEGENDBEAST": {
+   "on": 1,
+   "t": 1795922827184,
+   "name": "Legend Beast",
+   "tab": 6,
+   "sp": 5,
+   "fair": 6.16,
+   "rating": 78.48
   }
  }
 }
