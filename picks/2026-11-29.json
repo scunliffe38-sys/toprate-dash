@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:22:26.317Z",
+ "saved": "2026-11-29T03:23:03.392Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -199,6 +199,15 @@
    "sp": 4.8,
    "fair": 6.53,
    "rating": 79.65
+  },
+  "Traralgon|7|REDONRED": {
+   "on": 1,
+   "t": 1795922580028,
+   "name": "Red On Red",
+   "tab": 13,
+   "sp": 31,
+   "fair": 60.34,
+   "rating": 86.41
   }
  }
 }
