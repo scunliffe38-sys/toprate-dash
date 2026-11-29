@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:26:41.222Z",
+ "saved": "2026-11-29T03:26:56.729Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -291,13 +291,8 @@
    "rating": 84.59
   },
   "Warrnambool|6|TENNESSEESONG": {
-   "on": 1,
-   "t": 1795922791603,
-   "name": "Tennessee Song",
-   "tab": 12,
-   "sp": 8.5,
-   "fair": 8.55,
-   "rating": 84.53
+   "on": 0,
+   "t": 1795922813566
   },
   "Warrnambool|6|NEZIHA": {
    "on": 1,
@@ -307,6 +302,15 @@
    "sp": 5.5,
    "fair": 9.62,
    "rating": 84.16
+  },
+  "Warrnambool|6|ROYALSWAY": {
+   "on": 1,
+   "t": 1795922812488,
+   "name": "Royal Sway",
+   "tab": 3,
+   "sp": 5.5,
+   "fair": 9.12,
+   "rating": 84.33
   }
  }
 }
