@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:30:42.387Z",
+ "saved": "2026-11-29T07:30:47.149Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -716,6 +716,15 @@
    "sp": 6.4,
    "fair": 9.33,
    "rating": 70.4
+  },
+  "Sha Tin|10|STORMMIRROR": {
+   "on": 1,
+   "t": 1795937444290,
+   "name": "Storm Mirror",
+   "tab": 5,
+   "sp": 13.65,
+   "fair": 6.53,
+   "rating": 71.7
   }
  }
 }
