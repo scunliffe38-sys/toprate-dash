@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:30:10.946Z",
+ "saved": "2026-11-29T07:30:19.500Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -670,6 +670,15 @@
    "tab": 6,
    "sp": 3.55,
    "fair": 4.77,
+   "rating": 74.3
+  },
+  "Sha Tin|9|FITFORBEAUTY": {
+   "on": 1,
+   "t": 1795937416575,
+   "name": "Fit For Beauty",
+   "tab": 6,
+   "sp": 3.5,
+   "fair": 2.61,
    "rating": 74.3
   }
  }
