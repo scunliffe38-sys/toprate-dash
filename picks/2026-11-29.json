@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:23:37.283Z",
+ "saved": "2026-11-29T03:23:44.247Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -253,6 +253,15 @@
    "sp": 2.4,
    "fair": 4.7,
    "rating": 80.88
+  },
+  "Traralgon|8|DOCSNIPPER": {
+   "on": 1,
+   "t": 1795922621086,
+   "name": "Doc's Nipper",
+   "tab": 9,
+   "sp": 7.5,
+   "fair": 5.91,
+   "rating": 80.12
   }
  }
 }
