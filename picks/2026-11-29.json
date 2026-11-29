@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T01:15:41.136Z",
+ "saved": "2026-11-29T01:15:44.976Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -37,6 +37,15 @@
    "sp": 4.4,
    "fair": 10.16,
    "rating": 70.97
+  },
+  "Warrnambool|3|JUSTMYLOT": {
+   "on": 1,
+   "t": 1795914941740,
+   "name": "Just My Lot",
+   "tab": 10,
+   "sp": 3.8,
+   "fair": 2.76,
+   "rating": 83.94
   }
  }
 }
