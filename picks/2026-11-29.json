@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T01:16:00.496Z",
+ "saved": "2026-11-29T01:16:05.904Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -73,6 +73,24 @@
    "sp": 8,
    "fair": 6.85,
    "rating": 82.02
+  },
+  "Warrnambool|4|MYROSALIE": {
+   "on": 1,
+   "t": 1795914961895,
+   "name": "My Rosalie",
+   "tab": 14,
+   "sp": 3.8,
+   "fair": 11.42,
+   "rating": 80.49
+  },
+  "Warrnambool|4|MYUNCLEDIDIT": {
+   "on": 1,
+   "t": 1795914962703,
+   "name": "My Uncle Did It",
+   "tab": 10,
+   "sp": 9,
+   "fair": 10.24,
+   "rating": 80.8
   }
  }
 }
