@@ -1,18 +1,18 @@
 {
- "started": "2026-11-29T13:01:21",
+ "started": "2026-11-29T13:19:01",
  "dates": [
   "2026-11-29",
   "2026-11-30",
   "2026-12-01"
  ],
- "reason": "Traralgon Soft 7 -> Heavy 8",
+ "reason": "Traralgon scratched R7 #15",
  "status": "ok",
  "acceptors": 775,
  "rider_share": 0.95,
  "extract_max_date": "2026-12-01",
  "card_source": "toprate",
  "extract": "2026-11-28T21:24:26+00:00",
- "finished": "2026-11-29T13:18:43",
+ "finished": "2026-11-29T13:36:17",
  "going": {
   "Warrnambool": "Soft 7",
   "Traralgon": "Heavy 8",
@@ -25,5 +25,5 @@
  },
  "scratchings": 152,
  "dashboard": "toprate_week_v2_2026-11-29.html",
- "fingerprint": "f4c73d18ff43"
+ "fingerprint": "652add006948"
 }
