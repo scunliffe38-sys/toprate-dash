@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:26:34.833Z",
+ "saved": "2026-11-29T03:26:41.222Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -298,6 +298,15 @@
    "sp": 8.5,
    "fair": 8.55,
    "rating": 84.53
+  },
+  "Warrnambool|6|NEZIHA": {
+   "on": 1,
+   "t": 1795922798095,
+   "name": "Neziha",
+   "tab": 6,
+   "sp": 5.5,
+   "fair": 9.62,
+   "rating": 84.16
   }
  }
 }
