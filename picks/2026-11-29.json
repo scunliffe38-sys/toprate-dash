@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:23:33.288Z",
+ "saved": "2026-11-29T03:23:37.283Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -244,6 +244,15 @@
    "sp": 7.5,
    "fair": 3.57,
    "rating": 81.85
+  },
+  "Traralgon|8|DIRTYDIANA": {
+   "on": 1,
+   "t": 1795922614126,
+   "name": "Dirty Diana",
+   "tab": 8,
+   "sp": 2.4,
+   "fair": 4.7,
+   "rating": 80.88
   }
  }
 }
