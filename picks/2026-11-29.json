@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:30:32.107Z",
+ "saved": "2026-11-29T07:30:42.387Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -698,6 +698,24 @@
    "sp": 21.55,
    "fair": 12.24,
    "rating": 68.6
+  },
+  "Sha Tin|10|SUPERBSPIRIT": {
+   "on": 1,
+   "t": 1795937439527,
+   "name": "Superb Spirit",
+   "tab": 6,
+   "sp": 2.45,
+   "fair": 3.56,
+   "rating": 73.9
+  },
+  "Sha Tin|10|HAPPYINDEX": {
+   "on": 1,
+   "t": 1795937442156,
+   "name": "Happy Index",
+   "tab": 1,
+   "sp": 6.4,
+   "fair": 9.33,
+   "rating": 70.4
   }
  }
 }
