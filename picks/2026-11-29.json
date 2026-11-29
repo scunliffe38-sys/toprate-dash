@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:23:27.557Z",
+ "saved": "2026-11-29T03:23:33.288Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -235,6 +235,15 @@
    "sp": 5,
    "fair": 7.1,
    "rating": 93.67
+  },
+  "Traralgon|8|THESHERIFF": {
+   "on": 1,
+   "t": 1795922609970,
+   "name": "The Sheriff",
+   "tab": 4,
+   "sp": 7.5,
+   "fair": 3.57,
+   "rating": 81.85
   }
  }
 }
