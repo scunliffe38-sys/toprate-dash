@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T01:16:16.656Z",
+ "saved": "2026-11-29T03:21:40.939Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -118,6 +118,33 @@
    "sp": 4.4,
    "fair": 5.39,
    "rating": 68.78
+  },
+  "Traralgon|5|VEINSWITHINROCK": {
+   "on": 1,
+   "t": 1795922497751,
+   "name": "Veins Within Rock",
+   "tab": 2,
+   "sp": 2.3,
+   "fair": 2.56,
+   "rating": 80.41
+  },
+  "Traralgon|5|FINANCESHOGUN": {
+   "on": 1,
+   "t": 1795922497751,
+   "name": "Finance Shogun",
+   "tab": 4,
+   "sp": 2.6,
+   "fair": 3.81,
+   "rating": 79.02
+  },
+  "Traralgon|5|CUDMORESTREET": {
+   "on": 1,
+   "t": 1795922497751,
+   "name": "Cudmore Street",
+   "tab": 5,
+   "sp": 13,
+   "fair": 11.87,
+   "rating": 75.23
   }
  }
 }
