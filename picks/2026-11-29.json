@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T01:15:44.976Z",
+ "saved": "2026-11-29T01:16:00.496Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -46,6 +46,33 @@
    "sp": 3.8,
    "fair": 2.76,
    "rating": 83.94
+  },
+  "Warrnambool|4|COLOUROURWORLD": {
+   "on": 1,
+   "t": 1795914955805,
+   "name": "Colour Our World",
+   "tab": 8,
+   "sp": 4,
+   "fair": 4.84,
+   "rating": 83.07
+  },
+  "Warrnambool|4|CUTEGIRL": {
+   "on": 1,
+   "t": 1795914957191,
+   "name": "Cute Girl",
+   "tab": 6,
+   "sp": 6,
+   "fair": 5.2,
+   "rating": 82.91
+  },
+  "Warrnambool|4|ELJAMES": {
+   "on": 1,
+   "t": 1795914959917,
+   "name": "El James",
+   "tab": 1,
+   "sp": 8,
+   "fair": 6.85,
+   "rating": 82.02
   }
  }
 }
