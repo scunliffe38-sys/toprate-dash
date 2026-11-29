@@ -1,29 +1,29 @@
 {
- "started": "2026-11-29T13:54:25",
+ "started": "2026-11-29T14:39:25",
  "dates": [
   "2026-11-29",
   "2026-11-30",
   "2026-12-01"
  ],
- "reason": "Hobart scratched R4 #5",
+ "reason": "Hobart Soft 6 -> Good 4",
  "status": "ok",
  "acceptors": 775,
  "rider_share": 0.95,
  "extract_max_date": "2026-12-01",
  "card_source": "toprate",
  "extract": "2026-11-28T21:24:26+00:00",
- "finished": "2026-11-29T14:11:12",
+ "finished": "2026-11-29T14:56:50",
  "going": {
   "Warrnambool": "Soft 7",
   "Traralgon": "Heavy 8",
   "Newcastle": "Soft 6",
   "Sunshine Coast": "Soft 6",
   "Bunbury": "Good 4",
-  "Hobart": "Soft 6",
+  "Hobart": "Good 4",
   "Sha Tin": "Good",
   "Grafton": "Soft 7"
  },
  "scratchings": 153,
  "dashboard": "toprate_week_v2_2026-11-29.html",
- "fingerprint": "0fd9c768ce3b"
+ "fingerprint": "679fbd1d565b"
 }
