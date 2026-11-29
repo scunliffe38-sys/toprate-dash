@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T03:27:10.366Z",
+ "saved": "2026-11-29T03:27:20.212Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -356,6 +356,15 @@
    "sp": 5,
    "fair": 6.16,
    "rating": 78.48
+  },
+  "Warrnambool|8|THREEREELROSES": {
+   "on": 1,
+   "t": 1795922836701,
+   "name": "Three Reel Roses",
+   "tab": 14,
+   "sp": 7,
+   "fair": 10,
+   "rating": 76.98
   }
  }
 }
