@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:25:33.028Z",
+ "saved": "2026-11-29T07:27:25.978Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -554,6 +554,33 @@
    "sp": 2.8,
    "fair": 5.72,
    "rating": 65.76
+  },
+  "Bunbury|6|SHESCAPITANA": {
+   "on": 1,
+   "t": 1795937240846,
+   "name": "She's Capitana",
+   "tab": 4,
+   "sp": 4.8,
+   "fair": 4.94,
+   "rating": 77.02
+  },
+  "Bunbury|6|ROLLINGCOMMANDER": {
+   "on": 1,
+   "t": 1795937241681,
+   "name": "Rolling Commander",
+   "tab": 3,
+   "sp": 2.7,
+   "fair": 4.31,
+   "rating": 77.59
+  },
+  "Bunbury|6|CAPALLGASTA": {
+   "on": 1,
+   "t": 1795937242679,
+   "name": "Capall Gasta",
+   "tab": 2,
+   "sp": 2.6,
+   "fair": 3.91,
+   "rating": 77.75
   }
  }
 }
