@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "saved": "2026-11-29T07:28:41.463Z",
+ "saved": "2026-11-29T07:28:50.317Z",
  "picks": {
   "Warrnambool|2|AMBERSMILE": {
    "on": 1,
@@ -626,6 +626,33 @@
    "sp": 3,
    "fair": 4.86,
    "rating": 83.46
+  },
+  "Bunbury|7|SUMMERSLEGACY": {
+   "on": 1,
+   "t": 1795937324744,
+   "name": "Summer's Legacy",
+   "tab": 4,
+   "sp": 9,
+   "fair": 7.81,
+   "rating": 81.33
+  },
+  "Bunbury|7|CENTREBOND": {
+   "on": 1,
+   "t": 1795937326684,
+   "name": "Centre Bond",
+   "tab": 5,
+   "sp": 8.5,
+   "fair": 7.95,
+   "rating": 81.29
+  },
+  "Bunbury|7|RORYSREVENGE": {
+   "on": 1,
+   "t": 1795937327477,
+   "name": "Rory's Revenge",
+   "tab": 3,
+   "sp": 8.5,
+   "fair": 8.08,
+   "rating": 81.25
   }
  }
 }
