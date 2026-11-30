@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "saved": "2026-11-30T00:48:15.167Z",
+ "saved": "2026-11-30T00:48:20.309Z",
  "picks": {
   "Kyneton|2|SILVERTSAR": {
    "on": 1,
@@ -55,6 +55,24 @@
    "sp": 4,
    "fair": 6.29,
    "rating": 71.29
+  },
+  "Kyneton|4|TETANIWHA": {
+   "on": 1,
+   "t": 1795999696235,
+   "name": "Te Taniwha",
+   "tab": 6,
+   "sp": 4.4,
+   "fair": 9.22,
+   "rating": 69.97
+  },
+  "Kyneton|4|POORLITTLERICHKID": {
+   "on": 1,
+   "t": 1795999697094,
+   "name": "Poorlittlerichkid",
+   "tab": 4,
+   "sp": 6,
+   "fair": 14.06,
+   "rating": 68.53
   }
  }
 }
