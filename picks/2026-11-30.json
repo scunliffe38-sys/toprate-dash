@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "saved": "2026-11-30T00:48:06.859Z",
+ "saved": "2026-11-30T00:48:15.167Z",
  "picks": {
   "Kyneton|2|SILVERTSAR": {
    "on": 1,
@@ -28,6 +28,33 @@
    "sp": 1.85,
    "fair": 2.15,
    "rating": 72.61
+  },
+  "Kyneton|4|FIORENTECHARM": {
+   "on": 1,
+   "t": 1795999688065,
+   "name": "Fiorente Charm",
+   "tab": 8,
+   "sp": 3.1,
+   "fair": 3.1,
+   "rating": 73.76
+  },
+  "Kyneton|4|ALMORINA": {
+   "on": 1,
+   "t": 1795999690277,
+   "name": "Almorina",
+   "tab": 10,
+   "sp": 6,
+   "fair": 5.56,
+   "rating": 71.71
+  },
+  "Kyneton|4|PRESTIGEBLACKJACK": {
+   "on": 1,
+   "t": 1795999691514,
+   "name": "Prestige Blackjack",
+   "tab": 9,
+   "sp": 4,
+   "fair": 6.29,
+   "rating": 71.29
   }
  }
 }
