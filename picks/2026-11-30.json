@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "saved": "2026-11-30T04:24:32.363Z",
+ "saved": "2026-11-30T04:24:38.296Z",
  "picks": {
   "Kyneton|2|SILVERTSAR": {
    "on": 1,
@@ -163,6 +163,33 @@
    "sp": 3.5,
    "fair": 7.27,
    "rating": 75.4
+  },
+  "Kyneton|7|JEWELBAY": {
+   "on": 1,
+   "t": 1796012672399,
+   "name": "Jewel Bay",
+   "tab": 2,
+   "sp": 9.5,
+   "fair": 9.65,
+   "rating": 74.43
+  },
+  "Kyneton|7|SWYCHO": {
+   "on": 1,
+   "t": 1796012673754,
+   "name": "Swycho",
+   "tab": 11,
+   "sp": 6,
+   "fair": 9.98,
+   "rating": 74.31
+  },
+  "Kyneton|7|TIGERFOX": {
+   "on": 1,
+   "t": 1796012675475,
+   "name": "Tiger Fox",
+   "tab": 7,
+   "sp": 8,
+   "fair": 13.56,
+   "rating": 73.24
   }
  }
 }
