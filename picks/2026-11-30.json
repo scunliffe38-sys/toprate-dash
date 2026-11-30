@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "saved": "2026-11-30T04:24:28.457Z",
+ "saved": "2026-11-30T04:24:32.363Z",
  "picks": {
   "Kyneton|2|SILVERTSAR": {
    "on": 1,
@@ -154,6 +154,15 @@
    "sp": 7,
    "fair": 6.09,
    "rating": 76.05
+  },
+  "Kyneton|7|INTOYOU": {
+   "on": 1,
+   "t": 1796012669532,
+   "name": "Into You",
+   "tab": 5,
+   "sp": 3.5,
+   "fair": 7.27,
+   "rating": 75.4
   }
  }
 }
