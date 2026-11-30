@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "saved": "2026-11-30T04:24:38.296Z",
+ "saved": "2026-11-30T04:24:41.669Z",
  "picks": {
   "Kyneton|2|SILVERTSAR": {
    "on": 1,
@@ -190,6 +190,24 @@
    "sp": 8,
    "fair": 13.56,
    "rating": 73.24
+  },
+  "Kyneton|8|OLATUNDE": {
+   "on": 1,
+   "t": 1796012678866,
+   "name": "Olatunde",
+   "tab": 1,
+   "sp": 3.4,
+   "fair": 3.12,
+   "rating": 78.52
+  },
+  "Kyneton|8|COLTFORTYFIVE": {
+   "on": 1,
+   "t": 1796012681507,
+   "name": "Colt Forty Five",
+   "tab": 2,
+   "sp": 3,
+   "fair": 3.98,
+   "rating": 77.68
   }
  }
 }
