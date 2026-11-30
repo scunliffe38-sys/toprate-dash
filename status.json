@@ -1,23 +1,23 @@
 {
- "started": "2026-11-30T12:04:18",
+ "started": "2026-11-30T14:35:21",
  "dates": [
   "2026-11-30",
   "2026-12-01"
  ],
- "reason": "Sapphire Coast Soft 7 -> Soft 6",
+ "reason": "Tamworth Soft 6 -> Soft 5",
  "status": "ok",
  "acceptors": 304,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-01",
  "card_source": "toprate",
  "extract": "2026-11-29T21:23:37+00:00",
- "finished": "2026-11-30T12:20:35",
+ "finished": "2026-11-30T14:51:23",
  "going": {
   "Kyneton": "Heavy 9",
-  "Tamworth": "Soft 6",
+  "Tamworth": "Soft 5",
   "Sapphire Coast": "Soft 6"
  },
  "scratchings": 113,
  "dashboard": "toprate_week_v2_2026-11-30.html",
- "fingerprint": "07f1b5afe612"
+ "fingerprint": "18662178680b"
 }
