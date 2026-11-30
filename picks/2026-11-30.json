@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "saved": "2026-11-30T04:24:57.819Z",
+ "saved": "2026-11-30T04:25:04.021Z",
  "picks": {
   "Kyneton|2|SILVERTSAR": {
    "on": 1,
@@ -253,6 +253,24 @@
    "sp": 7,
    "fair": 4.74,
    "rating": 79.55
+  },
+  "Kyneton|10|SOJU": {
+   "on": 1,
+   "t": 1796012699050,
+   "name": "Soju",
+   "tab": 11,
+   "sp": 4.6,
+   "fair": 5.39,
+   "rating": 79.08
+  },
+  "Kyneton|10|JACKIESMAID": {
+   "on": 1,
+   "t": 1796012701211,
+   "name": "Jackie's Maid",
+   "tab": 9,
+   "sp": 3.4,
+   "fair": 6.24,
+   "rating": 78.58
   }
  }
 }
