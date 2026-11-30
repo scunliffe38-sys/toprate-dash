@@ -1,23 +1,23 @@
 {
- "started": "2026-11-30T15:30:24",
+ "started": "2026-12-01T03:09:55",
  "dates": [
-  "2026-11-30",
   "2026-12-01"
  ],
- "reason": "Kyneton scratched R7 #11",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 304,
- "rider_share": 1.0,
+ "acceptors": 380,
+ "rider_share": 0.84,
  "extract_max_date": "2026-12-01",
  "card_source": "toprate",
- "extract": "2026-11-29T21:23:37+00:00",
- "finished": "2026-11-30T15:46:08",
+ "extract": "2026-11-30T16:08:05+00:00",
+ "finished": "2026-12-01T03:47:58",
  "going": {
-  "Kyneton": "Heavy 8",
-  "Tamworth": "Soft 5",
-  "Sapphire Coast": "Soft 5"
+  "Bendigo": "Soft 7",
+  "Taree": "Soft 6",
+  "Narromine": "Soft 6",
+  "Mackay": "Soft 6"
  },
- "scratchings": 114,
- "dashboard": "toprate_week_v2_2026-11-30.html",
- "fingerprint": "4e8a001cea8a"
+ "scratchings": 70,
+ "dashboard": "toprate_week_v2_2026-12-01.html",
+ "fingerprint": "a91ccbf06c82"
 }
