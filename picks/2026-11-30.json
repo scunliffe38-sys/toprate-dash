@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "saved": "2026-11-30T00:49:02.372Z",
+ "saved": "2026-11-30T00:49:05.736Z",
  "picks": {
   "Kyneton|2|SILVERTSAR": {
    "on": 1,
@@ -118,6 +118,15 @@
    "sp": 2.25,
    "fair": 2.98,
    "rating": 75.85
+  },
+  "Kyneton|6|LATEHARVEST": {
+   "on": 1,
+   "t": 1795999742484,
+   "name": "Late Harvest",
+   "tab": 5,
+   "sp": 4.8,
+   "fair": 4.34,
+   "rating": 74.59
   }
  }
 }
