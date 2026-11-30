@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "saved": "2026-11-30T00:49:10.215Z",
+ "saved": "2026-11-30T04:24:28.457Z",
  "picks": {
   "Kyneton|2|SILVERTSAR": {
    "on": 1,
@@ -136,6 +136,24 @@
    "sp": 6,
    "fair": 6.95,
    "rating": 72.92
+  },
+  "Kyneton|7|MODELGIGI": {
+   "on": 1,
+   "t": 1796012663995,
+   "name": "Model Gigi",
+   "tab": 9,
+   "sp": 3.7,
+   "fair": 3.29,
+   "rating": 78.2
+  },
+  "Kyneton|7|ACCUSER": {
+   "on": 1,
+   "t": 1796012665868,
+   "name": "Accuser",
+   "tab": 1,
+   "sp": 7,
+   "fair": 6.09,
+   "rating": 76.05
   }
  }
 }
