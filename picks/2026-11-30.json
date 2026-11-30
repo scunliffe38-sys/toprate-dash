@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "saved": "2026-11-30T00:48:24.291Z",
+ "saved": "2026-11-30T00:48:29.410Z",
  "picks": {
   "Kyneton|2|SILVERTSAR": {
    "on": 1,
@@ -82,6 +82,15 @@
    "sp": 2.7,
    "fair": 2.94,
    "rating": 79.57
+  },
+  "Kyneton|5|CASHEMCOWBOY": {
+   "on": 1,
+   "t": 1795999706218,
+   "name": "Cashemcowboy",
+   "tab": 2,
+   "sp": 6,
+   "fair": 5.12,
+   "rating": 77.69
   }
  }
 }
