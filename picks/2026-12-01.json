@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "saved": "2026-12-01T01:59:03.024Z",
+ "saved": "2026-12-01T01:59:09.346Z",
  "picks": {
   "Bendigo|1|VICTORIOUSDREAM": {
    "on": 1,
@@ -64,6 +64,15 @@
    "sp": 3,
    "fair": 6.43,
    "rating": 68.04
+  },
+  "Bendigo|4|MISTRESSOFMAYFAIR": {
+   "on": 1,
+   "t": 1796090347387,
+   "name": "Mistressof Mayfair",
+   "tab": 14,
+   "sp": 2.1,
+   "fair": 3.97,
+   "rating": 75.05
   }
  }
 }
