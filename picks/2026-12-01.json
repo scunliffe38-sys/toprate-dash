@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "saved": "2026-12-01T01:58:54.130Z",
+ "saved": "2026-12-01T01:59:03.024Z",
  "picks": {
   "Bendigo|1|VICTORIOUSDREAM": {
    "on": 1,
@@ -55,6 +55,15 @@
    "sp": 1.95,
    "fair": 2.48,
    "rating": 71.78
+  },
+  "Bendigo|3|BIGBOYBOWIE": {
+   "on": 1,
+   "t": 1796090339988,
+   "name": "Big Boy Bowie",
+   "tab": 1,
+   "sp": 3,
+   "fair": 6.43,
+   "rating": 68.04
   }
  }
 }
