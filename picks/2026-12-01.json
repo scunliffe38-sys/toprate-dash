@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "saved": "2026-12-01T04:06:26.725Z",
+ "saved": "2026-12-01T04:06:33.176Z",
  "picks": {
   "Bendigo|1|VICTORIOUSDREAM": {
    "on": 1,
@@ -118,6 +118,24 @@
    "sp": 7.5,
    "fair": 6.46,
    "rating": 83.05
+  },
+  "Bendigo|6|PRESTAR": {
+   "on": 1,
+   "t": 1796097987797,
+   "name": "Prestar",
+   "tab": 9,
+   "sp": 2.4,
+   "fair": 2.84,
+   "rating": 86.28
+  },
+  "Bendigo|6|MISSCOTOLETTA": {
+   "on": 1,
+   "t": 1796097989934,
+   "name": "Miss Cotoletta",
+   "tab": 10,
+   "sp": 4.6,
+   "fair": 4.18,
+   "rating": 84.98
   }
  }
 }
