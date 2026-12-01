@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "saved": "2026-12-01T02:03:20.862Z",
+ "saved": "2026-12-01T04:06:19.657Z",
  "picks": {
   "Bendigo|1|VICTORIOUSDREAM": {
    "on": 1,
@@ -82,6 +82,24 @@
    "sp": 4.8,
    "fair": 3.97,
    "rating": 74.94
+  },
+  "Bendigo|5|TILLQUEEN": {
+   "on": 1,
+   "t": 1796097975115,
+   "name": "Till Queen",
+   "tab": 2,
+   "sp": 2.5,
+   "fair": 3.13,
+   "rating": 85.66
+  },
+  "Bendigo|5|CHERRYHILLS": {
+   "on": 1,
+   "t": 1796097976498,
+   "name": "Cherry Hills",
+   "tab": 7,
+   "sp": 3.1,
+   "fair": 4.08,
+   "rating": 84.75
   }
  }
 }
