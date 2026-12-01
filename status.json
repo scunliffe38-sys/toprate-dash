@@ -1,25 +1,25 @@
 {
- "started": "2026-12-01T13:59:21",
+ "started": "2026-12-01T15:12:20",
  "dates": [
   "2026-12-01",
   "2026-12-02",
   "2026-12-03"
  ],
- "reason": "Taree Soft 6 -> Soft 5",
+ "reason": "Bendigo Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 380,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-03",
  "card_source": "toprate",
  "extract": "2026-11-30T21:23:50+00:00",
- "finished": "2026-12-01T14:15:42",
+ "finished": "2026-12-01T15:29:05",
  "going": {
-  "Bendigo": "Soft 5",
+  "Bendigo": "Good 4",
   "Taree": "Soft 5",
   "Narromine": "Soft 5",
   "Mackay": "Good 4"
  },
  "scratchings": 117,
  "dashboard": "toprate_week_v2_2026-12-01.html",
- "fingerprint": "25a5f9b80768"
+ "fingerprint": "1487f6cedc35"
 }
