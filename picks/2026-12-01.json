@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "saved": "2026-12-01T04:06:39.422Z",
+ "saved": "2026-12-01T04:06:47.202Z",
  "picks": {
   "Bendigo|1|VICTORIOUSDREAM": {
    "on": 1,
@@ -154,6 +154,42 @@
    "sp": 4.6,
    "fair": 5.51,
    "rating": 85.85
+  },
+  "Bendigo|7|FARMELIA": {
+   "on": 1,
+   "t": 1796098001457,
+   "name": "Farmelia",
+   "tab": 14,
+   "sp": 6.5,
+   "fair": 7.79,
+   "rating": 84.72
+  },
+  "Bendigo|7|PALMENTO": {
+   "on": 1,
+   "t": 1796098002317,
+   "name": "Palmento",
+   "tab": 6,
+   "sp": 12,
+   "fair": 8.19,
+   "rating": 84.56
+  },
+  "Bendigo|7|ALZARO": {
+   "on": 1,
+   "t": 1796098003308,
+   "name": "Alzaro",
+   "tab": 11,
+   "sp": 7,
+   "fair": 8.27,
+   "rating": 84.5
+  },
+  "Bendigo|7|RUNNINGRICH": {
+   "on": 1,
+   "t": 1796098004058,
+   "name": "Running Rich",
+   "tab": 4,
+   "sp": 3.2,
+   "fair": 8.88,
+   "rating": 84.29
   }
  }
 }
