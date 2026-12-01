@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "saved": "2026-12-01T04:06:33.176Z",
+ "saved": "2026-12-01T04:06:39.422Z",
  "picks": {
   "Bendigo|1|VICTORIOUSDREAM": {
    "on": 1,
@@ -136,6 +136,24 @@
    "sp": 4.6,
    "fair": 4.18,
    "rating": 84.98
+  },
+  "Bendigo|6|ITSAYES": {
+   "on": 1,
+   "t": 1796097996329,
+   "name": "It's A Yes",
+   "tab": 3,
+   "sp": 3.4,
+   "fair": 4.9,
+   "rating": 84.47
+  },
+  "Bendigo|7|EENYMEENY": {
+   "on": 1,
+   "t": 1796097999046,
+   "name": "Eeny Meeny",
+   "tab": 1,
+   "sp": 4.6,
+   "fair": 5.51,
+   "rating": 85.85
   }
  }
 }
