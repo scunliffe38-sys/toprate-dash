@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "saved": "2026-12-01T01:59:09.346Z",
+ "saved": "2026-12-01T02:03:20.862Z",
  "picks": {
   "Bendigo|1|VICTORIOUSDREAM": {
    "on": 1,
@@ -73,6 +73,15 @@
    "sp": 2.1,
    "fair": 3.97,
    "rating": 75.05
+  },
+  "Bendigo|4|KOKESHI": {
+   "on": 1,
+   "t": 1796090597835,
+   "name": "Kokeshi",
+   "tab": 9,
+   "sp": 4.8,
+   "fair": 3.97,
+   "rating": 74.94
   }
  }
 }
