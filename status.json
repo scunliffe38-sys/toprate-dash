@@ -1,26 +1,27 @@
 {
- "started": "2026-12-02T03:10:00",
+ "started": "2026-12-02T09:13:02",
  "dates": [
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ],
- "reason": "overnight harvest",
+ "reason": "retry: Launceston scratched R8 #5",
  "status": "ok",
  "acceptors": 499,
- "rider_share": 0.96,
- "extract_max_date": "2026-12-03",
+ "rider_share": 1.0,
+ "extract_max_date": "2026-12-04",
  "card_source": "toprate",
- "extract": "2026-12-01T16:08:10+00:00",
- "finished": "2026-12-02T03:48:51",
+ "extract": "2026-12-01T21:25:26+00:00",
+ "finished": "2026-12-02T09:34:28",
  "going": {
-  "Sandown": "Soft 5",
-  "Warwick Farm": "Soft 5",
+  "Sandown": "Good 4",
+  "Warwick Farm": "Good 4",
   "Ipswich": "Soft 5",
   "Balaklava": "Good 4",
   "Belmont Park": "Soft 5",
   "Launceston": "Soft 5"
  },
- "scratchings": 34,
+ "scratchings": 61,
  "dashboard": "toprate_week_v2_2026-12-02.html",
- "fingerprint": "0242db350ab6"
+ "fingerprint": "d97318711aec"
 }
