@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "saved": "2026-12-01T01:18:33.874Z",
+ "saved": "2026-12-01T01:58:54.130Z",
  "picks": {
   "Bendigo|1|VICTORIOUSDREAM": {
    "on": 1,
@@ -46,6 +46,15 @@
    "sp": 2.9,
    "fair": 2.6,
    "rating": 78.15
+  },
+  "Bendigo|3|SKADOODLE": {
+   "on": 1,
+   "t": 1796090331102,
+   "name": "Skadoodle",
+   "tab": 5,
+   "sp": 1.95,
+   "fair": 2.48,
+   "rating": 71.78
   }
  }
 }
