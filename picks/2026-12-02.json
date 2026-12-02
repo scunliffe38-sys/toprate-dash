@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T01:31:20.674Z",
+ "saved": "2026-12-02T05:01:47.112Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -82,6 +82,15 @@
    "sp": 2.6,
    "fair": 3.16,
    "rating": 85.8
+  },
+  "Sandown|5|GAZERATI": {
+   "on": 1,
+   "t": 1796187704585,
+   "name": "Gazerati",
+   "tab": 2,
+   "sp": 2.3,
+   "fair": 3.01,
+   "rating": 88.33
   }
  }
 }
