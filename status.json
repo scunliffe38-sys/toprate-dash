@@ -1,28 +1,28 @@
 {
- "started": "2026-12-02T17:19:02",
+ "started": "2026-12-02T18:00:59",
  "dates": [
   "2026-12-02",
   "2026-12-03",
   "2026-12-04"
  ],
- "reason": "Balaklava scratched R4 #4",
+ "reason": "Sandown scratched R6 #15",
  "status": "ok",
  "acceptors": 499,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-04",
  "card_source": "toprate",
  "extract": "2026-12-01T21:25:26+00:00",
- "finished": "2026-12-02T17:35:55",
+ "finished": "2026-12-02T18:18:17",
  "going": {
   "Sandown": "Good 3",
-  "Warwick Farm": "Good 4",
   "Ipswich": "Good 4",
   "Balaklava": "Good 4",
   "Belmont Park": "Good 4",
   "Launceston": "Good 4",
-  "Happy Valley": "Good"
+  "Happy Valley": "Good",
+  "Warwick Farm": "Good 4"
  },
- "scratchings": 68,
+ "scratchings": 69,
  "dashboard": "toprate_week_v2_2026-12-02.html",
- "fingerprint": "9347aa636a0d"
+ "fingerprint": "0b4d6d63a9cf"
 }
