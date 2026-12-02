@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:02:27.808Z",
+ "saved": "2026-12-02T05:02:33.522Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -181,6 +181,15 @@
    "sp": 5,
    "fair": 3.82,
    "rating": 87.43
+  },
+  "Sandown|8|EFFERATO": {
+   "on": 1,
+   "t": 1796187750704,
+   "name": "Efferato",
+   "tab": 8,
+   "sp": 5.5,
+   "fair": 6.2,
+   "rating": 86.1
   }
  }
 }
