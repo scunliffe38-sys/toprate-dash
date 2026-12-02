@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:49:13.975Z",
+ "saved": "2026-12-02T05:49:36.672Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -262,6 +262,15 @@
    "sp": 4.2,
    "fair": 5.8,
    "rating": 81.49
+  },
+  "Belmont Park|6|ENTICING": {
+   "on": 1,
+   "t": 1796190573502,
+   "name": "Enticing",
+   "tab": 6,
+   "sp": 23,
+   "fair": 19.93,
+   "rating": 78.31
   }
  }
 }
