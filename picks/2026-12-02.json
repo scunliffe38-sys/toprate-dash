@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T12:07:33.409Z",
+ "saved": "2026-12-02T12:07:45.673Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -729,6 +729,42 @@
    "sp": 6.15,
    "fair": 5.34,
    "rating": 71.6
+  },
+  "Happy Valley|9|PRESTIGEGOOD": {
+   "on": 1,
+   "t": 1796213262441,
+   "name": "Prestige Good",
+   "tab": 4,
+   "sp": 3,
+   "fair": 4.31,
+   "rating": 72.1
+  },
+  "Happy Valley|9|CHINAWIN": {
+   "on": 1,
+   "t": 1796213262441,
+   "name": "China Win",
+   "tab": 2,
+   "sp": 14.9,
+   "fair": 9.94,
+   "rating": 69.1
+  },
+  "Happy Valley|9|FIVEFORTWO": {
+   "on": 1,
+   "t": 1796213262441,
+   "name": "Fivefortwo",
+   "tab": 1,
+   "sp": 7.2,
+   "fair": 10.78,
+   "rating": 68.8
+  },
+  "Happy Valley|9|MISTERDAPPER": {
+   "on": 1,
+   "t": 1796213262441,
+   "name": "Mister Dapper",
+   "tab": 3,
+   "sp": 14.25,
+   "fair": 17.67,
+   "rating": 67
   }
  }
 }
