@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:02:33.522Z",
+ "saved": "2026-12-02T05:48:37.917Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -190,6 +190,24 @@
    "sp": 5.5,
    "fair": 6.2,
    "rating": 86.1
+  },
+  "Belmont Park|5|MAXWHOOSHTAPIN": {
+   "on": 1,
+   "t": 1796190513186,
+   "name": "Maxwhooshtapin",
+   "tab": 4,
+   "sp": 8.5,
+   "fair": 18.58,
+   "rating": 76.59
+  },
+  "Belmont Park|5|REDRYE": {
+   "on": 1,
+   "t": 1796190514572,
+   "name": "Redrye",
+   "tab": 5,
+   "sp": 2.5,
+   "fair": 3.38,
+   "rating": 80.78
   }
  }
 }
