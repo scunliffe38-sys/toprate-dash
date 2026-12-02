@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T08:13:16.239Z",
+ "saved": "2026-12-02T10:59:57.528Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -423,6 +423,42 @@
    "sp": 2.25,
    "fair": 1.77,
    "rating": 79.72
+  },
+  "Happy Valley|2|FORTUNEKINGO": {
+   "on": 1,
+   "t": 1796209193512,
+   "name": "Fortune Kingo",
+   "tab": 6,
+   "sp": 2.2,
+   "fair": 3.89,
+   "rating": 36.9
+  },
+  "Happy Valley|2|CANTGOWONG": {
+   "on": 1,
+   "t": 1796209193512,
+   "name": "Can't Go Wong",
+   "tab": 4,
+   "sp": 13,
+   "fair": 7.37,
+   "rating": 34.6
+  },
+  "Happy Valley|2|ONTHELASH": {
+   "on": 1,
+   "t": 1796209193512,
+   "name": "On The Lash",
+   "tab": 3,
+   "sp": 21.95,
+   "fair": 12.28,
+   "rating": 32.8
+  },
+  "Happy Valley|2|GOLDENFORTUNE": {
+   "on": 1,
+   "t": 1796209193512,
+   "name": "Golden Fortune",
+   "tab": 2,
+   "sp": 20.75,
+   "fair": 16.06,
+   "rating": 31.8
   }
  }
 }
