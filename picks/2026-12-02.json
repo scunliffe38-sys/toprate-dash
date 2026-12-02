@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T11:01:01.929Z",
+ "saved": "2026-12-02T11:02:06.208Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -504,6 +504,51 @@
    "sp": 3.9,
    "fair": 3.71,
    "rating": 54.9
+  },
+  "Happy Valley|4|POLARPATCH": {
+   "on": 1,
+   "t": 1796209322830,
+   "name": "Polar Patch",
+   "tab": 12,
+   "sp": 11.7,
+   "fair": 5.69,
+   "rating": 53.4
+  },
+  "Happy Valley|4|LUCKYBALERION": {
+   "on": 1,
+   "t": 1796209322830,
+   "name": "Lucky Balerion",
+   "tab": 3,
+   "sp": 12.55,
+   "fair": 5.79,
+   "rating": 53.3
+  },
+  "Happy Valley|4|YOUNGBRAVO": {
+   "on": 1,
+   "t": 1796209322830,
+   "name": "Young Bravo",
+   "tab": 4,
+   "sp": 11.2,
+   "fair": 15.79,
+   "rating": 49.6
+  },
+  "Happy Valley|4|DOUBLEWIN": {
+   "on": 1,
+   "t": 1796209322830,
+   "name": "Double Win",
+   "tab": 1,
+   "sp": 20.7,
+   "fair": 16.91,
+   "rating": 49.4
+  },
+  "Happy Valley|4|HAPPYTERCENTENARY": {
+   "on": 1,
+   "t": 1796209322830,
+   "name": "Happy Tercentenary",
+   "tab": 2,
+   "sp": 6.4,
+   "fair": 18.51,
+   "rating": 49
   }
  }
 }
