@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T01:31:01.754Z",
+ "saved": "2026-12-02T01:31:07.896Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -46,6 +46,24 @@
    "sp": 3.3,
    "fair": 4.34,
    "rating": 85.1
+  },
+  "Sandown|3|DELIBERATEPLOY": {
+   "on": 1,
+   "t": 1796175063156,
+   "name": "Deliberate Ploy",
+   "tab": 3,
+   "sp": 6,
+   "fair": 6.69,
+   "rating": 83.83
+  },
+  "Sandown|3|HOLDINGCAPTIVE": {
+   "on": 1,
+   "t": 1796175064860,
+   "name": "Holding Captive",
+   "tab": 7,
+   "sp": 6.5,
+   "fair": 5.54,
+   "rating": 84.38
   }
  }
 }
