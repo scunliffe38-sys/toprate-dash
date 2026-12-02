@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:02:08.506Z",
+ "saved": "2026-12-02T05:02:16.819Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -145,6 +145,24 @@
    "sp": 6,
    "fair": 8.54,
    "rating": 85.13
+  },
+  "Sandown|7|BEFUDDLE": {
+   "on": 1,
+   "t": 1796187731515,
+   "name": "Befuddle",
+   "tab": 2,
+   "sp": 3.8,
+   "fair": 3.88,
+   "rating": 90.63
+  },
+  "Sandown|7|CARRIEDO": {
+   "on": 1,
+   "t": 1796187733976,
+   "name": "Carriedo",
+   "tab": 4,
+   "sp": 3.6,
+   "fair": 5.48,
+   "rating": 89.62
   }
  }
 }
