@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T01:30:07.744Z",
+ "saved": "2026-12-02T01:30:56.036Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -28,6 +28,15 @@
    "sp": 4,
    "fair": 9.03,
    "rating": 77.64
+  },
+  "Sandown|2|OTTOLENGHI": {
+   "on": 1,
+   "t": 1796175052908,
+   "name": "Ottolenghi",
+   "tab": 9,
+   "sp": 2.9,
+   "fair": 2.42,
+   "rating": 81.72
   }
  }
 }
