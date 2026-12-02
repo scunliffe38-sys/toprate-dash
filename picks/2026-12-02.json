@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T01:30:56.036Z",
+ "saved": "2026-12-02T01:31:01.754Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -37,6 +37,15 @@
    "sp": 2.9,
    "fair": 2.42,
    "rating": 81.72
+  },
+  "Sandown|3|GENERALBLU": {
+   "on": 1,
+   "t": 1796175058692,
+   "name": "General Blu",
+   "tab": 6,
+   "sp": 3.3,
+   "fair": 4.34,
+   "rating": 85.1
   }
  }
 }
