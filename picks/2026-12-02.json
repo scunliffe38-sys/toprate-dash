@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T01:13:41.715Z",
+ "saved": "2026-12-02T01:29:50.990Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -10,6 +10,15 @@
    "sp": 2.3,
    "fair": 1.81,
    "rating": 82.06
+  },
+  "Sandown|1|ROYALMAXIMUS": {
+   "on": 1,
+   "t": 1796174987589,
+   "name": "Royal Maximus",
+   "tab": 5,
+   "sp": 4.6,
+   "fair": 5.39,
+   "rating": 79.07
   }
  }
 }
