@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T10:59:57.528Z",
+ "saved": "2026-12-02T11:00:39.959Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -459,6 +459,42 @@
    "sp": 20.75,
    "fair": 16.06,
    "rating": 31.8
+  },
+  "Happy Valley|3|MRINVINCIBLE": {
+   "on": 1,
+   "t": 1796209236792,
+   "name": "Mr Invincible",
+   "tab": 8,
+   "sp": 4,
+   "fair": 3.97,
+   "rating": 56.4
+  },
+  "Happy Valley|3|LUCKYMCQUEEN": {
+   "on": 1,
+   "t": 1796209236792,
+   "name": "Lucky Mcqueen",
+   "tab": 1,
+   "sp": 3.2,
+   "fair": 5.92,
+   "rating": 54.9
+  },
+  "Happy Valley|3|DOUBLEMONEY": {
+   "on": 1,
+   "t": 1796209236792,
+   "name": "Double Money",
+   "tab": 2,
+   "sp": 18.65,
+   "fair": 27.58,
+   "rating": 49.3
+  },
+  "Happy Valley|3|ISLANDBUDDY": {
+   "on": 1,
+   "t": 1796209236792,
+   "name": "Island Buddy",
+   "tab": 3,
+   "sp": 29.25,
+   "fair": 33.11,
+   "rating": 48.7
   }
  }
 }
