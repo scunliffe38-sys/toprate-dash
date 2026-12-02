@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:49:36.672Z",
+ "saved": "2026-12-02T05:49:47.458Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -271,6 +271,33 @@
    "sp": 23,
    "fair": 19.93,
    "rating": 78.31
+  },
+  "Belmont Park|7|DONTDECLARE": {
+   "on": 1,
+   "t": 1796190581083,
+   "name": "Don't Declare",
+   "tab": 6,
+   "sp": 2.7,
+   "fair": 3.08,
+   "rating": 87.1
+  },
+  "Belmont Park|7|ASUMMERFLING": {
+   "on": 1,
+   "t": 1796190582617,
+   "name": "A Summer Fling",
+   "tab": 5,
+   "sp": 3.2,
+   "fair": 3.3,
+   "rating": 86.89
+  },
+  "Belmont Park|7|UNIMANDO": {
+   "on": 1,
+   "t": 1796190584105,
+   "name": "Unimando",
+   "tab": 3,
+   "sp": 4.2,
+   "fair": 6.08,
+   "rating": 85.32
   }
  }
 }
