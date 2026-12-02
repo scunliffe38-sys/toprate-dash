@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:01:55.574Z",
+ "saved": "2026-12-02T05:02:05.002Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -118,6 +118,24 @@
    "sp": 4.6,
    "fair": 7.03,
    "rating": 85.81
+  },
+  "Sandown|6|SHESGOTTHECASH": {
+   "on": 1,
+   "t": 1796187721120,
+   "name": "She's Got The Cash",
+   "tab": 11,
+   "sp": 3.3,
+   "fair": 3.63,
+   "rating": 87.29
+  },
+  "Sandown|6|THEFLYINGPOPOV": {
+   "on": 1,
+   "t": 1796187722152,
+   "name": "The Flying Popov",
+   "tab": 4,
+   "sp": 6.5,
+   "fair": 3.76,
+   "rating": 87.19
   }
  }
 }
