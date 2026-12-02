@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:50:26.223Z",
+ "saved": "2026-12-02T05:50:33.401Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -316,6 +316,15 @@
    "sp": 11,
    "fair": 16.89,
    "rating": 82.68
+  },
+  "Belmont Park|8|ARIZONASKY": {
+   "on": 1,
+   "t": 1796190630027,
+   "name": "Arizona Sky",
+   "tab": 2,
+   "sp": 4,
+   "fair": 4.01,
+   "rating": 83.51
   }
  }
 }
