@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T11:02:06.208Z",
+ "saved": "2026-12-02T11:02:37.296Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -549,6 +549,33 @@
    "sp": 6.4,
    "fair": 18.51,
    "rating": 49
+  },
+  "Happy Valley|5|GALLANTDESIGN": {
+   "on": 1,
+   "t": 1796209354122,
+   "name": "Gallant Design",
+   "tab": 3,
+   "sp": 2.7,
+   "fair": 5.49,
+   "rating": 53.3
+  },
+  "Happy Valley|5|ARGENTOOCEAN": {
+   "on": 1,
+   "t": 1796209354122,
+   "name": "Argento Ocean",
+   "tab": 1,
+   "sp": 16.15,
+   "fair": 13.83,
+   "rating": 50
+  },
+  "Happy Valley|5|KINGMILES": {
+   "on": 1,
+   "t": 1796209354122,
+   "name": "King Miles",
+   "tab": 2,
+   "sp": 11.4,
+   "fair": 30.27,
+   "rating": 47.1
   }
  }
 }
