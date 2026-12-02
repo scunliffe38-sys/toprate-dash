@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T08:13:08.242Z",
+ "saved": "2026-12-02T08:13:16.239Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -414,6 +414,15 @@
    "sp": 7,
    "fair": 5.26,
    "rating": 78.56
+  },
+  "Launceston|8|VORTISTAR": {
+   "on": 1,
+   "t": 1796199193107,
+   "name": "Vortistar",
+   "tab": 1,
+   "sp": 2.25,
+   "fair": 1.77,
+   "rating": 79.72
   }
  }
 }
