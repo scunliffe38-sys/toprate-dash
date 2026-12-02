@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T11:02:37.296Z",
+ "saved": "2026-12-02T11:02:52.906Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -576,6 +576,15 @@
    "sp": 11.4,
    "fair": 30.27,
    "rating": 47.1
+  },
+  "Happy Valley|5|FLOWRIDER": {
+   "on": 1,
+   "t": 1796209369783,
+   "name": "Flow Rider",
+   "tab": 6,
+   "sp": 7.65,
+   "fair": 7.17,
+   "rating": 52.4
   }
  }
 }
