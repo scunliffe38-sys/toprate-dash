@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T08:12:05.991Z",
+ "saved": "2026-12-02T08:12:25.539Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -347,6 +347,15 @@
    "sp": 3.3,
    "fair": 2.9,
    "rating": 89.2
+  },
+  "Launceston|6|MASTRETTA": {
+   "on": 1,
+   "t": 1796199142355,
+   "name": "Mastretta",
+   "tab": 8,
+   "sp": 2.6,
+   "fair": 2.34,
+   "rating": 87.79
   }
  }
 }
