@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T01:29:50.990Z",
+ "saved": "2026-12-02T01:30:07.744Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -19,6 +19,15 @@
    "sp": 4.6,
    "fair": 5.39,
    "rating": 79.07
+  },
+  "Sandown|1|ABYDOS": {
+   "on": 1,
+   "t": 1796175004717,
+   "name": "Abydos",
+   "tab": 1,
+   "sp": 4,
+   "fair": 9.03,
+   "rating": 77.64
   }
  }
 }
