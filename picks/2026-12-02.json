@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T12:04:00.549Z",
+ "saved": "2026-12-02T12:04:09.143Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -648,6 +648,15 @@
    "sp": 8.55,
    "fair": 8.66,
    "rating": 67.4
+  },
+  "Happy Valley|7|LUCKYCANDY": {
+   "on": 1,
+   "t": 1796213046137,
+   "name": "Lucky Candy",
+   "tab": 3,
+   "sp": 7.75,
+   "fair": 6,
+   "rating": 68.8
   }
  }
 }
