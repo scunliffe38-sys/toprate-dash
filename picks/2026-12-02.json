@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:02:05.002Z",
+ "saved": "2026-12-02T05:02:08.506Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -136,6 +136,15 @@
    "sp": 6.5,
    "fair": 3.76,
    "rating": 87.19
+  },
+  "Sandown|6|SARAPO": {
+   "on": 1,
+   "t": 1796187725699,
+   "name": "Sarapo",
+   "tab": 10,
+   "sp": 6,
+   "fair": 8.54,
+   "rating": 85.13
   }
  }
 }
