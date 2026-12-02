@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T01:31:15.524Z",
+ "saved": "2026-12-02T01:31:20.674Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -73,6 +73,15 @@
    "sp": 3.1,
    "fair": 2.9,
    "rating": 86.08
+  },
+  "Sandown|4|LUNAVEGA": {
+   "on": 1,
+   "t": 1796175077637,
+   "name": "Luna Vega",
+   "tab": 4,
+   "sp": 2.6,
+   "fair": 3.16,
+   "rating": 85.8
   }
  }
 }
