@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T12:04:09.143Z",
+ "saved": "2026-12-02T12:04:14.397Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -657,6 +657,15 @@
    "sp": 7.75,
    "fair": 6,
    "rating": 68.8
+  },
+  "Happy Valley|7|CASAOFHONOR": {
+   "on": 1,
+   "t": 1796213051351,
+   "name": "Casa Of Honor",
+   "tab": 4,
+   "sp": 9,
+   "fair": 16.48,
+   "rating": 65.1
   }
  }
 }
