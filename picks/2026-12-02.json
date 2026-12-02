@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:49:47.458Z",
+ "saved": "2026-12-02T05:49:57.272Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -298,6 +298,15 @@
    "sp": 4.2,
    "fair": 6.08,
    "rating": 85.32
+  },
+  "Belmont Park|7|CAVALLORED": {
+   "on": 1,
+   "t": 1796190594061,
+   "name": "Cavallo Red",
+   "tab": 7,
+   "sp": 23,
+   "fair": 31.05,
+   "rating": 81.11
   }
  }
 }
