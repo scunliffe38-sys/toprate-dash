@@ -1,25 +1,26 @@
 {
- "started": "2026-12-03T03:11:06",
+ "started": "2026-12-03T09:12:02",
  "dates": [
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
- "reason": "overnight harvest",
+ "reason": "retry: Coffs Harbour Soft 7 -> Soft 6; Coffs Harbour scratched R1 #7, R4 #11, R5 #2, R6 #5/14/15, R7 #11/13; Gosford scratched R2 #2, R3 #8, R4 #5/12, R5 #5/6/7/8, R6 #2, R7 #5/7/8",
  "status": "ok",
  "acceptors": 402,
- "rider_share": 0.93,
- "extract_max_date": "2026-12-04",
+ "rider_share": 1.0,
+ "extract_max_date": "2026-12-05",
  "card_source": "toprate",
- "extract": "2026-12-02T16:09:00+00:00",
- "finished": "2026-12-03T04:05:36",
+ "extract": "2026-12-02T21:24:50+00:00",
+ "finished": "2026-12-03T09:31:48",
  "going": {
   "Geelong": "Good 4",
   "Gosford": "Good 4",
-  "Coffs Harbour": "Soft 7",
+  "Coffs Harbour": "Soft 6",
   "Townsville": "Soft 5",
   "Albany": "Good 4"
  },
- "scratchings": 30,
+ "scratchings": 61,
  "dashboard": "toprate_week_v2_2026-12-03.html",
- "fingerprint": "14b9666c5cde"
+ "fingerprint": "ad3c096373cb"
 }
