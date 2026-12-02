@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:01:47.112Z",
+ "saved": "2026-12-02T05:01:55.574Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -91,6 +91,33 @@
    "sp": 2.3,
    "fair": 3.01,
    "rating": 88.33
+  },
+  "Sandown|5|MLADYROSE": {
+   "on": 1,
+   "t": 1796187710778,
+   "name": "M'lady Rose",
+   "tab": 5,
+   "sp": 4,
+   "fair": 4.75,
+   "rating": 86.98
+  },
+  "Sandown|5|THEMEANFIDDLER": {
+   "on": 1,
+   "t": 1796187711930,
+   "name": "The Mean Fiddler",
+   "tab": 3,
+   "sp": 5,
+   "fair": 6.08,
+   "rating": 86.24
+  },
+  "Sandown|5|FARAKTA": {
+   "on": 1,
+   "t": 1796187712699,
+   "name": "Farakta",
+   "tab": 7,
+   "sp": 4.6,
+   "fair": 7.03,
+   "rating": 85.81
   }
  }
 }
