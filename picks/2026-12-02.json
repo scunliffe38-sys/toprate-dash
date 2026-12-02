@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T12:04:14.397Z",
+ "saved": "2026-12-02T12:04:25.578Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -666,6 +666,24 @@
    "sp": 9,
    "fair": 16.48,
    "rating": 65.1
+  },
+  "Happy Valley|7|BAMBOOCOPTER": {
+   "on": 1,
+   "t": 1796213060599,
+   "name": "Bamboo Copter",
+   "tab": 2,
+   "sp": 10.85,
+   "fair": 13.16,
+   "rating": 65.9
+  },
+  "Happy Valley|7|REDELEGANCE": {
+   "on": 1,
+   "t": 1796213062560,
+   "name": "Red Elegance",
+   "tab": 10,
+   "sp": 5.8,
+   "fair": 14.28,
+   "rating": 65.6
   }
  }
 }
