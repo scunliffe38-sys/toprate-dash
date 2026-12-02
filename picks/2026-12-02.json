@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T11:02:52.906Z",
+ "saved": "2026-12-02T12:03:33.079Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -585,6 +585,51 @@
    "sp": 7.65,
    "fair": 7.17,
    "rating": 52.4
+  },
+  "Happy Valley|6|VERBIER": {
+   "on": 1,
+   "t": 1796213010147,
+   "name": "Verbier",
+   "tab": 12,
+   "sp": 5.95,
+   "fair": 4.31,
+   "rating": 53.4
+  },
+  "Happy Valley|6|VIGOREYE": {
+   "on": 1,
+   "t": 1796213010147,
+   "name": "Vigor Eye",
+   "tab": 4,
+   "sp": 7.6,
+   "fair": 13.21,
+   "rating": 49.4
+  },
+  "Happy Valley|6|HOLMESACOURT": {
+   "on": 1,
+   "t": 1796213010147,
+   "name": "Holmes A Court",
+   "tab": 1,
+   "sp": 29.2,
+   "fair": 13.65,
+   "rating": 49.2
+  },
+  "Happy Valley|6|RELENTLESSPURSUIT": {
+   "on": 1,
+   "t": 1796213010147,
+   "name": "Relentless Pursuit",
+   "tab": 8,
+   "sp": 9.8,
+   "fair": 19.74,
+   "rating": 47.9
+  },
+  "Happy Valley|6|VICTORTHERAPID": {
+   "on": 1,
+   "t": 1796213010147,
+   "name": "Victor The Rapid",
+   "tab": 5,
+   "sp": 12.85,
+   "fair": 26.8,
+   "rating": 46.8
   }
  }
 }
