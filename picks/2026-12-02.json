@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:48:59.709Z",
+ "saved": "2026-12-02T05:49:13.975Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -235,6 +235,33 @@
    "sp": 14,
    "fair": 8.42,
    "rating": 78.57
+  },
+  "Belmont Park|6|CONCHETTASDREAM": {
+   "on": 1,
+   "t": 1796190547076,
+   "name": "Conchetta's Dream",
+   "tab": 8,
+   "sp": 2.8,
+   "fair": 3.17,
+   "rating": 83.04
+  },
+  "Belmont Park|6|SUPERBVINTAGE": {
+   "on": 1,
+   "t": 1796190548816,
+   "name": "Superb Vintage",
+   "tab": 12,
+   "sp": 5.5,
+   "fair": 5.17,
+   "rating": 81.78
+  },
+  "Belmont Park|6|FORGOTTENSON": {
+   "on": 1,
+   "t": 1796190550656,
+   "name": "Forgotten Son",
+   "tab": 3,
+   "sp": 4.2,
+   "fair": 5.8,
+   "rating": 81.49
   }
  }
 }
