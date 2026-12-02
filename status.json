@@ -1,20 +1,20 @@
 {
- "started": "2026-12-02T16:42:23",
+ "started": "2026-12-02T17:01:02",
  "dates": [
   "2026-12-02",
   "2026-12-03",
   "2026-12-04"
  ],
- "reason": "Launceston Soft 5 -> Good 4",
+ "reason": "Sandown Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 499,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-04",
  "card_source": "toprate",
  "extract": "2026-12-01T21:25:26+00:00",
- "finished": "2026-12-02T16:59:13",
+ "finished": "2026-12-02T17:18:10",
  "going": {
-  "Sandown": "Good 4",
+  "Sandown": "Good 3",
   "Warwick Farm": "Good 4",
   "Ipswich": "Good 4",
   "Balaklava": "Good 4",
@@ -22,7 +22,7 @@
   "Launceston": "Good 4",
   "Happy Valley": "Good"
  },
- "scratchings": 67,
+ "scratchings": 68,
  "dashboard": "toprate_week_v2_2026-12-02.html",
- "fingerprint": "84a56b9f7055"
+ "fingerprint": "f5ef1d91692d"
 }
