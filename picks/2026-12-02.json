@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:48:48.692Z",
+ "saved": "2026-12-02T05:48:59.709Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -226,6 +226,15 @@
    "sp": 8,
    "fair": 8.06,
    "rating": 78.59
+  },
+  "Belmont Park|5|BOBTHEBAKER": {
+   "on": 1,
+   "t": 1796190536403,
+   "name": "Bob The Baker",
+   "tab": 9,
+   "sp": 14,
+   "fair": 8.42,
+   "rating": 78.57
   }
  }
 }
