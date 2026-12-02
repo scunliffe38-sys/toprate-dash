@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T11:00:39.959Z",
+ "saved": "2026-12-02T11:01:01.929Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -495,6 +495,15 @@
    "sp": 29.25,
    "fair": 33.11,
    "rating": 48.7
+  },
+  "Happy Valley|4|STARBROSE": {
+   "on": 1,
+   "t": 1796209258843,
+   "name": "Star Brose",
+   "tab": 8,
+   "sp": 3.9,
+   "fair": 3.71,
+   "rating": 54.9
   }
  }
 }
