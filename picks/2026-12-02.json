@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T08:12:59.342Z",
+ "saved": "2026-12-02T08:13:08.242Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -387,6 +387,33 @@
    "sp": 4.4,
    "fair": 4.99,
    "rating": 78.71
+  },
+  "Launceston|7|ZUNI": {
+   "on": 1,
+   "t": 1796199184101,
+   "name": "Zuni",
+   "tab": 6,
+   "sp": 3.4,
+   "fair": 5.22,
+   "rating": 78.59
+  },
+  "Launceston|7|THEWIZARDKING": {
+   "on": 1,
+   "t": 1796199184978,
+   "name": "The Wizard King",
+   "tab": 4,
+   "sp": 3.1,
+   "fair": 5.17,
+   "rating": 78.58
+  },
+  "Launceston|7|TASSIEPOWER": {
+   "on": 1,
+   "t": 1796199187902,
+   "name": "Tassie Power",
+   "tab": 3,
+   "sp": 7,
+   "fair": 5.26,
+   "rating": 78.56
   }
  }
 }
