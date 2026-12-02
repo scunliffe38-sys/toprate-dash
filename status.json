@@ -1,28 +1,25 @@
 {
- "started": "2026-12-02T18:00:59",
+ "started": "2026-12-03T03:11:06",
  "dates": [
-  "2026-12-02",
   "2026-12-03",
   "2026-12-04"
  ],
- "reason": "Sandown scratched R6 #15",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 499,
- "rider_share": 1.0,
+ "acceptors": 402,
+ "rider_share": 0.93,
  "extract_max_date": "2026-12-04",
  "card_source": "toprate",
- "extract": "2026-12-01T21:25:26+00:00",
- "finished": "2026-12-02T18:18:17",
+ "extract": "2026-12-02T16:09:00+00:00",
+ "finished": "2026-12-03T04:05:36",
  "going": {
-  "Sandown": "Good 3",
-  "Ipswich": "Good 4",
-  "Balaklava": "Good 4",
-  "Belmont Park": "Good 4",
-  "Launceston": "Good 4",
-  "Happy Valley": "Good",
-  "Warwick Farm": "Good 4"
+  "Geelong": "Good 4",
+  "Gosford": "Good 4",
+  "Coffs Harbour": "Soft 7",
+  "Townsville": "Soft 5",
+  "Albany": "Good 4"
  },
- "scratchings": 69,
- "dashboard": "toprate_week_v2_2026-12-02.html",
- "fingerprint": "0b4d6d63a9cf"
+ "scratchings": 30,
+ "dashboard": "toprate_week_v2_2026-12-03.html",
+ "fingerprint": "14b9666c5cde"
 }
