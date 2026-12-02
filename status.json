@@ -1,27 +1,27 @@
 {
- "started": "2026-12-02T10:28:22",
+ "started": "2026-12-02T11:13:23",
  "dates": [
   "2026-12-02",
   "2026-12-03",
   "2026-12-04"
  ],
- "reason": "Balaklava scratched R1 #3",
+ "reason": "Belmont Park Soft 5 -> Good 4; Belmont Park scratched R5 #17/18/19/20, R8 #17",
  "status": "ok",
  "acceptors": 499,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-04",
  "card_source": "toprate",
  "extract": "2026-12-01T21:25:26+00:00",
- "finished": "2026-12-02T10:44:59",
+ "finished": "2026-12-02T11:30:10",
  "going": {
   "Sandown": "Good 4",
   "Warwick Farm": "Good 4",
   "Ipswich": "Soft 5",
   "Balaklava": "Good 4",
-  "Belmont Park": "Soft 5",
+  "Belmont Park": "Good 4",
   "Launceston": "Soft 5"
  },
- "scratchings": 62,
+ "scratchings": 67,
  "dashboard": "toprate_week_v2_2026-12-02.html",
- "fingerprint": "c1df75132b8b"
+ "fingerprint": "6d0a5bef8a83"
 }
