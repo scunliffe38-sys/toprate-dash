@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T12:07:26.498Z",
+ "saved": "2026-12-02T12:07:33.409Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -720,6 +720,15 @@
    "sp": 6.55,
    "fair": 9.68,
    "rating": 69.4
+  },
+  "Happy Valley|8|GRANDEAGLE": {
+   "on": 1,
+   "t": 1796213250289,
+   "name": "Grand Eagle",
+   "tab": 1,
+   "sp": 6.15,
+   "fair": 5.34,
+   "rating": 71.6
   }
  }
 }
