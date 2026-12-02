@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T01:31:07.896Z",
+ "saved": "2026-12-02T01:31:15.524Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -64,6 +64,15 @@
    "sp": 6.5,
    "fair": 5.54,
    "rating": 84.38
+  },
+  "Sandown|4|PROFUMO": {
+   "on": 1,
+   "t": 1796175072452,
+   "name": "Profumo",
+   "tab": 2,
+   "sp": 3.1,
+   "fair": 2.9,
+   "rating": 86.08
   }
  }
 }
