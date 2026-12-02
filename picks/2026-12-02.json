@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:48:37.917Z",
+ "saved": "2026-12-02T05:48:48.692Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -208,6 +208,24 @@
    "sp": 2.5,
    "fair": 3.38,
    "rating": 80.78
+  },
+  "Belmont Park|5|STYLAX": {
+   "on": 1,
+   "t": 1796190523696,
+   "name": "Stylax",
+   "tab": 6,
+   "sp": 10,
+   "fair": 9.59,
+   "rating": 78.16
+  },
+  "Belmont Park|5|SNIPOFGOSSIP": {
+   "on": 1,
+   "t": 1796190524649,
+   "name": "Snip Of Gossip",
+   "tab": 8,
+   "sp": 8,
+   "fair": 8.06,
+   "rating": 78.59
   }
  }
 }
