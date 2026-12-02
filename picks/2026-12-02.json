@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T12:04:29.402Z",
+ "saved": "2026-12-02T12:07:26.498Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -693,6 +693,33 @@
    "sp": 14.4,
    "fair": 9.03,
    "rating": 67.3
+  },
+  "Happy Valley|8|MOTOR": {
+   "on": 1,
+   "t": 1796213243469,
+   "name": "Motor",
+   "tab": 2,
+   "sp": 5.4,
+   "fair": 8.69,
+   "rating": 69.8
+  },
+  "Happy Valley|8|SYMBOLOFSTRENGTH": {
+   "on": 1,
+   "t": 1796213243469,
+   "name": "Symbol Of Strength",
+   "tab": 4,
+   "sp": 7.55,
+   "fair": 9.3,
+   "rating": 69.6
+  },
+  "Happy Valley|8|PERFECTGENERAL": {
+   "on": 1,
+   "t": 1796213243469,
+   "name": "Perfect General",
+   "tab": 3,
+   "sp": 6.55,
+   "fair": 9.68,
+   "rating": 69.4
   }
  }
 }
