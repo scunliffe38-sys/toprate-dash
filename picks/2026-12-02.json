@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:49:57.272Z",
+ "saved": "2026-12-02T05:50:26.223Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -307,6 +307,15 @@
    "sp": 23,
    "fair": 31.05,
    "rating": 81.11
+  },
+  "Belmont Park|7|ESTAMIRANDO": {
+   "on": 1,
+   "t": 1796190623101,
+   "name": "Esta Mirando",
+   "tab": 2,
+   "sp": 11,
+   "fair": 16.89,
+   "rating": 82.68
   }
  }
 }
