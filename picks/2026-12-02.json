@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T08:12:25.539Z",
+ "saved": "2026-12-02T08:12:44.101Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -356,6 +356,28 @@
    "sp": 2.6,
    "fair": 2.34,
    "rating": 87.79
+  },
+  "Launceston|6|FURNEAUX": {
+   "on": 1,
+   "t": 1796199155825,
+   "name": "Furneaux",
+   "tab": 3,
+   "sp": 4.2,
+   "fair": 10.93,
+   "rating": 83.37
+  },
+  "Launceston|6|LADYGALADRIEL": {
+   "on": 1,
+   "t": 1796199156582,
+   "name": "Lady Galadriel",
+   "tab": 6,
+   "sp": 3.2,
+   "fair": 7.34,
+   "rating": 84.53
+  },
+  "Launceston|6|THELONGESTYARD": {
+   "on": 0,
+   "t": 1796199160947
   }
  }
 }
