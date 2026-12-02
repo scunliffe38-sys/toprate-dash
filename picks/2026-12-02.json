@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "saved": "2026-12-02T05:02:16.819Z",
+ "saved": "2026-12-02T05:02:27.808Z",
  "picks": {
   "Sandown|1|DEALDONEFAST": {
    "on": 1,
@@ -163,6 +163,24 @@
    "sp": 3.6,
    "fair": 5.48,
    "rating": 89.62
+  },
+  "Sandown|8|CENTENARYFLORIN": {
+   "on": 1,
+   "t": 1796187743704,
+   "name": "Centenary Florin",
+   "tab": 11,
+   "sp": 2.3,
+   "fair": 3.79,
+   "rating": 87.51
+  },
+  "Sandown|8|VIVACISSIMO": {
+   "on": 1,
+   "t": 1796187744944,
+   "name": "Vivacissimo",
+   "tab": 4,
+   "sp": 5,
+   "fair": 3.82,
+   "rating": 87.43
   }
  }
 }
