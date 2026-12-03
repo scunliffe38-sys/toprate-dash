@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T06:06:56.135Z",
+ "saved": "2026-12-03T06:07:27.638Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -235,6 +235,24 @@
    "sp": 2.8,
    "fair": 3.64,
    "rating": 82.07
+  },
+  "Albany|6|STORMAWAY": {
+   "on": 1,
+   "t": 1796278043926,
+   "name": "Storm Away",
+   "tab": 8,
+   "sp": 3.1,
+   "fair": 2.98,
+   "rating": 85.96
+  },
+  "Albany|6|SMARTENERGY": {
+   "on": 1,
+   "t": 1796278044788,
+   "name": "Smart Energy",
+   "tab": 9,
+   "sp": 3.6,
+   "fair": 4.05,
+   "rating": 85.03
   }
  }
 }
