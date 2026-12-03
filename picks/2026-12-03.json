@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T06:03:57.143Z",
+ "saved": "2026-12-03T06:04:03.008Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -163,6 +163,24 @@
    "sp": 2.8,
    "fair": 5.24,
    "rating": 80.76
+  },
+  "Geelong|8|WHISKEYJOE": {
+   "on": 1,
+   "t": 1796277838382,
+   "name": "Whiskey Joe",
+   "tab": 4,
+   "sp": 3.4,
+   "fair": 3.07,
+   "rating": 85.79
+  },
+  "Geelong|8|LEBEAUGOSSE": {
+   "on": 1,
+   "t": 1796277840189,
+   "name": "Le Beau Gosse",
+   "tab": 8,
+   "sp": 6,
+   "fair": 6.38,
+   "rating": 83.81
   }
  }
 }
