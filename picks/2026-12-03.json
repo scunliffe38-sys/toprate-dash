@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T03:56:28.855Z",
+ "saved": "2026-12-03T03:56:37.206Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -55,6 +55,24 @@
    "sp": 4.4,
    "fair": 4.03,
    "rating": 77.24
+  },
+  "Geelong|3|ARTISTICPOWER": {
+   "on": 1,
+   "t": 1796270193185,
+   "name": "Artistic Power",
+   "tab": 4,
+   "sp": 3.8,
+   "fair": 3.29,
+   "rating": 78.33
+  },
+  "Geelong|3|PINAMILLOY": {
+   "on": 1,
+   "t": 1796270194139,
+   "name": "Pinamilloy",
+   "tab": 5,
+   "sp": 2.2,
+   "fair": 3.3,
+   "rating": 78.17
   }
  }
 }
