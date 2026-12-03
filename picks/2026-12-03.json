@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T06:03:50.108Z",
+ "saved": "2026-12-03T06:03:57.143Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -136,6 +136,33 @@
    "sp": 9.5,
    "fair": 9.97,
    "rating": 81.95
+  },
+  "Geelong|7|MRNATURAL": {
+   "on": 1,
+   "t": 1796277831794,
+   "name": "Mr Natural",
+   "tab": 9,
+   "sp": 2.4,
+   "fair": 3.24,
+   "rating": 82.24
+  },
+  "Geelong|7|MISSTORONADO": {
+   "on": 1,
+   "t": 1796277832955,
+   "name": "Miss Toronado",
+   "tab": 7,
+   "sp": 7,
+   "fair": 4.83,
+   "rating": 80.97
+  },
+  "Geelong|7|DYNAMITEDANCER": {
+   "on": 1,
+   "t": 1796277834308,
+   "name": "Dynamite Dancer",
+   "tab": 6,
+   "sp": 2.8,
+   "fair": 5.24,
+   "rating": 80.76
   }
  }
 }
