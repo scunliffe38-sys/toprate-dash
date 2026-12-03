@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T06:04:03.008Z",
+ "saved": "2026-12-03T06:06:35.898Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -181,6 +181,24 @@
    "sp": 6,
    "fair": 6.38,
    "rating": 83.81
+  },
+  "Albany|4|SHOWONTHEROAD": {
+   "on": 1,
+   "t": 1796277991949,
+   "name": "Show On The Road",
+   "tab": 2,
+   "sp": 9,
+   "fair": 3.53,
+   "rating": 77.09
+  },
+  "Albany|4|SHARAMOOSH": {
+   "on": 1,
+   "t": 1796277993376,
+   "name": "Sharamoosh",
+   "tab": 1,
+   "sp": 3.6,
+   "fair": 5.78,
+   "rating": 75.63
   }
  }
 }
