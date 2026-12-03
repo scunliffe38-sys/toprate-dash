@@ -1,26 +1,30 @@
 {
- "started": "2026-12-03T19:06:22",
+ "started": "2026-12-04T03:09:56",
  "dates": [
-  "2026-12-03",
   "2026-12-04",
   "2026-12-05"
  ],
- "reason": "Geelong scratched R8 #18",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 402,
- "rider_share": 1.0,
+ "acceptors": 886,
+ "rider_share": 0.88,
  "extract_max_date": "2026-12-05",
  "card_source": "toprate",
- "extract": "2026-12-02T21:24:50+00:00",
- "finished": "2026-12-03T19:23:35",
+ "extract": "2026-12-03T16:08:03+00:00",
+ "finished": "2026-12-04T04:04:26",
  "going": {
-  "Albany": "Good 4",
-  "Geelong": "Good 3",
-  "Gosford": "Good 4",
-  "Coffs Harbour": "Soft 5",
-  "Townsville": "Good 4"
+  "Randwick": "Soft 5",
+  "Cranbourne": "Soft 5",
+  "Mornington": "Good 4",
+  "Mudgee": "Good 4",
+  "Canberra": "Soft 5",
+  "Sunshine Coast": "Soft 5",
+  "Gatton": "Soft 6",
+  "Port Lincoln": "Good 4",
+  "Fannie Bay": "Synthetic",
+  "Esperance": "Soft 5"
  },
- "scratchings": 71,
- "dashboard": "toprate_week_v2_2026-12-03.html",
- "fingerprint": "a966cb5e1064"
+ "scratchings": 80,
+ "dashboard": "toprate_week_v2_2026-12-04.html",
+ "fingerprint": "0e61f0522cee"
 }
