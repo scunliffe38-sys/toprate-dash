@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T06:03:31.862Z",
+ "saved": "2026-12-03T06:03:36.076Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -109,6 +109,15 @@
    "sp": 2.9,
    "fair": 7.65,
    "rating": 78.48
+  },
+  "Geelong|5|RYANMAN": {
+   "on": 1,
+   "t": 1796277813240,
+   "name": "Ryanman",
+   "tab": 1,
+   "sp": 8,
+   "fair": 7.7,
+   "rating": 78.44
   }
  }
 }
