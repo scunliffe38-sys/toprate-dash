@@ -1,19 +1,19 @@
 {
- "started": "2026-12-04T10:04:23",
+ "started": "2026-12-04T08:26:24",
  "dates": [
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07"
  ],
- "reason": "Fannie Bay Synthetic -> Good; Fannie Bay scratched R2 #8/10",
+ "reason": "morning harvest",
  "status": "ok",
  "acceptors": 886,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-07",
  "card_source": "toprate",
  "extract": "2026-12-03T21:24:31+00:00",
- "finished": "2026-12-04T10:23:42",
+ "finished": "2026-12-04T10:28:18",
  "going": {
   "Randwick": "Good 4",
   "Cranbourne": "Good 4",
@@ -28,5 +28,5 @@
  },
  "scratchings": 197,
  "dashboard": "toprate_week_v2_2026-12-04.html",
- "fingerprint": "dd7b608b6290"
+ "fingerprint": "6cf8ce610f63"
 }
