@@ -1,18 +1,18 @@
 {
- "started": "2026-12-03T17:11:24",
+ "started": "2026-12-03T17:31:02",
  "dates": [
   "2026-12-03",
   "2026-12-04",
   "2026-12-05"
  ],
- "reason": "Geelong Good 4 -> Good 3",
+ "reason": "Geelong scratched R7 #9",
  "status": "ok",
  "acceptors": 402,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-05",
  "card_source": "toprate",
  "extract": "2026-12-02T21:24:50+00:00",
- "finished": "2026-12-03T17:30:31",
+ "finished": "2026-12-03T17:48:46",
  "going": {
   "Geelong": "Good 3",
   "Townsville": "Good 4",
@@ -22,5 +22,5 @@
  },
  "scratchings": 70,
  "dashboard": "toprate_week_v2_2026-12-03.html",
- "fingerprint": "6b2b6d1fb301"
+ "fingerprint": "c1e20c175872"
 }
