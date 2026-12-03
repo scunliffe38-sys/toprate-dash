@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T03:55:51.412Z",
+ "saved": "2026-12-03T03:56:21.133Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -28,6 +28,15 @@
    "sp": 11,
    "fair": 5.98,
    "rating": 69.54
+  },
+  "Geelong|1|TOPSPEED": {
+   "on": 1,
+   "t": 1796270178104,
+   "name": "Top Speed",
+   "tab": 3,
+   "sp": 5,
+   "fair": 9.15,
+   "rating": 68.32
   }
  }
 }
