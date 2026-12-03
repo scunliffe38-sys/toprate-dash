@@ -1,19 +1,19 @@
 {
- "started": "2026-12-04T09:12:02",
+ "started": "2026-12-04T10:04:23",
  "dates": [
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07"
  ],
- "reason": "retry: Gatton Soft 6 -> Good 4; Gatton scratched R1 #12, R2 #14/15/16/17, R3 #2/7/17, R4 #1/7/8/15/17, R5 #14, R6 #15/16/17, R8 #11/17; Sunshine Coast Soft 5 -> Good 4; Sunshine Co",
+ "reason": "Fannie Bay Synthetic -> Good; Fannie Bay scratched R2 #8/10",
  "status": "ok",
  "acceptors": 886,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-07",
  "card_source": "toprate",
  "extract": "2026-12-03T21:24:31+00:00",
- "finished": "2026-12-04T09:32:20",
+ "finished": "2026-12-04T10:23:42",
  "going": {
   "Randwick": "Good 4",
   "Cranbourne": "Good 4",
@@ -23,10 +23,10 @@
   "Sunshine Coast": "Good 4",
   "Gatton": "Good 4",
   "Port Lincoln": "Good 4",
-  "Fannie Bay": "Synthetic",
+  "Fannie Bay": "Good",
   "Esperance": "Soft 5"
  },
- "scratchings": 195,
+ "scratchings": 197,
  "dashboard": "toprate_week_v2_2026-12-04.html",
- "fingerprint": "b4f27a50eacd"
+ "fingerprint": "dd7b608b6290"
 }
