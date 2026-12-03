@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T03:55:48.102Z",
+ "saved": "2026-12-03T03:55:51.412Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -10,6 +10,24 @@
    "sp": 3.5,
    "fair": 3.49,
    "rating": 71.26
+  },
+  "Geelong|1|MINELLO": {
+   "on": 1,
+   "t": 1796270148369,
+   "name": "Minello",
+   "tab": 5,
+   "sp": 3,
+   "fair": 4.32,
+   "rating": 70.69
+  },
+  "Geelong|1|PARAK": {
+   "on": 1,
+   "t": 1796270151289,
+   "name": "Parak",
+   "tab": 2,
+   "sp": 11,
+   "fair": 5.98,
+   "rating": 69.54
   }
  }
 }
