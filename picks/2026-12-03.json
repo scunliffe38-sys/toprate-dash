@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T06:06:51.086Z",
+ "saved": "2026-12-03T06:06:56.135Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -217,6 +217,24 @@
    "sp": 11,
    "fair": 7.97,
    "rating": 74.63
+  },
+  "Albany|5|CALADAN": {
+   "on": 1,
+   "t": 1796278011650,
+   "name": "Caladan",
+   "tab": 4,
+   "sp": 3.2,
+   "fair": 3.4,
+   "rating": 82.25
+  },
+  "Albany|5|PARIAHSTHANKS": {
+   "on": 1,
+   "t": 1796278013296,
+   "name": "Pariah's Thanks",
+   "tab": 7,
+   "sp": 2.8,
+   "fair": 3.64,
+   "rating": 82.07
   }
  }
 }
