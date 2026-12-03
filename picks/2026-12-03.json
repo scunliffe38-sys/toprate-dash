@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T06:07:35.396Z",
+ "saved": "2026-12-03T06:07:41.894Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -262,6 +262,33 @@
    "sp": 2.6,
    "fair": 3.85,
    "rating": 77.56
+  },
+  "Albany|7|TESTYPHAROAH": {
+   "on": 1,
+   "t": 1796278056190,
+   "name": "Testy Pharoah",
+   "tab": 1,
+   "sp": 6.5,
+   "fair": 6.3,
+   "rating": 76.17
+  },
+  "Albany|7|BRAVEWASP": {
+   "on": 1,
+   "t": 1796278057728,
+   "name": "Brave Wasp",
+   "tab": 4,
+   "sp": 7,
+   "fair": 8.26,
+   "rating": 75.4
+  },
+  "Albany|7|SCENICGEORGE": {
+   "on": 1,
+   "t": 1796278059066,
+   "name": "Scenic George",
+   "tab": 2,
+   "sp": 5.5,
+   "fair": 8.89,
+   "rating": 75.18
   }
  }
 }
