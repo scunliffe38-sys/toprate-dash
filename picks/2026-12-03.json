@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T06:03:36.076Z",
+ "saved": "2026-12-03T06:03:43.630Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -118,6 +118,15 @@
    "sp": 8,
    "fair": 7.7,
    "rating": 78.44
+  },
+  "Geelong|6|DESERTANTHEM": {
+   "on": 1,
+   "t": 1796277820773,
+   "name": "Desert Anthem",
+   "tab": 3,
+   "sp": 2.6,
+   "fair": 2.92,
+   "rating": 85.22
   }
  }
 }
