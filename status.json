@@ -1,26 +1,26 @@
 {
- "started": "2026-12-03T12:56:23",
+ "started": "2026-12-03T13:45:35",
  "dates": [
   "2026-12-03",
   "2026-12-04",
   "2026-12-05"
  ],
- "reason": "Townsville Soft 5 -> Good 4",
+ "reason": "Coffs Harbour Soft 6 -> Soft 5",
  "status": "ok",
  "acceptors": 402,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-05",
  "card_source": "toprate",
  "extract": "2026-12-02T21:24:50+00:00",
- "finished": "2026-12-03T13:13:49",
+ "finished": "2026-12-03T14:03:47",
  "going": {
   "Geelong": "Good 4",
   "Gosford": "Good 4",
-  "Coffs Harbour": "Soft 6",
+  "Coffs Harbour": "Soft 5",
   "Townsville": "Good 4",
   "Albany": "Good 4"
  },
  "scratchings": 68,
  "dashboard": "toprate_week_v2_2026-12-03.html",
- "fingerprint": "db0695fab76f"
+ "fingerprint": "93d58c9b340a"
 }
