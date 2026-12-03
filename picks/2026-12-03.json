@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T06:06:35.898Z",
+ "saved": "2026-12-03T06:06:51.086Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -199,6 +199,24 @@
    "sp": 3.6,
    "fair": 5.78,
    "rating": 75.63
+  },
+  "Albany|4|SWINGDANCER": {
+   "on": 1,
+   "t": 1796278007414,
+   "name": "Swing Dancer",
+   "tab": 6,
+   "sp": 4.6,
+   "fair": 7.92,
+   "rating": 74.7
+  },
+  "Albany|4|SHOOTTOFAME": {
+   "on": 1,
+   "t": 1796278008264,
+   "name": "Shoot To Fame",
+   "tab": 5,
+   "sp": 11,
+   "fair": 7.97,
+   "rating": 74.63
   }
  }
 }
