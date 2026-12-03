@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T06:03:27.781Z",
+ "saved": "2026-12-03T06:03:31.862Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -91,6 +91,24 @@
    "sp": 3.3,
    "fair": 3.69,
    "rating": 80.55
+  },
+  "Geelong|5|STRANGETHINGDESIRE": {
+   "on": 1,
+   "t": 1796277807908,
+   "name": "Strangethingdesire",
+   "tab": 5,
+   "sp": 12,
+   "fair": 6.21,
+   "rating": 79.1
+  },
+  "Geelong|5|NOTHINWONGHERE": {
+   "on": 1,
+   "t": 1796277809020,
+   "name": "Nothin' Wong Here",
+   "tab": 6,
+   "sp": 2.9,
+   "fair": 7.65,
+   "rating": 78.48
   }
  }
 }
