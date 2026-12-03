@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T06:07:27.638Z",
+ "saved": "2026-12-03T06:07:35.396Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -253,6 +253,15 @@
    "sp": 3.6,
    "fair": 4.05,
    "rating": 85.03
+  },
+  "Albany|7|GOLDENCHATTER": {
+   "on": 1,
+   "t": 1796278052544,
+   "name": "Golden Chatter",
+   "tab": 5,
+   "sp": 2.6,
+   "fair": 3.85,
+   "rating": 77.56
   }
  }
 }
