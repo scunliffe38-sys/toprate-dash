@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T03:56:37.206Z",
+ "saved": "2026-12-03T03:57:46.952Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -73,6 +73,15 @@
    "sp": 2.2,
    "fair": 3.3,
    "rating": 78.17
+  },
+  "Geelong|4|STONEFLIGHT": {
+   "on": 1,
+   "t": 1796270263775,
+   "name": "Stoneflight",
+   "tab": 8,
+   "sp": 1.7,
+   "fair": 1.58,
+   "rating": 76.91
   }
  }
 }
