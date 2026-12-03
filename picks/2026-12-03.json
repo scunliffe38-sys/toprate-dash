@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "saved": "2026-12-03T03:56:21.133Z",
+ "saved": "2026-12-03T03:56:28.855Z",
  "picks": {
   "Geelong|1|KIRKSTONE": {
    "on": 1,
@@ -37,6 +37,24 @@
    "sp": 5,
    "fair": 9.15,
    "rating": 68.32
+  },
+  "Geelong|2|VERISMO": {
+   "on": 1,
+   "t": 1796270183725,
+   "name": "Verismo",
+   "tab": 5,
+   "sp": 2.3,
+   "fair": 3,
+   "rating": 78.1
+  },
+  "Geelong|2|TIFFANY": {
+   "on": 1,
+   "t": 1796270185804,
+   "name": "Tiffany",
+   "tab": 11,
+   "sp": 4.4,
+   "fair": 4.03,
+   "rating": 77.24
   }
  }
 }
