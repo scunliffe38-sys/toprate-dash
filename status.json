@@ -1,26 +1,26 @@
 {
- "started": "2026-12-03T17:31:02",
+ "started": "2026-12-03T19:06:22",
  "dates": [
   "2026-12-03",
   "2026-12-04",
   "2026-12-05"
  ],
- "reason": "Geelong scratched R7 #9",
+ "reason": "Geelong scratched R8 #18",
  "status": "ok",
  "acceptors": 402,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-05",
  "card_source": "toprate",
  "extract": "2026-12-02T21:24:50+00:00",
- "finished": "2026-12-03T17:48:46",
+ "finished": "2026-12-03T19:23:35",
  "going": {
-  "Geelong": "Good 3",
-  "Townsville": "Good 4",
   "Albany": "Good 4",
+  "Geelong": "Good 3",
   "Gosford": "Good 4",
-  "Coffs Harbour": "Soft 5"
+  "Coffs Harbour": "Soft 5",
+  "Townsville": "Good 4"
  },
- "scratchings": 70,
+ "scratchings": 71,
  "dashboard": "toprate_week_v2_2026-12-03.html",
- "fingerprint": "c1e20c175872"
+ "fingerprint": "a966cb5e1064"
 }
