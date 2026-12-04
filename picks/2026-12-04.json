@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T07:36:51.218Z",
+ "saved": "2026-12-04T07:36:59.494Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -496,6 +496,24 @@
    "sp": 3.6,
    "fair": 4.7,
    "rating": 77.46
+  },
+  "Esperance|6|MEATPIEARTIE": {
+   "on": 1,
+   "t": 1796369814470,
+   "name": "Meat Pie Artie",
+   "tab": 4,
+   "sp": 1.5,
+   "fair": 1.79,
+   "rating": 87.32
+  },
+  "Esperance|6|THESHOWVINIST": {
+   "on": 1,
+   "t": 1796369816671,
+   "name": "The Showvinist",
+   "tab": 7,
+   "sp": 6,
+   "fair": 9.96,
+   "rating": 82.49
   }
  }
 }
