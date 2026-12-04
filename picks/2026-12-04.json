@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:26:25.612Z",
+ "saved": "2026-12-04T06:26:45.691Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -424,6 +424,15 @@
    "sp": 1.5,
    "fair": 2.01,
    "rating": 87.75
+  },
+  "Sunshine Coast|4|MAKEMEGREAT": {
+   "on": 1,
+   "t": 1796365602854,
+   "name": "Make Me Great",
+   "tab": 6,
+   "sp": 3.5,
+   "fair": 3.82,
+   "rating": 83.29
   }
  }
 }
