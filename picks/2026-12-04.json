@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:26:19.861Z",
+ "saved": "2026-12-04T06:26:25.612Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -415,6 +415,15 @@
    "sp": 6.5,
    "fair": 8.61,
    "rating": 74.24
+  },
+  "Sunshine Coast|3|CABALETTO": {
+   "on": 1,
+   "t": 1796365582775,
+   "name": "Cabaletto",
+   "tab": 2,
+   "sp": 1.5,
+   "fair": 2.01,
+   "rating": 87.75
   }
  }
 }
