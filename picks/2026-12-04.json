@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:26:57.425Z",
+ "saved": "2026-12-04T07:36:41.059Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -442,6 +442,15 @@
    "sp": 2.5,
    "fair": 3.85,
    "rating": 83.14
+  },
+  "Esperance|4|SILENTAMARDA": {
+   "on": 1,
+   "t": 1796369798030,
+   "name": "Silent Amarda",
+   "tab": 8,
+   "sp": 6.5,
+   "fair": 9.44,
+   "rating": 74.66
   }
  }
 }
