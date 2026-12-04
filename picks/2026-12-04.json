@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:19:03.942Z",
+ "saved": "2026-12-04T06:19:07.726Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -298,6 +298,15 @@
    "sp": 6.5,
    "fair": 3.83,
    "rating": 88.21
+  },
+  "Cranbourne|3|CHASINGRAINBOWS": {
+   "on": 1,
+   "t": 1796365144884,
+   "name": "Chasing Rainbows",
+   "tab": 7,
+   "sp": 4,
+   "fair": 6.75,
+   "rating": 86.41
   }
  }
 }
