@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:18:21.194Z",
+ "saved": "2026-12-04T06:18:39.587Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -262,6 +262,15 @@
    "sp": 3.3,
    "fair": 5.4,
    "rating": 72.04
+  },
+  "Cranbourne|2|HAVINGAVERYGOODDAY": {
+   "on": 1,
+   "t": 1796365116727,
+   "name": "Havingaverygoodday",
+   "tab": 4,
+   "sp": 3.7,
+   "fair": 4.31,
+   "rating": 71.96
   }
  }
 }
