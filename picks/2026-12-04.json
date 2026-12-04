@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T07:36:41.059Z",
+ "saved": "2026-12-04T07:36:46.293Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -451,6 +451,33 @@
    "sp": 6.5,
    "fair": 9.44,
    "rating": 74.66
+  },
+  "Esperance|4|JOYHOUSEROCK": {
+   "on": 1,
+   "t": 1796369801623,
+   "name": "Joyhouse Rock",
+   "tab": 6,
+   "sp": 5,
+   "fair": 10.96,
+   "rating": 74.26
+  },
+  "Esperance|4|GUARDTHEMULLAH": {
+   "on": 1,
+   "t": 1796369802773,
+   "name": "Guard The Mullah",
+   "tab": 1,
+   "sp": 8,
+   "fair": 5.77,
+   "rating": 76.04
+  },
+  "Esperance|4|VIENNACALLING": {
+   "on": 1,
+   "t": 1796369803408,
+   "name": "Vienna Calling",
+   "tab": 5,
+   "sp": 2.5,
+   "fair": 3.28,
+   "rating": 77.61
   }
  }
 }
