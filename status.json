@@ -1,19 +1,19 @@
 {
- "started": "2026-12-04T08:26:24",
+ "started": "2026-12-04T11:55:25",
  "dates": [
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07"
  ],
- "reason": "morning harvest",
+ "reason": "Esperance Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 886,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-07",
  "card_source": "toprate",
  "extract": "2026-12-03T21:24:31+00:00",
- "finished": "2026-12-04T10:28:18",
+ "finished": "2026-12-04T12:13:32",
  "going": {
   "Randwick": "Good 4",
   "Cranbourne": "Good 4",
@@ -24,9 +24,9 @@
   "Gatton": "Good 4",
   "Port Lincoln": "Good 4",
   "Fannie Bay": "Good",
-  "Esperance": "Soft 5"
+  "Esperance": "Good 4"
  },
  "scratchings": 197,
  "dashboard": "toprate_week_v2_2026-12-04.html",
- "fingerprint": "6cf8ce610f63"
+ "fingerprint": "b4bb2bf48117"
 }
