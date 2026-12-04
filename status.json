@@ -1,32 +1,32 @@
 {
- "started": "2026-12-04T17:49:28",
+ "started": "2026-12-04T18:50:27",
  "dates": [
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07"
  ],
- "reason": "Gatton Good 4 -> Good 3",
+ "reason": "Cranbourne scratched R2 #4/5",
  "status": "ok",
  "acceptors": 886,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-07",
  "card_source": "toprate",
  "extract": "2026-12-03T21:24:31+00:00",
- "finished": "2026-12-04T18:07:21",
+ "finished": "2026-12-04T19:07:53",
  "going": {
-  "Randwick": "Good 4",
   "Cranbourne": "Good 4",
-  "Mudgee": "Good 3",
   "Sunshine Coast": "Good 4",
-  "Gatton": "Good 3",
   "Esperance": "Good 4",
+  "Randwick": "Good 4",
   "Mornington": "Good 3",
+  "Mudgee": "Good 3",
   "Canberra": "Good 4",
+  "Gatton": "Good 3",
   "Port Lincoln": "Good 4",
   "Fannie Bay": "Good"
  },
- "scratchings": 204,
+ "scratchings": 207,
  "dashboard": "toprate_week_v2_2026-12-04.html",
- "fingerprint": "2a3c59895841"
+ "fingerprint": "5dce38362126"
 }
