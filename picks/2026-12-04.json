@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T03:34:11.739Z",
+ "saved": "2026-12-04T03:34:16.190Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -181,6 +181,15 @@
    "sp": 8.5,
    "fair": 6.99,
    "rating": 77.71
+  },
+  "Mornington|8|NEOTROPICAL": {
+   "on": 1,
+   "t": 1796355253004,
+   "name": "Neotropical",
+   "tab": 12,
+   "sp": 4.8,
+   "fair": 3.84,
+   "rating": 81.7
   }
  }
 }
