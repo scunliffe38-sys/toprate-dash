@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T09:08:03.116Z",
+ "saved": "2026-12-04T09:08:23.273Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -775,6 +775,42 @@
    "sp": 7,
    "fair": 11.37,
    "rating": 79.36
+  },
+  "Sunshine Coast|8|MISSDYNAMO": {
+   "on": 1,
+   "t": 1796375300089,
+   "name": "Miss Dynamo",
+   "tab": 12,
+   "sp": 8.5,
+   "fair": 10.05,
+   "rating": 78.8
+  },
+  "Sunshine Coast|8|MAKAMAE": {
+   "on": 1,
+   "t": 1796375300089,
+   "name": "Makamae",
+   "tab": 6,
+   "sp": 5,
+   "fair": 11.66,
+   "rating": 78.42
+  },
+  "Sunshine Coast|8|LORDPROTECTOR": {
+   "on": 1,
+   "t": 1796375300089,
+   "name": "Lord Protector",
+   "tab": 14,
+   "sp": 17,
+   "fair": 18.69,
+   "rating": 77.23
+  },
+  "Sunshine Coast|8|TARADALE": {
+   "on": 1,
+   "t": 1796375300089,
+   "name": "Taradale",
+   "tab": 9,
+   "sp": 16,
+   "fair": 34.21,
+   "rating": 75.7
   }
  }
 }
