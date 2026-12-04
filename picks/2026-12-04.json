@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T03:34:34.394Z",
+ "saved": "2026-12-04T05:33:44.724Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -199,6 +199,42 @@
    "sp": 3.5,
    "fair": 5.15,
    "rating": 80.82
+  },
+  "Randwick|3|ROSEWATER": {
+   "on": 1,
+   "t": 1796362417110,
+   "name": "Rose Water",
+   "tab": 3,
+   "sp": 3.2,
+   "fair": 3.98,
+   "rating": 83.24
+  },
+  "Randwick|3|HUMANITY": {
+   "on": 1,
+   "t": 1796362418734,
+   "name": "Humanity",
+   "tab": 1,
+   "sp": 4.6,
+   "fair": 4.71,
+   "rating": 82.78
+  },
+  "Randwick|3|MOANAGOLD": {
+   "on": 1,
+   "t": 1796362421160,
+   "name": "Moana Gold",
+   "tab": 8,
+   "sp": 4.2,
+   "fair": 6.34,
+   "rating": 81.96
+  },
+  "Randwick|3|OKAMISTAR": {
+   "on": 1,
+   "t": 1796362422161,
+   "name": "Okami Star",
+   "tab": 6,
+   "sp": 5,
+   "fair": 7.53,
+   "rating": 81.47
   }
  }
 }
