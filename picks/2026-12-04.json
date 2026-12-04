@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T07:36:46.293Z",
+ "saved": "2026-12-04T07:36:51.218Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -478,6 +478,24 @@
    "sp": 2.5,
    "fair": 3.28,
    "rating": 77.61
+  },
+  "Esperance|5|ILLKEEPHALF": {
+   "on": 1,
+   "t": 1796369807475,
+   "name": "I'll Keep Half",
+   "tab": 3,
+   "sp": 3.9,
+   "fair": 3.19,
+   "rating": 78.51
+  },
+  "Esperance|5|HIGHLANDJEUNEY": {
+   "on": 1,
+   "t": 1796369808121,
+   "name": "Highland Jeuney",
+   "tab": 2,
+   "sp": 3.6,
+   "fair": 4.7,
+   "rating": 77.46
   }
  }
 }
