@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:18:02.397Z",
+ "saved": "2026-12-04T06:18:21.194Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -253,6 +253,15 @@
    "sp": 3.2,
    "fair": 3.24,
    "rating": 73.72
+  },
+  "Cranbourne|1|BURSTOFLIGHT": {
+   "on": 1,
+   "t": 1796365098364,
+   "name": "Burst Of Light",
+   "tab": 1,
+   "sp": 3.3,
+   "fair": 5.4,
+   "rating": 72.04
   }
  }
 }
