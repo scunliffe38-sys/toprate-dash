@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:26:45.691Z",
+ "saved": "2026-12-04T06:26:57.425Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -433,6 +433,15 @@
    "sp": 3.5,
    "fair": 3.82,
    "rating": 83.29
+  },
+  "Sunshine Coast|4|CREATIVITYMISS": {
+   "on": 1,
+   "t": 1796365614566,
+   "name": "Creativity Miss",
+   "tab": 9,
+   "sp": 2.5,
+   "fair": 3.85,
+   "rating": 83.14
   }
  }
 }
