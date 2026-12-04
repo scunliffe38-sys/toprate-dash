@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T09:08:23.273Z",
+ "saved": "2026-12-04T09:08:29.234Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -811,6 +811,15 @@
    "sp": 16,
    "fair": 34.21,
    "rating": 75.7
+  },
+  "Sunshine Coast|8|DONSTEFANO": {
+   "on": 1,
+   "t": 1796375305796,
+   "name": "Don Stefano",
+   "tab": 7,
+   "sp": 4.2,
+   "fair": 4.04,
+   "rating": 81.1
   }
  }
 }
