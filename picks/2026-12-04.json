@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T02:04:16.415Z",
+ "saved": "2026-12-04T02:04:22.079Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -28,6 +28,15 @@
    "sp": 4.2,
    "fair": 4.07,
    "rating": 73.52
+  },
+  "Mornington|2|WINNERDRAGON": {
+   "on": 1,
+   "t": 1796349858979,
+   "name": "Winner Dragon",
+   "tab": 6,
+   "sp": 3.9,
+   "fair": 4.27,
+   "rating": 73.37
   }
  }
 }
