@@ -1,23 +1,23 @@
 {
- "started": "2026-12-04T14:10:25",
+ "started": "2026-12-04T15:03:25",
  "dates": [
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07"
  ],
- "reason": "Canberra Soft 5 -> Good 4",
+ "reason": "Mudgee scratched R4 #7",
  "status": "ok",
  "acceptors": 886,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-07",
  "card_source": "toprate",
  "extract": "2026-12-03T21:24:31+00:00",
- "finished": "2026-12-04T14:28:00",
+ "finished": "2026-12-04T15:21:15",
  "going": {
   "Randwick": "Good 4",
   "Cranbourne": "Good 4",
-  "Mornington": "Good 4",
+  "Mornington": "Good 3",
   "Mudgee": "Good 3",
   "Canberra": "Good 4",
   "Sunshine Coast": "Good 4",
@@ -26,7 +26,7 @@
   "Fannie Bay": "Good",
   "Esperance": "Good 4"
  },
- "scratchings": 199,
+ "scratchings": 200,
  "dashboard": "toprate_week_v2_2026-12-04.html",
- "fingerprint": "9cf24cdd5b24"
+ "fingerprint": "4852f5830563"
 }
