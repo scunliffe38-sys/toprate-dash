@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T03:33:48.264Z",
+ "saved": "2026-12-04T03:33:53.219Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -127,6 +127,15 @@
    "sp": 3.1,
    "fair": 4.21,
    "rating": 83.05
+  },
+  "Mornington|6|LOTTAROC": {
+   "on": 1,
+   "t": 1796355230073,
+   "name": "Lottaroc",
+   "tab": 10,
+   "sp": 6.5,
+   "fair": 10.35,
+   "rating": 80.43
   }
  }
 }
