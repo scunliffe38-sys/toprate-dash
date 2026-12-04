@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T05:33:44.724Z",
+ "saved": "2026-12-04T05:33:48.841Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -235,6 +235,15 @@
    "sp": 5,
    "fair": 7.53,
    "rating": 81.47
+  },
+  "Randwick|4|JABALSHADA": {
+   "on": 1,
+   "t": 1796362426015,
+   "name": "Jabal Shada",
+   "tab": 9,
+   "sp": 3.4,
+   "fair": 4.33,
+   "rating": 82.84
   }
  }
 }
