@@ -1,19 +1,19 @@
 {
- "started": "2026-12-04T12:34:20",
+ "started": "2026-12-04T13:08:24",
  "dates": [
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07"
  ],
- "reason": "Mudgee Good 4 -> Good 3",
+ "reason": "Sunshine Coast scratched R2 #13",
  "status": "ok",
  "acceptors": 886,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-07",
  "card_source": "toprate",
  "extract": "2026-12-03T21:24:31+00:00",
- "finished": "2026-12-04T12:51:46",
+ "finished": "2026-12-04T13:25:53",
  "going": {
   "Randwick": "Good 4",
   "Cranbourne": "Good 4",
@@ -26,7 +26,7 @@
   "Fannie Bay": "Good",
   "Esperance": "Good 4"
  },
- "scratchings": 197,
+ "scratchings": 198,
  "dashboard": "toprate_week_v2_2026-12-04.html",
- "fingerprint": "9431efc46fc5"
+ "fingerprint": "4b9a7a1ad088"
 }
