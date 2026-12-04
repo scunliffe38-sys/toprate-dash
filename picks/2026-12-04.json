@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T08:09:46.055Z",
+ "saved": "2026-12-04T08:09:49.917Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -577,6 +577,15 @@
    "sp": 7.5,
    "fair": 9.84,
    "rating": 82.5
+  },
+  "Cranbourne|6|LUCKYSINGLE": {
+   "on": 1,
+   "t": 1796371787013,
+   "name": "Lucky Single",
+   "tab": 7,
+   "sp": 1.8,
+   "fair": 1.7,
+   "rating": 87.04
   }
  }
 }
