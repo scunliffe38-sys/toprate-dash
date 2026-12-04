@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T08:10:21.960Z",
+ "saved": "2026-12-04T09:07:01.037Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -649,6 +649,42 @@
    "sp": 5,
    "fair": 8.13,
    "rating": 84.63
+  },
+  "Sunshine Coast|5|LIMERO": {
+   "on": 1,
+   "t": 1796375217172,
+   "name": "Limero",
+   "tab": 5,
+   "sp": 5.5,
+   "fair": 5.1,
+   "rating": 79.27
+  },
+  "Sunshine Coast|5|BENTBRIDGE": {
+   "on": 1,
+   "t": 1796375217172,
+   "name": "Bent Bridge",
+   "tab": 6,
+   "sp": 6,
+   "fair": 5.32,
+   "rating": 79.18
+  },
+  "Sunshine Coast|5|MEETGEORGE": {
+   "on": 1,
+   "t": 1796375217172,
+   "name": "Meet George",
+   "tab": 8,
+   "sp": 4.2,
+   "fair": 9.47,
+   "rating": 77.67
+  },
+  "Sunshine Coast|5|SPEEDMAP": {
+   "on": 1,
+   "t": 1796375217172,
+   "name": "Speed Map",
+   "tab": 4,
+   "sp": 23,
+   "fair": 19,
+   "rating": 75.83
   }
  }
 }
