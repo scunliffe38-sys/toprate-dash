@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T08:10:04.509Z",
+ "saved": "2026-12-04T08:10:17.654Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -604,6 +604,33 @@
    "sp": 8.5,
    "fair": 5.58,
    "rating": 85.53
+  },
+  "Cranbourne|8|LADYLOLA": {
+   "on": 1,
+   "t": 1796371810091,
+   "name": "Lady Lola",
+   "tab": 9,
+   "sp": 6,
+   "fair": 2.66,
+   "rating": 88.44
+  },
+  "Cranbourne|8|ASTIQUER": {
+   "on": 1,
+   "t": 1796371812450,
+   "name": "Astiquer",
+   "tab": 5,
+   "sp": 4.8,
+   "fair": 6.91,
+   "rating": 85.18
+  },
+  "Cranbourne|8|ONAVUITTON": {
+   "on": 1,
+   "t": 1796371814334,
+   "name": "Onavuitton",
+   "tab": 1,
+   "sp": 3.9,
+   "fair": 7.05,
+   "rating": 85.12
   }
  }
 }
