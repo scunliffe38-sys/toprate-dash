@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T02:03:47.472Z",
+ "saved": "2026-12-04T02:04:16.415Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -19,6 +19,15 @@
    "sp": 5.5,
    "fair": 5.12,
    "rating": 79.81
+  },
+  "Mornington|2|EXCELAMIDAS": {
+   "on": 1,
+   "t": 1796349853240,
+   "name": "Excelamidas",
+   "tab": 3,
+   "sp": 4.2,
+   "fair": 4.07,
+   "rating": 73.52
   }
  }
 }
