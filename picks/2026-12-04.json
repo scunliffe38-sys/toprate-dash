@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T02:05:29.127Z",
+ "saved": "2026-12-04T02:06:38.481Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -64,6 +64,15 @@
    "sp": 2.5,
    "fair": 2.26,
    "rating": 77.3
+  },
+  "Mornington|4|HATTITUDE": {
+   "on": 1,
+   "t": 1796349995179,
+   "name": "Hattitude",
+   "tab": 6,
+   "sp": 7,
+   "fair": 13.81,
+   "rating": 71.47
   }
  }
 }
