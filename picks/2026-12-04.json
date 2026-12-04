@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T02:04:22.079Z",
+ "saved": "2026-12-04T02:04:45.802Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -37,6 +37,15 @@
    "sp": 3.9,
    "fair": 4.27,
    "rating": 73.37
+  },
+  "Mornington|2|WEWILLSEE": {
+   "on": 1,
+   "t": 1796349882712,
+   "name": "Wewillsee",
+   "tab": 5,
+   "sp": 2.6,
+   "fair": 4.37,
+   "rating": 73.3
   }
  }
 }
