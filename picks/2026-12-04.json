@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:19:54.179Z",
+ "saved": "2026-12-04T06:26:00.270Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -343,6 +343,33 @@
    "sp": 3.9,
    "fair": 6.43,
    "rating": 84.2
+  },
+  "Sunshine Coast|1|THEHUTTMEN": {
+   "on": 1,
+   "t": 1796365553761,
+   "name": "The Huttmen",
+   "tab": 6,
+   "sp": 1.95,
+   "fair": 2.72,
+   "rating": 66.54
+  },
+  "Sunshine Coast|1|REELPATIENCE": {
+   "on": 1,
+   "t": 1796365555261,
+   "name": "Reel Patience",
+   "tab": 4,
+   "sp": 6,
+   "fair": 4.97,
+   "rating": 64.73
+  },
+  "Sunshine Coast|1|SILVERTAIL": {
+   "on": 1,
+   "t": 1796365557309,
+   "name": "Silvertail",
+   "tab": 7,
+   "sp": 8.5,
+   "fair": 8.04,
+   "rating": 63.29
   }
  }
 }
