@@ -1,19 +1,19 @@
 {
- "started": "2026-12-04T18:50:27",
+ "started": "2026-12-04T19:09:02",
  "dates": [
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07"
  ],
- "reason": "Cranbourne scratched R2 #4/5",
+ "reason": "Sunshine Coast scratched R1 #1",
  "status": "ok",
  "acceptors": 886,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-07",
  "card_source": "toprate",
  "extract": "2026-12-03T21:24:31+00:00",
- "finished": "2026-12-04T19:07:53",
+ "finished": "2026-12-04T19:26:55",
  "going": {
   "Cranbourne": "Good 4",
   "Sunshine Coast": "Good 4",
@@ -28,5 +28,5 @@
  },
  "scratchings": 207,
  "dashboard": "toprate_week_v2_2026-12-04.html",
- "fingerprint": "5dce38362126"
+ "fingerprint": "076a056b06a2"
 }
