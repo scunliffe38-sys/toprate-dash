@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T09:07:01.037Z",
+ "saved": "2026-12-04T09:07:26.165Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -685,6 +685,42 @@
    "sp": 23,
    "fair": 19,
    "rating": 75.83
+  },
+  "Sunshine Coast|6|ACAPULCOGIRL": {
+   "on": 1,
+   "t": 1796375242936,
+   "name": "Acapulco Girl",
+   "tab": 11,
+   "sp": 4,
+   "fair": 4.94,
+   "rating": 87.04
+  },
+  "Sunshine Coast|6|SHAKO": {
+   "on": 1,
+   "t": 1796375242936,
+   "name": "Shako",
+   "tab": 5,
+   "sp": 5.5,
+   "fair": 4.94,
+   "rating": 87.03
+  },
+  "Sunshine Coast|6|POCKETFULL": {
+   "on": 1,
+   "t": 1796375242936,
+   "name": "Pocket Full",
+   "tab": 4,
+   "sp": 3,
+   "fair": 6.61,
+   "rating": 86.21
+  },
+  "Sunshine Coast|6|JOYAPLENTY": {
+   "on": 1,
+   "t": 1796375242937,
+   "name": "Joy A Plenty",
+   "tab": 13,
+   "sp": 15,
+   "fair": 14.04,
+   "rating": 84.15
   }
  }
 }
