@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T03:33:31.511Z",
+ "saved": "2026-12-04T03:33:43.951Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -109,6 +109,15 @@
    "sp": 6,
    "fair": 5.24,
    "rating": 77.84
+  },
+  "Mornington|6|AUBAINE": {
+   "on": 1,
+   "t": 1796355220866,
+   "name": "Aubaine",
+   "tab": 2,
+   "sp": 3.2,
+   "fair": 3.2,
+   "rating": 83.88
   }
  }
 }
