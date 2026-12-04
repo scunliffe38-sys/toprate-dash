@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T03:33:56.914Z",
+ "saved": "2026-12-04T03:34:06.579Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -145,6 +145,24 @@
    "sp": 10,
    "fair": 11.3,
    "rating": 80.17
+  },
+  "Mornington|7|MARILYNSEDGE": {
+   "on": 1,
+   "t": 1796355241116,
+   "name": "Marilyn's Edge",
+   "tab": 1,
+   "sp": 5.5,
+   "fair": 4.6,
+   "rating": 78.97
+  },
+  "Mornington|7|PINOTFORMIKE": {
+   "on": 1,
+   "t": 1796355243525,
+   "name": "Pinot For Mike",
+   "tab": 8,
+   "sp": 3.6,
+   "fair": 5.73,
+   "rating": 78.34
   }
  }
 }
