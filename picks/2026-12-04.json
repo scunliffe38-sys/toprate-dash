@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T08:09:59.956Z",
+ "saved": "2026-12-04T08:10:04.509Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -595,6 +595,15 @@
    "sp": 2.6,
    "fair": 3.27,
    "rating": 87.17
+  },
+  "Cranbourne|7|ALEXANDERTHEGREAT": {
+   "on": 1,
+   "t": 1796371801670,
+   "name": "Alexander Thegreat",
+   "tab": 5,
+   "sp": 8.5,
+   "fair": 5.58,
+   "rating": 85.53
   }
  }
 }
