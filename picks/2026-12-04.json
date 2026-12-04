@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T02:05:13.821Z",
+ "saved": "2026-12-04T02:05:29.127Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -55,6 +55,15 @@
    "sp": 1.2,
    "fair": 1.66,
    "rating": 79.56
+  },
+  "Mornington|4|MUMBAIMAHARANI": {
+   "on": 1,
+   "t": 1796349926048,
+   "name": "Mumbai Maharani",
+   "tab": 4,
+   "sp": 2.5,
+   "fair": 2.26,
+   "rating": 77.3
   }
  }
 }
