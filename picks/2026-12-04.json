@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:19:07.726Z",
+ "saved": "2026-12-04T06:19:11.139Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -307,6 +307,15 @@
    "sp": 4,
    "fair": 6.75,
    "rating": 86.41
+  },
+  "Cranbourne|3|BARDIASDREAM": {
+   "on": 1,
+   "t": 1796365148301,
+   "name": "Bardia's Dream",
+   "tab": 4,
+   "sp": 6.5,
+   "fair": 7.74,
+   "rating": 85.95
   }
  }
 }
