@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T07:37:08.431Z",
+ "saved": "2026-12-04T08:09:28.895Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -541,6 +541,33 @@
    "sp": 4,
    "fair": 7.86,
    "rating": 78.11
+  },
+  "Cranbourne|5|HEADBANGER": {
+   "on": 1,
+   "t": 1796371758143,
+   "name": "Headbanger",
+   "tab": 3,
+   "sp": 4.8,
+   "fair": 4.81,
+   "rating": 84.71
+  },
+  "Cranbourne|5|CHANDLER": {
+   "on": 1,
+   "t": 1796371764698,
+   "name": "Chandler",
+   "tab": 4,
+   "sp": 1.75,
+   "fair": 2.3,
+   "rating": 87.08
+  },
+  "Cranbourne|5|BLETHYN": {
+   "on": 1,
+   "t": 1796371766376,
+   "name": "Blethyn",
+   "tab": 1,
+   "sp": 7.5,
+   "fair": 7.39,
+   "rating": 83.38
   }
  }
 }
