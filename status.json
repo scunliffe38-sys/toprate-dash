@@ -1,33 +1,35 @@
 {
- "started": "2026-12-05T03:10:29",
+ "started": "2026-12-05T09:27:02",
  "dates": [
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
- "reason": "overnight harvest",
+ "reason": "retry: Toowoomba scratched R1 #4, R2 #12, R3 #12/13/14, R4 #11/12/13/14, R5 #9/10/11/12/13, R6 #10/11/12/13/14",
  "status": "ok",
  "acceptors": 1640,
- "rider_share": 0.9,
- "extract_max_date": "2026-12-07",
+ "rider_share": 0.99,
+ "extract_max_date": "2026-12-08",
  "card_source": "toprate",
- "extract": "2026-12-04T16:08:37+00:00",
- "finished": "2026-12-05T04:24:48",
+ "extract": "2026-12-04T21:39:37+00:00",
+ "finished": "2026-12-05T09:50:36",
  "going": {
-  "Ballarat": "Soft 5",
-  "Rosehill": "Soft 5",
+  "Ballarat": "Good 4",
+  "Rosehill": "Good 4",
   "Doomben": "Soft 5",
   "Morphettville": "Soft 5",
   "Ascot": "Soft 5",
   "Wangaratta": "Good 4",
-  "Newcastle": "Good 4",
-  "Albury": "Soft 5",
+  "Newcastle": "Soft 5",
+  "Albury": "Good 4",
   "Tab Park Gold Coast": "Soft 5",
   "Toowoomba": "Good 4",
   "Geraldton": "Good 4",
-  "Gunnedah": "Good 4"
+  "Gunnedah": "Soft 7",
+  "Pioneer Park": "Good"
  },
- "scratchings": 144,
+ "scratchings": 281,
  "dashboard": "toprate_week_v2_2026-12-05.html",
- "fingerprint": "0b05bb75a072"
+ "fingerprint": "ad1ee021f895"
 }
