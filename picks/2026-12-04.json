@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T08:09:28.895Z",
+ "saved": "2026-12-04T08:09:46.055Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -568,6 +568,15 @@
    "sp": 7.5,
    "fair": 7.39,
    "rating": 83.38
+  },
+  "Cranbourne|5|VIASAIN": {
+   "on": 1,
+   "t": 1796371783171,
+   "name": "Viasain",
+   "tab": 5,
+   "sp": 7.5,
+   "fair": 9.84,
+   "rating": 82.5
   }
  }
 }
