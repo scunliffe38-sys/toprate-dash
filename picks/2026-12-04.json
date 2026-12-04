@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T02:04:45.802Z",
+ "saved": "2026-12-04T02:05:13.821Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -46,6 +46,15 @@
    "sp": 2.6,
    "fair": 4.37,
    "rating": 73.3
+  },
+  "Mornington|3|WEEPINGWONDER": {
+   "on": 1,
+   "t": 1796349910691,
+   "name": "Weeping Wonder",
+   "tab": 7,
+   "sp": 1.2,
+   "fair": 1.66,
+   "rating": 79.56
   }
  }
 }
