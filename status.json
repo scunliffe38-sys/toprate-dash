@@ -1,19 +1,19 @@
 {
- "started": "2026-12-05T09:51:02",
+ "started": "2026-12-05T08:41:32",
  "dates": [
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Pioneer Park going Good; Pioneer Park scratched R4 #8, R6 #1",
+ "reason": "morning harvest",
  "status": "ok",
  "acceptors": 1640,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-04T21:39:37+00:00",
- "finished": "2026-12-05T10:15:27",
+ "finished": "2026-12-05T10:36:24",
  "going": {
   "Ballarat": "Good 4",
   "Rosehill": "Good 4",
@@ -29,7 +29,7 @@
   "Gunnedah": "Soft 7",
   "Pioneer Park": "Good"
  },
- "scratchings": 281,
+ "scratchings": 282,
  "dashboard": "toprate_week_v2_2026-12-05.html",
- "fingerprint": "6f148d4da35a"
+ "fingerprint": "1d38b562d27c"
 }
