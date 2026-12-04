@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:26:00.270Z",
+ "saved": "2026-12-04T06:26:15.066Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -370,6 +370,33 @@
    "sp": 8.5,
    "fair": 8.04,
    "rating": 63.29
+  },
+  "Sunshine Coast|2|BOMBPERIGNON": {
+   "on": 1,
+   "t": 1796365568069,
+   "name": "Bomb Perignon",
+   "tab": 8,
+   "sp": 3.8,
+   "fair": 5.02,
+   "rating": 75.71
+  },
+  "Sunshine Coast|2|MRHILTON": {
+   "on": 1,
+   "t": 1796365570346,
+   "name": "Mr Hilton",
+   "tab": 3,
+   "sp": 5.5,
+   "fair": 5.79,
+   "rating": 75.32
+  },
+  "Sunshine Coast|2|HISLADYBAY": {
+   "on": 1,
+   "t": 1796365572194,
+   "name": "His Lady Bay",
+   "tab": 15,
+   "sp": 3.9,
+   "fair": 5.79,
+   "rating": 75.31
   }
  }
 }
