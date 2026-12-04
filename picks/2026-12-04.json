@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T07:36:59.494Z",
+ "saved": "2026-12-04T07:37:08.431Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -514,6 +514,33 @@
    "sp": 6,
    "fair": 9.96,
    "rating": 82.49
+  },
+  "Esperance|7|ZADOWSLANDING": {
+   "on": 1,
+   "t": 1796369821114,
+   "name": "Zadows Landing",
+   "tab": 1,
+   "sp": 5,
+   "fair": 3.75,
+   "rating": 80.14
+  },
+  "Esperance|7|HARLEQUINPRANCER": {
+   "on": 1,
+   "t": 1796369823097,
+   "name": "Harlequin Prancer",
+   "tab": 2,
+   "sp": 3.6,
+   "fair": 4.45,
+   "rating": 79.63
+  },
+  "Esperance|7|BRULLEN": {
+   "on": 1,
+   "t": 1796369825506,
+   "name": "Brullen",
+   "tab": 4,
+   "sp": 4,
+   "fair": 7.86,
+   "rating": 78.11
   }
  }
 }
