@@ -1,32 +1,33 @@
 {
- "started": "2026-12-04T19:56:24",
+ "started": "2026-12-05T03:10:29",
  "dates": [
-  "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07"
  ],
- "reason": "Cranbourne Good 4 -> Good 3",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 886,
- "rider_share": 1.0,
+ "acceptors": 1640,
+ "rider_share": 0.9,
  "extract_max_date": "2026-12-07",
  "card_source": "toprate",
- "extract": "2026-12-03T21:24:31+00:00",
- "finished": "2026-12-04T20:13:56",
+ "extract": "2026-12-04T16:08:37+00:00",
+ "finished": "2026-12-05T04:24:48",
  "going": {
-  "Cranbourne": "Good 3",
-  "Sunshine Coast": "Good 4",
-  "Randwick": "Good 4",
-  "Mornington": "Good 3",
-  "Mudgee": "Good 3",
-  "Canberra": "Good 4",
-  "Gatton": "Good 3",
-  "Port Lincoln": "Good 4",
-  "Fannie Bay": "Good",
-  "Esperance": "Good 4"
+  "Ballarat": "Soft 5",
+  "Rosehill": "Soft 5",
+  "Doomben": "Soft 5",
+  "Morphettville": "Soft 5",
+  "Ascot": "Soft 5",
+  "Wangaratta": "Good 4",
+  "Newcastle": "Good 4",
+  "Albury": "Soft 5",
+  "Tab Park Gold Coast": "Soft 5",
+  "Toowoomba": "Good 4",
+  "Geraldton": "Good 4",
+  "Gunnedah": "Good 4"
  },
- "scratchings": 207,
- "dashboard": "toprate_week_v2_2026-12-04.html",
- "fingerprint": "8aebb442738d"
+ "scratchings": 144,
+ "dashboard": "toprate_week_v2_2026-12-05.html",
+ "fingerprint": "0b05bb75a072"
 }
