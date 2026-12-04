@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T09:07:26.165Z",
+ "saved": "2026-12-04T09:08:03.116Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -721,6 +721,60 @@
    "sp": 15,
    "fair": 14.04,
    "rating": 84.15
+  },
+  "Sunshine Coast|7|CERTIFY": {
+   "on": 1,
+   "t": 1796375279544,
+   "name": "Certify",
+   "tab": 3,
+   "sp": 4,
+   "fair": 3.95,
+   "rating": 82.13
+  },
+  "Sunshine Coast|7|MRWORTHINGTON": {
+   "on": 1,
+   "t": 1796375279544,
+   "name": "Mr Worthington",
+   "tab": 6,
+   "sp": 4.6,
+   "fair": 6.05,
+   "rating": 80.99
+  },
+  "Sunshine Coast|7|MISTING": {
+   "on": 1,
+   "t": 1796375279544,
+   "name": "Misting",
+   "tab": 9,
+   "sp": 14,
+   "fair": 8.5,
+   "rating": 80.11
+  },
+  "Sunshine Coast|7|STAROFPARIS": {
+   "on": 1,
+   "t": 1796375279544,
+   "name": "Star Of Paris",
+   "tab": 13,
+   "sp": 4.8,
+   "fair": 10.47,
+   "rating": 79.59
+  },
+  "Sunshine Coast|7|BENZINO": {
+   "on": 1,
+   "t": 1796375279544,
+   "name": "Benzino",
+   "tab": 1,
+   "sp": 12,
+   "fair": 10.62,
+   "rating": 79.52
+  },
+  "Sunshine Coast|7|VIAFLAMINIA": {
+   "on": 1,
+   "t": 1796375279544,
+   "name": "Via Flaminia",
+   "tab": 11,
+   "sp": 7,
+   "fair": 11.37,
+   "rating": 79.36
   }
  }
 }
