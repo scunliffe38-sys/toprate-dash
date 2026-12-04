@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T03:34:06.579Z",
+ "saved": "2026-12-04T03:34:11.739Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -163,6 +163,24 @@
    "sp": 3.6,
    "fair": 5.73,
    "rating": 78.34
+  },
+  "Mornington|7|STOLENART": {
+   "on": 1,
+   "t": 1796355247157,
+   "name": "Stolen Art",
+   "tab": 5,
+   "sp": 7,
+   "fair": 5.77,
+   "rating": 78.29
+  },
+  "Mornington|7|SALARAE": {
+   "on": 1,
+   "t": 1796355248650,
+   "name": "Salarae",
+   "tab": 11,
+   "sp": 8.5,
+   "fair": 6.99,
+   "rating": 77.71
   }
  }
 }
