@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T03:34:16.190Z",
+ "saved": "2026-12-04T03:34:34.394Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -190,6 +190,15 @@
    "sp": 4.8,
    "fair": 3.84,
    "rating": 81.7
+  },
+  "Mornington|8|QUICKAZ": {
+   "on": 1,
+   "t": 1796355271332,
+   "name": "Quickaz",
+   "tab": 7,
+   "sp": 3.5,
+   "fair": 5.15,
+   "rating": 80.82
   }
  }
 }
