@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:26:15.066Z",
+ "saved": "2026-12-04T06:26:19.861Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -397,6 +397,24 @@
    "sp": 3.9,
    "fair": 5.79,
    "rating": 75.31
+  },
+  "Sunshine Coast|2|HARDKNOX": {
+   "on": 1,
+   "t": 1796365575227,
+   "name": "Hard Knox",
+   "tab": 1,
+   "sp": 4.8,
+   "fair": 8.17,
+   "rating": 74.36
+  },
+  "Sunshine Coast|2|KEVINDIDIT": {
+   "on": 1,
+   "t": 1796365577045,
+   "name": "Kevin Did It",
+   "tab": 6,
+   "sp": 6.5,
+   "fair": 8.61,
+   "rating": 74.24
   }
  }
 }
