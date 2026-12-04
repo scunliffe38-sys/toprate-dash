@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:19:00.341Z",
+ "saved": "2026-12-04T06:19:03.942Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -289,6 +289,15 @@
    "sp": 2.3,
    "fair": 3.31,
    "rating": 88.6
+  },
+  "Cranbourne|3|HEIWANATAMASHI": {
+   "on": 1,
+   "t": 1796365141110,
+   "name": "Heiwana Tamashi",
+   "tab": 3,
+   "sp": 6.5,
+   "fair": 3.83,
+   "rating": 88.21
   }
  }
 }
