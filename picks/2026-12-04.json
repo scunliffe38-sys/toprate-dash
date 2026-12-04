@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T03:33:53.219Z",
+ "saved": "2026-12-04T03:33:56.914Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -136,6 +136,15 @@
    "sp": 6.5,
    "fair": 10.35,
    "rating": 80.43
+  },
+  "Mornington|6|DIAMANDA": {
+   "on": 1,
+   "t": 1796355233798,
+   "name": "Diamanda",
+   "tab": 3,
+   "sp": 10,
+   "fair": 11.3,
+   "rating": 80.17
   }
  }
 }
