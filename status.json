@@ -1,24 +1,24 @@
 {
- "started": "2026-12-04T11:55:25",
+ "started": "2026-12-04T12:34:20",
  "dates": [
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07"
  ],
- "reason": "Esperance Soft 5 -> Good 4",
+ "reason": "Mudgee Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 886,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-07",
  "card_source": "toprate",
  "extract": "2026-12-03T21:24:31+00:00",
- "finished": "2026-12-04T12:13:32",
+ "finished": "2026-12-04T12:51:46",
  "going": {
   "Randwick": "Good 4",
   "Cranbourne": "Good 4",
   "Mornington": "Good 4",
-  "Mudgee": "Good 4",
+  "Mudgee": "Good 3",
   "Canberra": "Soft 5",
   "Sunshine Coast": "Good 4",
   "Gatton": "Good 4",
@@ -28,5 +28,5 @@
  },
  "scratchings": 197,
  "dashboard": "toprate_week_v2_2026-12-04.html",
- "fingerprint": "b4bb2bf48117"
+ "fingerprint": "9431efc46fc5"
 }
