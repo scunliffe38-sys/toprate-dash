@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T06:19:11.139Z",
+ "saved": "2026-12-04T06:19:16.767Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -316,6 +316,24 @@
    "sp": 6.5,
    "fair": 7.74,
    "rating": 85.95
+  },
+  "Cranbourne|4|YAHOOBAR": {
+   "on": 1,
+   "t": 1796365151947,
+   "name": "Yahoo Bar",
+   "tab": 1,
+   "sp": 4.2,
+   "fair": 3.42,
+   "rating": 86.22
+  },
+  "Cranbourne|4|FOIX": {
+   "on": 1,
+   "t": 1796365153945,
+   "name": "Foix",
+   "tab": 4,
+   "sp": 4.8,
+   "fair": 5.6,
+   "rating": 84.64
   }
  }
 }
