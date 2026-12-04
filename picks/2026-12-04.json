@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T08:10:17.654Z",
+ "saved": "2026-12-04T08:10:21.960Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -631,6 +631,24 @@
    "sp": 3.9,
    "fair": 7.05,
    "rating": 85.12
+  },
+  "Cranbourne|8|INATIZZY": {
+   "on": 1,
+   "t": 1796371817677,
+   "name": "In A Tizzy",
+   "tab": 6,
+   "sp": 3.6,
+   "fair": 8.04,
+   "rating": 84.68
+  },
+  "Cranbourne|8|CANTBEREEL": {
+   "on": 1,
+   "t": 1796371819063,
+   "name": "Can't Be Reel",
+   "tab": 4,
+   "sp": 5,
+   "fair": 8.13,
+   "rating": 84.63
   }
  }
 }
