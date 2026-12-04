@@ -1,25 +1,25 @@
 {
- "started": "2026-12-04T13:39:23",
+ "started": "2026-12-04T14:10:25",
  "dates": [
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
   "2026-12-07"
  ],
- "reason": "Port Lincoln scratched R5 #6",
+ "reason": "Canberra Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 886,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-07",
  "card_source": "toprate",
  "extract": "2026-12-03T21:24:31+00:00",
- "finished": "2026-12-04T13:57:33",
+ "finished": "2026-12-04T14:28:00",
  "going": {
   "Randwick": "Good 4",
   "Cranbourne": "Good 4",
   "Mornington": "Good 4",
   "Mudgee": "Good 3",
-  "Canberra": "Soft 5",
+  "Canberra": "Good 4",
   "Sunshine Coast": "Good 4",
   "Gatton": "Good 4",
   "Port Lincoln": "Good 4",
@@ -28,5 +28,5 @@
  },
  "scratchings": 199,
  "dashboard": "toprate_week_v2_2026-12-04.html",
- "fingerprint": "54ea755f41ac"
+ "fingerprint": "9cf24cdd5b24"
 }
