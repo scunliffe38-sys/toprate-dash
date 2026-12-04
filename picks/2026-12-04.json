@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "saved": "2026-12-04T02:03:15.056Z",
+ "saved": "2026-12-04T02:03:47.472Z",
  "picks": {
   "Mornington|1|IDMISTON": {
    "on": 1,
@@ -10,6 +10,15 @@
    "sp": 1.7,
    "fair": 3.03,
    "rating": 81.34
+  },
+  "Mornington|1|HANNASLIST": {
+   "on": 1,
+   "t": 1796349824394,
+   "name": "Hanna's List",
+   "tab": 3,
+   "sp": 5.5,
+   "fair": 5.12,
+   "rating": 79.81
   }
  }
 }
