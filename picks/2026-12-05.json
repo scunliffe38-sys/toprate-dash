@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:21:05.903Z",
+ "saved": "2026-12-05T03:39:20.715Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -235,6 +235,15 @@
    "sp": 3,
    "fair": 3.14,
    "rating": 93.58
+  },
+  "Ballarat|7|BREDEMALL": {
+   "on": 1,
+   "t": 1796441957293,
+   "name": "Bred 'em All",
+   "tab": 5,
+   "sp": 2.5,
+   "fair": 2.06,
+   "rating": 94.54
   }
  }
 }
