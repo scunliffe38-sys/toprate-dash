@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:20:50.280Z",
+ "saved": "2026-12-05T03:20:53.769Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -190,6 +190,24 @@
    "sp": 6,
    "fair": 7.08,
    "rating": 85.07
+  },
+  "Doomben|5|CONTEMPORARY": {
+   "on": 1,
+   "t": 1796440850715,
+   "name": "Contemporary",
+   "tab": 16,
+   "sp": 8,
+   "fair": 5.8,
+   "rating": 89.02
+  },
+  "Doomben|5|LITTLECOINTREAU": {
+   "on": 1,
+   "t": 1796440853436,
+   "name": "Little Cointreau",
+   "tab": 10,
+   "sp": 5,
+   "fair": 6.79,
+   "rating": 88.64
   }
  }
 }
