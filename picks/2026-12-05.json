@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:39:20.715Z",
+ "saved": "2026-12-05T03:39:25.294Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -244,6 +244,15 @@
    "sp": 2.5,
    "fair": 2.06,
    "rating": 94.54
+  },
+  "Ballarat|7|VERDOUX": {
+   "on": 1,
+   "t": 1796441962252,
+   "name": "Verdoux",
+   "tab": 8,
+   "sp": 3.9,
+   "fair": 6.4,
+   "rating": 91.39
   }
  }
 }
