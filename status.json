@@ -1,19 +1,19 @@
 {
- "started": "2026-12-05T20:49:27",
+ "started": "2026-12-05T21:11:02",
  "dates": [
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Toowoomba Good 4 -> Soft 5",
+ "reason": "Toowoomba scratched R8 #3",
  "status": "ok",
  "acceptors": 1640,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-04T21:39:37+00:00",
- "finished": "2026-12-05T21:10:02",
+ "finished": "2026-12-05T21:31:38",
  "going": {
   "Toowoomba": "Soft 5",
   "Ballarat": "Good 3",
@@ -31,5 +31,5 @@
  },
  "scratchings": 308,
  "dashboard": "toprate_week_v2_2026-12-05.html",
- "fingerprint": "218a73d2dd29"
+ "fingerprint": "84a09e521fdd"
 }
