@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:48:20.950Z",
+ "saved": "2026-12-05T03:48:26.009Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -581,6 +581,24 @@
    "sp": 13,
    "fair": 9.64,
    "rating": 98.42
+  },
+  "Doomben|8|LETSFACETHEMUSIC": {
+   "on": 1,
+   "t": 1796442501394,
+   "name": "Let'sfacethemusic",
+   "tab": 7,
+   "sp": 4.6,
+   "fair": 9.92,
+   "rating": 98.36
+  },
+  "Doomben|8|PAYLINE": {
+   "on": 1,
+   "t": 1796442502946,
+   "name": "Payline",
+   "tab": 2,
+   "sp": 9.5,
+   "fair": 11.09,
+   "rating": 98.07
   }
  }
 }
