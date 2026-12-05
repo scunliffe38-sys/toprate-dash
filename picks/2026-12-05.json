@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T07:37:00.089Z",
+ "saved": "2026-12-05T07:37:04.030Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -736,13 +736,8 @@
    "rating": 94.91
   },
   "Ascot|8|ARCADIAPARK": {
-   "on": 1,
-   "t": 1796456140443,
-   "name": "Arcadia Park",
-   "tab": 7,
-   "sp": 4.4,
-   "fair": 7.9,
-   "rating": 93.23
+   "on": 0,
+   "t": 1796456220479
   },
   "Ascot|9|COSMICCRUSADER": {
    "on": 1,
