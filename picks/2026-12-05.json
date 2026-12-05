@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:44:53.803Z",
+ "saved": "2026-12-05T03:44:58.202Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -500,6 +500,15 @@
    "sp": 5.5,
    "fair": 7.81,
    "rating": 91.62
+  },
+  "Rosehill|10|MONTEVEEBEE": {
+   "on": 1,
+   "t": 1796442295926,
+   "name": "Monte Veebee",
+   "tab": 8,
+   "sp": 6,
+   "fair": 9.88,
+   "rating": 90.94
   }
  }
 }
