@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:48:32.975Z",
+ "saved": "2026-12-05T03:48:41.840Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -635,6 +635,24 @@
    "sp": 2.9,
    "fair": 8.21,
    "rating": 88.6
+  },
+  "Doomben|10|TRUEAMOR": {
+   "on": 1,
+   "t": 1796442517957,
+   "name": "True Amor",
+   "tab": 9,
+   "sp": 7.5,
+   "fair": 5.13,
+   "rating": 92.62
+  },
+  "Doomben|10|ZOUBABY": {
+   "on": 1,
+   "t": 1796442518805,
+   "name": "Zoubaby",
+   "tab": 4,
+   "sp": 4.6,
+   "fair": 5.77,
+   "rating": 92.31
   }
  }
 }
