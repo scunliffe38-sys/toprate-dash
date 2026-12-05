@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:48:11.547Z",
+ "saved": "2026-12-05T03:48:20.950Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -545,6 +545,42 @@
    "sp": 12,
    "fair": 7.17,
    "rating": 87.57
+  },
+  "Doomben|8|NOWISTHEHOUR": {
+   "on": 1,
+   "t": 1796442495350,
+   "name": "Now Is The Hour",
+   "tab": 15,
+   "sp": 9,
+   "fair": 6.35,
+   "rating": 99.45
+  },
+  "Doomben|8|HIDDENWEALTH": {
+   "on": 1,
+   "t": 1796442496743,
+   "name": "Hidden Wealth",
+   "tab": 1,
+   "sp": 8,
+   "fair": 6.72,
+   "rating": 99.29
+  },
+  "Doomben|8|KINGOFMINTO": {
+   "on": 1,
+   "t": 1796442497857,
+   "name": "King Of Minto",
+   "tab": 13,
+   "sp": 4.4,
+   "fair": 9.43,
+   "rating": 98.5
+  },
+  "Doomben|8|RESTONICA": {
+   "on": 1,
+   "t": 1796442500460,
+   "name": "Restonica",
+   "tab": 4,
+   "sp": 13,
+   "fair": 9.64,
+   "rating": 98.42
   }
  }
 }
