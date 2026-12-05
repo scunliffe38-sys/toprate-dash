@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:44:33.399Z",
+ "saved": "2026-12-05T03:44:46.208Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -473,6 +473,15 @@
    "sp": 11,
    "fair": 14.83,
    "rating": 95.03
+  },
+  "Rosehill|9|PRIDETOFOLLOW": {
+   "on": 1,
+   "t": 1796442283161,
+   "name": "Pride To Follow",
+   "tab": 9,
+   "sp": 11,
+   "fair": 18.26,
+   "rating": 94.46
   }
  }
 }
