@@ -1,21 +1,21 @@
 {
- "started": "2026-12-05T15:30:02",
+ "started": "2026-12-05T15:52:02",
  "dates": [
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Morphettville Soft 5 -> Good 4; Tab Park Gold Coast Soft 5 -> Good 4; Wangaratta scratched R5 #14",
+ "reason": "Gunnedah Soft 7 -> Soft 5",
  "status": "ok",
  "acceptors": 1640,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-04T21:39:37+00:00",
- "finished": "2026-12-05T15:50:57",
+ "finished": "2026-12-05T16:12:50",
  "going": {
-  "Ballarat": "Good 4",
+  "Ballarat": "Good 3",
   "Rosehill": "Good 4",
   "Doomben": "Good 4",
   "Morphettville": "Good 4",
@@ -29,7 +29,7 @@
   "Gunnedah": "Soft 5",
   "Pioneer Park": "Good"
  },
- "scratchings": 303,
+ "scratchings": 305,
  "dashboard": "toprate_week_v2_2026-12-05.html",
- "fingerprint": "0a371d0a6bdf"
+ "fingerprint": "c2ecbaeccf70"
 }
