@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:40:19.220Z",
+ "saved": "2026-12-05T03:40:53.562Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -280,6 +280,33 @@
    "sp": 3.4,
    "fair": 4.18,
    "rating": 97.04
+  },
+  "Ballarat|9|JENNISMEADOW": {
+   "on": 1,
+   "t": 1796442048246,
+   "name": "Jenni's Meadow",
+   "tab": 11,
+   "sp": 8,
+   "fair": 5.4,
+   "rating": 100.53
+  },
+  "Ballarat|9|TOODARNDISCREET": {
+   "on": 1,
+   "t": 1796442050157,
+   "name": "Too Darn Discreet",
+   "tab": 9,
+   "sp": 5,
+   "fair": 6.27,
+   "rating": 100.17
+  },
+  "Ballarat|9|RELENTLESSVOYAGER": {
+   "on": 1,
+   "t": 1796442053014,
+   "name": "Relentless Voyager",
+   "tab": 2,
+   "sp": 6.5,
+   "fair": 9.17,
+   "rating": 99.29
   }
  }
 }
