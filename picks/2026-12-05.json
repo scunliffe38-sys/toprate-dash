@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:44:22.275Z",
+ "saved": "2026-12-05T03:44:28.623Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -446,6 +446,24 @@
    "sp": 2.5,
    "fair": 1.97,
    "rating": 100.71
+  },
+  "Rosehill|9|CREPEMYRTLE": {
+   "on": 1,
+   "t": 1796442264708,
+   "name": "Crepe Myrtle",
+   "tab": 11,
+   "sp": 4.8,
+   "fair": 6.34,
+   "rating": 97.4
+  },
+  "Rosehill|9|BENEVAC": {
+   "on": 1,
+   "t": 1796442265575,
+   "name": "Benevac",
+   "tab": 7,
+   "sp": 4.4,
+   "fair": 8.74,
+   "rating": 96.5
   }
  }
 }
