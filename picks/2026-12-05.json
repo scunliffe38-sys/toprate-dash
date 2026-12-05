@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T08:26:14.967Z",
+ "saved": "2026-12-05T08:26:23.547Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -872,6 +872,33 @@
    "sp": 7,
    "fair": 6.42,
    "rating": 66.41
+  },
+  "Toowoomba|8|SEAPHIRA": {
+   "on": 1,
+   "t": 1796459178286,
+   "name": "Seaphira",
+   "tab": 9,
+   "sp": 3.9,
+   "fair": 3.11,
+   "rating": 65.27
+  },
+  "Toowoomba|8|MISSDMEZ": {
+   "on": 1,
+   "t": 1796459179611,
+   "name": "Miss D'mez",
+   "tab": 4,
+   "sp": 6,
+   "fair": 5.2,
+   "rating": 63.84
+  },
+  "Toowoomba|8|ARCELIA": {
+   "on": 1,
+   "t": 1796459180694,
+   "name": "Arcelia",
+   "tab": 3,
+   "sp": 2.3,
+   "fair": 6.66,
+   "rating": 63.16
   }
  }
 }
