@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:44:08.760Z",
+ "saved": "2026-12-05T03:44:22.275Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -437,6 +437,15 @@
    "sp": 2.1,
    "fair": 2.11,
    "rating": 98.97
+  },
+  "Rosehill|9|COMPENSATION": {
+   "on": 1,
+   "t": 1796442259231,
+   "name": "Compensation",
+   "tab": 2,
+   "sp": 2.5,
+   "fair": 1.97,
+   "rating": 100.71
   }
  }
 }
