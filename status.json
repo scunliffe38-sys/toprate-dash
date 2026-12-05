@@ -1,27 +1,27 @@
 {
- "started": "2026-12-05T13:01:53",
+ "started": "2026-12-05T13:23:02",
  "dates": [
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Albury scratched R4 #9",
+ "reason": "Wangaratta scratched R1 #2",
  "status": "ok",
  "acceptors": 1640,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-04T21:39:37+00:00",
- "finished": "2026-12-05T13:22:35",
+ "finished": "2026-12-05T13:44:32",
  "going": {
   "Ballarat": "Good 4",
   "Rosehill": "Good 4",
-  "Doomben": "Soft 5",
+  "Doomben": "Good 4",
   "Morphettville": "Soft 5",
   "Ascot": "Good 4",
   "Wangaratta": "Good 4",
-  "Newcastle": "Soft 5",
+  "Newcastle": "Good 4",
   "Albury": "Good 4",
   "Tab Park Gold Coast": "Soft 5",
   "Toowoomba": "Good 4",
@@ -29,7 +29,7 @@
   "Gunnedah": "Soft 7",
   "Pioneer Park": "Good"
  },
- "scratchings": 296,
+ "scratchings": 297,
  "dashboard": "toprate_week_v2_2026-12-05.html",
- "fingerprint": "cee64259e30e"
+ "fingerprint": "eefda7fcae1d"
 }
