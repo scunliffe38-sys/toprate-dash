@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T07:36:13.568Z",
+ "saved": "2026-12-05T07:37:00.089Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -754,22 +754,12 @@
    "rating": 104.45
   },
   "Ascot|9|BEATTY": {
-   "on": 1,
-   "t": 1796456144718,
-   "name": "Beatty",
-   "tab": 11,
-   "sp": 9,
-   "fair": 9.14,
-   "rating": 100.19
+   "on": 0,
+   "t": 1796456214260
   },
   "Ascot|9|ROCKFEST": {
-   "on": 1,
-   "t": 1796456147819,
-   "name": "Rock Fest",
-   "tab": 10,
-   "sp": 26,
-   "fair": 26.09,
-   "rating": 97.45
+   "on": 0,
+   "t": 1796456216726
   },
   "Ascot|10|GREATEMOTION": {
    "on": 1,
