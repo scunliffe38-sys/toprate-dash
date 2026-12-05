@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:20:35.086Z",
+ "saved": "2026-12-05T03:20:40.964Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -145,6 +145,15 @@
    "sp": 9,
    "fair": 10.52,
    "rating": 88.73
+  },
+  "Doomben|3|AIRWEGO": {
+   "on": 1,
+   "t": 1796440837943,
+   "name": "Air We Go",
+   "tab": 11,
+   "sp": 4,
+   "fair": 12.35,
+   "rating": 88.34
   }
  }
 }
