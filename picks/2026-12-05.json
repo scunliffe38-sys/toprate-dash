@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T07:36:08.012Z",
+ "saved": "2026-12-05T07:36:13.568Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -815,6 +815,15 @@
    "sp": 9.5,
    "fair": 9.33,
    "rating": 85.63
+  },
+  "Ascot|10|DARKAMBITION": {
+   "on": 1,
+   "t": 1796456170452,
+   "name": "Dark Ambition",
+   "tab": 3,
+   "sp": 4.4,
+   "fair": 13.12,
+   "rating": 84.82
   }
  }
 }
