@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T07:35:34.852Z",
+ "saved": "2026-12-05T07:35:47.959Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -734,6 +734,42 @@
    "sp": 2.9,
    "fair": 4.2,
    "rating": 94.91
+  },
+  "Ascot|8|ARCADIAPARK": {
+   "on": 1,
+   "t": 1796456140443,
+   "name": "Arcadia Park",
+   "tab": 7,
+   "sp": 4.4,
+   "fair": 7.9,
+   "rating": 93.23
+  },
+  "Ascot|9|COSMICCRUSADER": {
+   "on": 1,
+   "t": 1796456142535,
+   "name": "Cosmic Crusader",
+   "tab": 1,
+   "sp": 1.6,
+   "fair": 1.71,
+   "rating": 104.45
+  },
+  "Ascot|9|BEATTY": {
+   "on": 1,
+   "t": 1796456144718,
+   "name": "Beatty",
+   "tab": 11,
+   "sp": 9,
+   "fair": 9.14,
+   "rating": 100.19
+  },
+  "Ascot|9|ROCKFEST": {
+   "on": 1,
+   "t": 1796456147819,
+   "name": "Rock Fest",
+   "tab": 10,
+   "sp": 26,
+   "fair": 26.09,
+   "rating": 97.45
   }
  }
 }
