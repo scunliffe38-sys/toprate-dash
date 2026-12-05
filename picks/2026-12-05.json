@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:41:04.104Z",
+ "saved": "2026-12-05T03:41:17.458Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -320,6 +320,24 @@
   "Ballarat|9|BERKELEYSQUARE": {
    "on": 0,
    "t": 1796442061083
+  },
+  "Ballarat|10|PORTER": {
+   "on": 1,
+   "t": 1796442073232,
+   "name": "Porter",
+   "tab": 7,
+   "sp": 5,
+   "fair": 5.68,
+   "rating": 93.98
+  },
+  "Ballarat|10|HELLRIP": {
+   "on": 1,
+   "t": 1796442074425,
+   "name": "He'll Rip",
+   "tab": 8,
+   "sp": 4,
+   "fair": 5.8,
+   "rating": 93.91
   }
  }
 }
