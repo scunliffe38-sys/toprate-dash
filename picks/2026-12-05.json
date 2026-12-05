@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:41:32.746Z",
+ "saved": "2026-12-05T03:43:56.289Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -374,6 +374,51 @@
    "sp": 6.5,
    "fair": 11.7,
    "rating": 92.16
+  },
+  "Rosehill|7|VIVAMAURICIO": {
+   "on": 1,
+   "t": 1796442230770,
+   "name": "Viva Mauricio",
+   "tab": 5,
+   "sp": 4,
+   "fair": 3.85,
+   "rating": 91.16
+  },
+  "Rosehill|7|HUSHHUSH": {
+   "on": 1,
+   "t": 1796442231752,
+   "name": "Hush Hush",
+   "tab": 4,
+   "sp": 7.5,
+   "fair": 5.83,
+   "rating": 90.01
+  },
+  "Rosehill|7|JAGUARPAW": {
+   "on": 1,
+   "t": 1796442232442,
+   "name": "Jaguar Paw",
+   "tab": 3,
+   "sp": 4.8,
+   "fair": 7.42,
+   "rating": 89.36
+  },
+  "Rosehill|7|LIVE": {
+   "on": 1,
+   "t": 1796442233266,
+   "name": "Live",
+   "tab": 6,
+   "sp": 6.5,
+   "fair": 7.64,
+   "rating": 89.27
+  },
+  "Rosehill|7|FOURINTHEMORNING": {
+   "on": 1,
+   "t": 1796442235939,
+   "name": "Four Inthe Morning",
+   "tab": 8,
+   "sp": 7,
+   "fair": 14.14,
+   "rating": 87.54
   }
  }
 }
