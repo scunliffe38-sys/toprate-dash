@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T08:25:53.533Z",
+ "saved": "2026-12-05T08:26:05.057Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -827,6 +827,33 @@
    "sp": 4.4,
    "fair": 3.36,
    "rating": 80.4
+  },
+  "Toowoomba|6|KINGSLAND": {
+   "on": 1,
+   "t": 1796459159376,
+   "name": "Kingsland",
+   "tab": 5,
+   "sp": 3.1,
+   "fair": 3.28,
+   "rating": 80.46
+  },
+  "Toowoomba|6|LUDIK": {
+   "on": 1,
+   "t": 1796459161130,
+   "name": "Ludik",
+   "tab": 6,
+   "sp": 4.2,
+   "fair": 4.92,
+   "rating": 79.34
+  },
+  "Toowoomba|6|STARBOARD": {
+   "on": 1,
+   "t": 1796459162540,
+   "name": "Starboard",
+   "tab": 4,
+   "sp": 8,
+   "fair": 7.6,
+   "rating": 78.15
   }
  }
 }
