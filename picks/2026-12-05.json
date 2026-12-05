@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T07:35:30.850Z",
+ "saved": "2026-12-05T07:35:34.852Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -725,6 +725,15 @@
    "sp": 3.2,
    "fair": 3.15,
    "rating": 95.67
+  },
+  "Ascot|8|WESTERNLADY": {
+   "on": 1,
+   "t": 1796456131580,
+   "name": "Western Lady",
+   "tab": 11,
+   "sp": 2.9,
+   "fair": 4.2,
+   "rating": 94.91
   }
  }
 }
