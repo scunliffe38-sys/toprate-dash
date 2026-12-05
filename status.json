@@ -1,19 +1,19 @@
 {
- "started": "2026-12-05T11:24:26",
+ "started": "2026-12-05T11:47:02",
  "dates": [
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Ascot Soft 5 -> Good 4",
+ "reason": "Geraldton scratched R2 #9/10/11/12, R3 #5, R4 #12, R5 #12/13/14, R6 #11, R7 #11, R8 #11",
  "status": "ok",
  "acceptors": 1640,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-04T21:39:37+00:00",
- "finished": "2026-12-05T11:45:50",
+ "finished": "2026-12-05T12:07:01",
  "going": {
   "Ballarat": "Good 4",
   "Rosehill": "Good 4",
@@ -31,5 +31,5 @@
  },
  "scratchings": 294,
  "dashboard": "toprate_week_v2_2026-12-05.html",
- "fingerprint": "133787056a03"
+ "fingerprint": "e6c3cf33ce6c"
 }
