@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:41:25.433Z",
+ "saved": "2026-12-05T03:41:32.746Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -356,6 +356,24 @@
    "sp": 6.5,
    "fair": 13.12,
    "rating": 91.83
+  },
+  "Ballarat|10|GRIDGIRL": {
+   "on": 1,
+   "t": 1796442087265,
+   "name": "Grid Girl",
+   "tab": 4,
+   "sp": 9.5,
+   "fair": 6.12,
+   "rating": 93.81
+  },
+  "Ballarat|10|CARDIBEE": {
+   "on": 1,
+   "t": 1796442089702,
+   "name": "Cardi Bee",
+   "tab": 16,
+   "sp": 6.5,
+   "fair": 11.7,
+   "rating": 92.16
   }
  }
 }
