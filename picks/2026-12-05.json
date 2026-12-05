@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:44:58.202Z",
+ "saved": "2026-12-05T03:48:11.547Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -509,6 +509,42 @@
    "sp": 6,
    "fair": 9.88,
    "rating": 90.94
+  },
+  "Doomben|7|TENGUNTOMMY": {
+   "on": 1,
+   "t": 1796442484276,
+   "name": "Tengun Tommy",
+   "tab": 3,
+   "sp": 2.3,
+   "fair": 2.88,
+   "rating": 90.21
+  },
+  "Doomben|7|LUCKYPAT": {
+   "on": 1,
+   "t": 1796442485797,
+   "name": "Lucky Pat",
+   "tab": 5,
+   "sp": 19,
+   "fair": 5.59,
+   "rating": 88.27
+  },
+  "Doomben|7|VANTORIX": {
+   "on": 1,
+   "t": 1796442487476,
+   "name": "Vantorix",
+   "tab": 1,
+   "sp": 2.1,
+   "fair": 6.03,
+   "rating": 88.07
+  },
+  "Doomben|7|MARTIST": {
+   "on": 1,
+   "t": 1796442488500,
+   "name": "Martist",
+   "tab": 2,
+   "sp": 12,
+   "fair": 7.17,
+   "rating": 87.57
   }
  }
 }
