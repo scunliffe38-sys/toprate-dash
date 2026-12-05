@@ -1,35 +1,27 @@
 {
- "started": "2026-12-05T21:11:02",
+ "started": "2026-12-06T03:11:16",
  "dates": [
-  "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Toowoomba scratched R8 #3",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 1640,
- "rider_share": 0.99,
+ "acceptors": 534,
+ "rider_share": 0.92,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
- "extract": "2026-12-04T21:39:37+00:00",
- "finished": "2026-12-05T21:31:38",
+ "extract": "2026-12-05T16:09:24+00:00",
+ "finished": "2026-12-06T04:24:39",
  "going": {
-  "Toowoomba": "Soft 5",
-  "Ballarat": "Good 3",
-  "Rosehill": "Good 4",
-  "Doomben": "Good 3",
-  "Morphettville": "Good 4",
-  "Ascot": "Good 4",
-  "Wangaratta": "Good 3",
-  "Newcastle": "Good 4",
-  "Albury": "Good 4",
-  "Tab Park Gold Coast": "Good 4",
-  "Geraldton": "Good 4",
-  "Gunnedah": "Soft 5",
-  "Pioneer Park": "Good"
+  "Werribee": "Good 4",
+  "Hawkesbury": "Soft 5",
+  "Armidale": "Good 4",
+  "Rockhampton": "Soft 5",
+  "Murray Bridge": "Good 4",
+  "Pinjarra": "Good 4"
  },
- "scratchings": 308,
- "dashboard": "toprate_week_v2_2026-12-05.html",
- "fingerprint": "84a09e521fdd"
+ "scratchings": 59,
+ "dashboard": "toprate_week_v2_2026-12-06.html",
+ "fingerprint": "318e7a1b28ba"
 }
