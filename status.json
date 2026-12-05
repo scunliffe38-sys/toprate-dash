@@ -1,19 +1,19 @@
 {
- "started": "2026-12-05T13:23:02",
+ "started": "2026-12-05T13:45:03",
  "dates": [
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Wangaratta scratched R1 #2",
+ "reason": "Doomben Soft 5 -> Good 4; Newcastle Soft 5 -> Good 4; Wangaratta scratched R8 #14",
  "status": "ok",
  "acceptors": 1640,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-04T21:39:37+00:00",
- "finished": "2026-12-05T13:44:32",
+ "finished": "2026-12-05T14:04:58",
  "going": {
   "Ballarat": "Good 4",
   "Rosehill": "Good 4",
@@ -29,7 +29,7 @@
   "Gunnedah": "Soft 7",
   "Pioneer Park": "Good"
  },
- "scratchings": 297,
+ "scratchings": 298,
  "dashboard": "toprate_week_v2_2026-12-05.html",
- "fingerprint": "eefda7fcae1d"
+ "fingerprint": "4fa1e7c7b661"
 }
