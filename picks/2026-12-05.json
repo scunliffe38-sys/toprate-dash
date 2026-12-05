@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T07:35:57.895Z",
+ "saved": "2026-12-05T07:36:08.012Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -797,6 +797,24 @@
    "sp": 5,
    "fair": 8.03,
    "rating": 86.09
+  },
+  "Ascot|10|CANNYKEV": {
+   "on": 1,
+   "t": 1796456162760,
+   "name": "Cannykev",
+   "tab": 2,
+   "sp": 34,
+   "fair": 9.62,
+   "rating": 85.58
+  },
+  "Ascot|10|HEZANGELIC": {
+   "on": 1,
+   "t": 1796456164916,
+   "name": "Hezangelic",
+   "tab": 1,
+   "sp": 9.5,
+   "fair": 9.33,
+   "rating": 85.63
   }
  }
 }
