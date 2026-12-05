@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T07:35:50.895Z",
+ "saved": "2026-12-05T07:35:53.592Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -779,6 +779,15 @@
    "sp": 5.5,
    "fair": 6.14,
    "rating": 86.72
+  },
+  "Ascot|10|EXCELINDEED": {
+   "on": 1,
+   "t": 1796456153043,
+   "name": "Excelindeed",
+   "tab": 7,
+   "sp": 7,
+   "fair": 7.13,
+   "rating": 86.35
   }
  }
 }
