@@ -1,18 +1,18 @@
 {
- "started": "2026-12-06T09:12:02",
+ "started": "2026-12-06T08:26:52",
  "dates": [
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "retry: Rockhampton Soft 5 -> Soft 6",
+ "reason": "morning harvest",
  "status": "ok",
  "acceptors": 534,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-05T21:25:12+00:00",
- "finished": "2026-12-06T09:34:33",
+ "finished": "2026-12-06T09:44:50",
  "going": {
   "Werribee": "Good 4",
   "Hawkesbury": "Soft 5",
@@ -23,5 +23,5 @@
  },
  "scratchings": 103,
  "dashboard": "toprate_week_v2_2026-12-06.html",
- "fingerprint": "8f54316de1a5"
+ "fingerprint": "37c9a54ce2d5"
 }
