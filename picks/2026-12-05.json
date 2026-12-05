@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:20:40.964Z",
+ "saved": "2026-12-05T03:20:50.280Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -154,6 +154,42 @@
    "sp": 4,
    "fair": 12.35,
    "rating": 88.34
+  },
+  "Doomben|4|KICKUPROCKY": {
+   "on": 1,
+   "t": 1796440841425,
+   "name": "Kickup Rocky",
+   "tab": 1,
+   "sp": 2.9,
+   "fair": 3.27,
+   "rating": 87.26
+  },
+  "Doomben|4|EQUINOXKING": {
+   "on": 1,
+   "t": 1796440843083,
+   "name": "Equinox King",
+   "tab": 9,
+   "sp": 3.7,
+   "fair": 4.85,
+   "rating": 86.19
+  },
+  "Doomben|4|RULETHENIGHT": {
+   "on": 1,
+   "t": 1796440845529,
+   "name": "Rule The Night",
+   "tab": 4,
+   "sp": 4,
+   "fair": 5.29,
+   "rating": 85.9
+  },
+  "Doomben|4|YOURATTITUDE": {
+   "on": 1,
+   "t": 1796440847226,
+   "name": "Your Attitude",
+   "tab": 6,
+   "sp": 6,
+   "fair": 7.08,
+   "rating": 85.07
   }
  }
 }
