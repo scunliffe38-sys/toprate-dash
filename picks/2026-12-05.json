@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:44:28.623Z",
+ "saved": "2026-12-05T03:44:33.399Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -464,6 +464,15 @@
    "sp": 4.4,
    "fair": 8.74,
    "rating": 96.5
+  },
+  "Rosehill|9|HEZDARNHOTTOO": {
+   "on": 1,
+   "t": 1796442270361,
+   "name": "Hezdarnhottoo",
+   "tab": 6,
+   "sp": 11,
+   "fair": 14.83,
+   "rating": 95.03
   }
  }
 }
