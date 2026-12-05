@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:41:17.458Z",
+ "saved": "2026-12-05T03:41:25.433Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -338,6 +338,24 @@
    "sp": 4,
    "fair": 5.8,
    "rating": 93.91
+  },
+  "Ballarat|10|MOMETZ": {
+   "on": 1,
+   "t": 1796442082402,
+   "name": "Mometz",
+   "tab": 14,
+   "sp": 8.5,
+   "fair": 18.62,
+   "rating": 90.93
+  },
+  "Ballarat|10|KEEPYOURCOOL": {
+   "on": 1,
+   "t": 1796442085377,
+   "name": "Keep Your Cool",
+   "tab": 5,
+   "sp": 6.5,
+   "fair": 13.12,
+   "rating": 91.83
   }
  }
 }
