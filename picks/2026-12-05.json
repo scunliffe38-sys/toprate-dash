@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:40:53.562Z",
+ "saved": "2026-12-05T03:41:04.104Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -307,6 +307,19 @@
    "sp": 6.5,
    "fair": 9.17,
    "rating": 99.29
+  },
+  "Ballarat|9|REVELARE": {
+   "on": 1,
+   "t": 1796442058095,
+   "name": "Revelare",
+   "tab": 6,
+   "sp": 5,
+   "fair": 21.37,
+   "rating": 97.19
+  },
+  "Ballarat|9|BERKELEYSQUARE": {
+   "on": 0,
+   "t": 1796442061083
   }
  }
 }
