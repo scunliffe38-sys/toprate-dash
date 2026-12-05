@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T01:52:39.514Z",
+ "saved": "2026-12-05T01:52:46.771Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -100,6 +100,24 @@
    "sp": 8,
    "fair": 10.18,
    "rating": 88.96
+  },
+  "Ballarat|6|MAGNASENTENTIA": {
+   "on": 1,
+   "t": 1796435561237,
+   "name": "Magna Sententia",
+   "tab": 3,
+   "sp": 1.7,
+   "fair": 1.72,
+   "rating": 89.28
+  },
+  "Ballarat|6|CARNEVALE": {
+   "on": 1,
+   "t": 1796435563653,
+   "name": "Carnevale",
+   "tab": 5,
+   "sp": 7,
+   "fair": 11.26,
+   "rating": 84.22
   }
  }
 }
