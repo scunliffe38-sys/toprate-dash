@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:48:41.840Z",
+ "saved": "2026-12-05T03:48:51.660Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -653,6 +653,33 @@
    "sp": 4.6,
    "fair": 5.77,
    "rating": 92.31
+  },
+  "Doomben|10|SURPRISEHONEY": {
+   "on": 1,
+   "t": 1796442527468,
+   "name": "Surprise Honey",
+   "tab": 7,
+   "sp": 5.5,
+   "fair": 9.13,
+   "rating": 91.11
+  },
+  "Doomben|10|STRAANDBEAUTY": {
+   "on": 1,
+   "t": 1796442528045,
+   "name": "Straand Beauty",
+   "tab": 16,
+   "sp": 10,
+   "fair": 7.48,
+   "rating": 91.63
+  },
+  "Doomben|10|MILITARYTYCOON": {
+   "on": 1,
+   "t": 1796442528608,
+   "name": "Military Tycoon",
+   "tab": 17,
+   "sp": 3.9,
+   "fair": 5.89,
+   "rating": 92.28
   }
  }
 }
