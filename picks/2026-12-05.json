@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:20:27.617Z",
+ "saved": "2026-12-05T03:20:35.086Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -127,6 +127,24 @@
    "sp": 9.5,
    "fair": 2.99,
    "rating": 91.83
+  },
+  "Doomben|3|WARILLAGORILLA": {
+   "on": 1,
+   "t": 1796440832005,
+   "name": "Warilla Gorilla",
+   "tab": 10,
+   "sp": 4.4,
+   "fair": 8.43,
+   "rating": 89.27
+  },
+  "Doomben|3|SAILORSRUM": {
+   "on": 1,
+   "t": 1796440834849,
+   "name": "Sailor's Rum",
+   "tab": 8,
+   "sp": 9,
+   "fair": 10.52,
+   "rating": 88.73
   }
  }
 }
