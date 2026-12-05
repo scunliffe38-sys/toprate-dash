@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T08:26:05.057Z",
+ "saved": "2026-12-05T08:26:09.705Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -854,6 +854,15 @@
    "sp": 8,
    "fair": 7.6,
    "rating": 78.15
+  },
+  "Toowoomba|7|TWOMINDS": {
+   "on": 1,
+   "t": 1796459166874,
+   "name": "Two Minds",
+   "tab": 1,
+   "sp": 1.9,
+   "fair": 2.06,
+   "rating": 69.48
   }
  }
 }
