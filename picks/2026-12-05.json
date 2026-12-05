@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:48:26.009Z",
+ "saved": "2026-12-05T03:48:32.975Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -599,6 +599,42 @@
    "sp": 9.5,
    "fair": 11.09,
    "rating": 98.07
+  },
+  "Doomben|9|QUEENOLYMPIAS": {
+   "on": 1,
+   "t": 1796442507174,
+   "name": "Queen Olympias",
+   "tab": 5,
+   "sp": 16,
+   "fair": 6.07,
+   "rating": 89.39
+  },
+  "Doomben|9|SPICYMISS": {
+   "on": 1,
+   "t": 1796442508656,
+   "name": "Spicy Miss",
+   "tab": 1,
+   "sp": 8,
+   "fair": 6.12,
+   "rating": 89.37
+  },
+  "Doomben|9|OLIVONI": {
+   "on": 1,
+   "t": 1796442509891,
+   "name": "Olivoni",
+   "tab": 6,
+   "sp": 14,
+   "fair": 6.53,
+   "rating": 89.18
+  },
+  "Doomben|9|INVINCIBLECHASE": {
+   "on": 1,
+   "t": 1796442512896,
+   "name": "Invincible Chase",
+   "tab": 11,
+   "sp": 2.9,
+   "fair": 8.21,
+   "rating": 88.6
   }
  }
 }
