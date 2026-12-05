@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:40:10.487Z",
+ "saved": "2026-12-05T03:40:19.220Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -262,6 +262,24 @@
    "sp": 12,
    "fair": 17.92,
    "rating": 88.61
+  },
+  "Ballarat|8|YAUSON": {
+   "on": 1,
+   "t": 1796442014591,
+   "name": "Yauson",
+   "tab": 10,
+   "sp": 3,
+   "fair": 3.92,
+   "rating": 97.22
+  },
+  "Ballarat|8|JENNIMULTABELLA": {
+   "on": 1,
+   "t": 1796442016173,
+   "name": "Jenni Multabella",
+   "tab": 16,
+   "sp": 3.4,
+   "fair": 4.18,
+   "rating": 97.04
   }
  }
 }
