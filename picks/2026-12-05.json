@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:39:25.294Z",
+ "saved": "2026-12-05T03:40:10.487Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -253,6 +253,15 @@
    "sp": 3.9,
    "fair": 6.4,
    "rating": 91.39
+  },
+  "Ballarat|7|PERILOUSFIGHTER": {
+   "on": 1,
+   "t": 1796442007328,
+   "name": "Perilous Fighter",
+   "tab": 2,
+   "sp": 12,
+   "fair": 17.92,
+   "rating": 88.61
   }
  }
 }
