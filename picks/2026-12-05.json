@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T01:52:26.501Z",
+ "saved": "2026-12-05T01:52:39.514Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -46,6 +46,60 @@
    "sp": 7,
    "fair": 7.87,
    "rating": 91.86
+  },
+  "Ballarat|5|RUSSIANCHOICE": {
+   "on": 1,
+   "t": 1796435548804,
+   "name": "Russian Choice",
+   "tab": 15,
+   "sp": 7,
+   "fair": 7.12,
+   "rating": 89.88
+  },
+  "Ballarat|5|SKIPPERSCANYON": {
+   "on": 1,
+   "t": 1796435550145,
+   "name": "Skippers Canyon",
+   "tab": 4,
+   "sp": 5,
+   "fair": 7.57,
+   "rating": 89.72
+  },
+  "Ballarat|5|DIDNTMISSMANY": {
+   "on": 1,
+   "t": 1796435551440,
+   "name": "Didn't Miss Many",
+   "tab": 3,
+   "sp": 8.5,
+   "fair": 7.8,
+   "rating": 89.63
+  },
+  "Ballarat|5|MIDNITESTORM": {
+   "on": 1,
+   "t": 1796435553399,
+   "name": "Midnite Storm",
+   "tab": 1,
+   "sp": 6.5,
+   "fair": 8.46,
+   "rating": 89.47
+  },
+  "Ballarat|5|TWOWOLVES": {
+   "on": 1,
+   "t": 1796435554753,
+   "name": "Two Wolves",
+   "tab": 5,
+   "sp": 9.5,
+   "fair": 9.92,
+   "rating": 89.04
+  },
+  "Ballarat|5|JUSTAJOURNEY": {
+   "on": 1,
+   "t": 1796435556367,
+   "name": "Just A Journey",
+   "tab": 7,
+   "sp": 8,
+   "fair": 10.18,
+   "rating": 88.96
   }
  }
 }
