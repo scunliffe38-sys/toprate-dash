@@ -1,35 +1,35 @@
 {
- "started": "2026-12-05T17:07:02",
+ "started": "2026-12-05T17:29:02",
  "dates": [
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Pioneer Park scratched R5 #2",
+ "reason": "Doomben Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 1640,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-04T21:39:37+00:00",
- "finished": "2026-12-05T17:28:36",
+ "finished": "2026-12-05T17:49:29",
  "going": {
   "Ballarat": "Good 3",
   "Rosehill": "Good 4",
   "Doomben": "Good 3",
   "Morphettville": "Good 4",
   "Ascot": "Good 4",
-  "Wangaratta": "Good 3",
-  "Albury": "Good 4",
   "Tab Park Gold Coast": "Good 4",
   "Toowoomba": "Good 4",
   "Geraldton": "Good 4",
   "Pioneer Park": "Good",
+  "Wangaratta": "Good 3",
   "Newcastle": "Good 4",
+  "Albury": "Good 4",
   "Gunnedah": "Soft 5"
  },
  "scratchings": 307,
  "dashboard": "toprate_week_v2_2026-12-05.html",
- "fingerprint": "b3ab8a702da9"
+ "fingerprint": "68041ff1c7bd"
 }
