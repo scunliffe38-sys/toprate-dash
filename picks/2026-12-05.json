@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-05",
+ "saved": "2026-12-05T01:52:26.501Z",
+ "picks": {
+  "Ballarat|3|QUEENPETA": {
+   "on": 1,
+   "t": 1796435536446,
+   "name": "Queen Peta",
+   "tab": 9,
+   "sp": 1.45,
+   "fair": 1.72,
+   "rating": 95.68
+  },
+  "Ballarat|4|YOURETWOVAIN": {
+   "on": 1,
+   "t": 1796435538506,
+   "name": "You're Two Vain",
+   "tab": 3,
+   "sp": 4.2,
+   "fair": 4.05,
+   "rating": 93.55
+  },
+  "Ballarat|4|MAHERSHALA": {
+   "on": 1,
+   "t": 1796435539944,
+   "name": "Mahershala",
+   "tab": 10,
+   "sp": 3.5,
+   "fair": 4.9,
+   "rating": 93.11
+  },
+  "Ballarat|4|PRESTIGELUCKY": {
+   "on": 1,
+   "t": 1796435542178,
+   "name": "Prestige Lucky",
+   "tab": 13,
+   "sp": 5.5,
+   "fair": 5.35,
+   "rating": 92.91
+  },
+  "Ballarat|4|VIVIDSUN": {
+   "on": 1,
+   "t": 1796435543971,
+   "name": "Vivid Sun",
+   "tab": 15,
+   "sp": 7,
+   "fair": 7.87,
+   "rating": 91.86
+  }
+ }
+}
