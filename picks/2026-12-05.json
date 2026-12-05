@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T07:35:53.592Z",
+ "saved": "2026-12-05T07:35:57.895Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -788,6 +788,15 @@
    "sp": 7,
    "fair": 7.13,
    "rating": 86.35
+  },
+  "Ascot|10|UXORIOUS": {
+   "on": 1,
+   "t": 1796456154569,
+   "name": "Uxorious",
+   "tab": 4,
+   "sp": 5,
+   "fair": 8.03,
+   "rating": 86.09
   }
  }
 }
