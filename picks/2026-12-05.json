@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:44:04.095Z",
+ "saved": "2026-12-05T03:44:08.760Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -428,6 +428,15 @@
    "sp": 5.5,
    "fair": 15.2,
    "rating": 87.33
+  },
+  "Rosehill|8|MANOFWORTH": {
+   "on": 1,
+   "t": 1796442245704,
+   "name": "Man Of Worth",
+   "tab": 6,
+   "sp": 2.1,
+   "fair": 2.11,
+   "rating": 98.97
   }
  }
 }
