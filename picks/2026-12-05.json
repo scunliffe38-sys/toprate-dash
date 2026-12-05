@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T07:37:04.030Z",
+ "saved": "2026-12-05T08:25:53.533Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -809,6 +809,24 @@
    "sp": 4.4,
    "fair": 13.12,
    "rating": 84.82
+  },
+  "Toowoomba|5|NARROWOPENINGS": {
+   "on": 1,
+   "t": 1796459150322,
+   "name": "Narrow Openings",
+   "tab": 3,
+   "sp": 2.15,
+   "fair": 3.23,
+   "rating": 80.6
+  },
+  "Toowoomba|5|STRAIGHTBLAST": {
+   "on": 1,
+   "t": 1796459153086,
+   "name": "Straight Blast",
+   "tab": 8,
+   "sp": 4.4,
+   "fair": 3.36,
+   "rating": 80.4
   }
  }
 }
