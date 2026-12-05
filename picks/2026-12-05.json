@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T03:48:51.660Z",
+ "saved": "2026-12-05T07:35:30.850Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -680,6 +680,51 @@
    "sp": 3.9,
    "fair": 5.89,
    "rating": 92.28
+  },
+  "Ascot|7|PEACEFULRULER": {
+   "on": 1,
+   "t": 1796456122774,
+   "name": "Peaceful Ruler",
+   "tab": 3,
+   "sp": 6.5,
+   "fair": 3.56,
+   "rating": 89.83
+  },
+  "Ascot|7|STRAPPINGPROPHET": {
+   "on": 1,
+   "t": 1796456124349,
+   "name": "Strapping Prophet",
+   "tab": 1,
+   "sp": 5,
+   "fair": 6.55,
+   "rating": 88.29
+  },
+  "Ascot|7|HELLUVAGODDESS": {
+   "on": 1,
+   "t": 1796456126145,
+   "name": "Helluva Goddess",
+   "tab": 2,
+   "sp": 8,
+   "fair": 6.8,
+   "rating": 88.21
+  },
+  "Ascot|7|BEYONDMEASURE": {
+   "on": 1,
+   "t": 1796456127620,
+   "name": "Beyond Measure",
+   "tab": 7,
+   "sp": 14,
+   "fair": 11.95,
+   "rating": 86.83
+  },
+  "Ascot|8|ABERDEENFLYER": {
+   "on": 1,
+   "t": 1796456130581,
+   "name": "Aberdeen Flyer",
+   "tab": 4,
+   "sp": 3.2,
+   "fair": 3.15,
+   "rating": 95.67
   }
  }
 }
