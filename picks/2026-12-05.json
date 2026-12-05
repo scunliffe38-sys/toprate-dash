@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "saved": "2026-12-05T08:26:09.705Z",
+ "saved": "2026-12-05T08:26:14.967Z",
  "picks": {
   "Ballarat|3|QUEENPETA": {
    "on": 1,
@@ -863,6 +863,15 @@
    "sp": 1.9,
    "fair": 2.06,
    "rating": 69.48
+  },
+  "Toowoomba|7|HOWTOMAKEGRAVY": {
+   "on": 1,
+   "t": 1796459172167,
+   "name": "How To Make Gravy",
+   "tab": 3,
+   "sp": 7,
+   "fair": 6.42,
+   "rating": 66.41
   }
  }
 }
