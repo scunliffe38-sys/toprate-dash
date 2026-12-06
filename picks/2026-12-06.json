@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T07:25:00.668Z",
+ "saved": "2026-12-06T08:17:46.030Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -307,6 +307,15 @@
    "sp": 6,
    "fair": 5.27,
    "rating": 79.36
+  },
+  "Sha Tin|9|BUSTLINGCITY": {
+   "on": 1,
+   "t": 1796545062819,
+   "name": "Bustling City",
+   "tab": 5,
+   "sp": 1.9,
+   "fair": 2.05,
+   "rating": 95.4
   }
  }
 }
