@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T07:24:46.230Z",
+ "saved": "2026-12-06T07:24:55.038Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -271,6 +271,24 @@
    "sp": 2.8,
    "fair": 3.13,
    "rating": 90.44
+  },
+  "Pinjarra|7|DELZEE": {
+   "on": 1,
+   "t": 1796541891849,
+   "name": "Delzee",
+   "tab": 7,
+   "sp": 5,
+   "fair": 7.99,
+   "rating": 87.99
+  },
+  "Pinjarra|8|BOOKENDS": {
+   "on": 1,
+   "t": 1796541894513,
+   "name": "Bookends",
+   "tab": 5,
+   "sp": 3,
+   "fair": 3.52,
+   "rating": 80.64
   }
  }
 }
