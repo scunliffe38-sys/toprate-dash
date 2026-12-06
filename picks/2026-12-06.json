@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T08:25:21.030Z",
+ "saved": "2026-12-06T08:25:25.000Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -433,6 +433,15 @@
    "sp": 27.3,
    "fair": 9.68,
    "rating": 70.7
+  },
+  "Sha Tin|11|THUNDERKIT": {
+   "on": 1,
+   "t": 1796545521836,
+   "name": "Thunder Kit",
+   "tab": 9,
+   "sp": 9,
+   "fair": 11.29,
+   "rating": 70.1
   }
  }
 }
