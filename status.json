@@ -1,27 +1,28 @@
 {
- "started": "2026-12-06T11:19:18",
+ "started": "2026-12-06T12:39:02",
  "dates": [
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Pinjarra scratched R1 #15, R2 #15, R4 #16/17/18, R5 #15/16, R6 #4",
+ "reason": "Hawkesbury Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 534,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-05T21:25:12+00:00",
- "finished": "2026-12-06T11:37:45",
+ "finished": "2026-12-06T12:57:39",
  "going": {
   "Werribee": "Good 4",
-  "Hawkesbury": "Soft 5",
+  "Hawkesbury": "Good 4",
   "Armidale": "Good 4",
   "Rockhampton": "Soft 6",
   "Pinjarra": "Good 4",
+  "Sha Tin": "Good",
   "Murray Bridge": "Good 4"
  },
  "scratchings": 111,
  "dashboard": "toprate_week_v2_2026-12-06.html",
- "fingerprint": "c7f0a8655ae5"
+ "fingerprint": "b98c876666c5"
 }
