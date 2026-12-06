@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T08:25:25.000Z",
+ "saved": "2026-12-06T08:25:32.790Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -442,6 +442,15 @@
    "sp": 9,
    "fair": 11.29,
    "rating": 70.1
+  },
+  "Sha Tin|11|BEAUTYOFPOWER": {
+   "on": 1,
+   "t": 1796545529502,
+   "name": "Beauty Of Power",
+   "tab": 10,
+   "sp": 8.45,
+   "fair": 11.62,
+   "rating": 70
   }
  }
 }
