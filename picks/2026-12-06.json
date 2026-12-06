@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T01:48:00.694Z",
+ "saved": "2026-12-06T01:48:10.067Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -37,6 +37,42 @@
    "sp": 9,
    "fair": 8.86,
    "rating": 73.34
+  },
+  "Werribee|3|VIATHERESA": {
+   "on": 1,
+   "t": 1796521682728,
+   "name": "Via Theresa",
+   "tab": 12,
+   "sp": 2.6,
+   "fair": 2.13,
+   "rating": 74.07
+  },
+  "Werribee|3|HELIZANGEL": {
+   "on": 1,
+   "t": 1796521684622,
+   "name": "Helizangel",
+   "tab": 10,
+   "sp": 3.1,
+   "fair": 4.58,
+   "rating": 71.75
+  },
+  "Werribee|3|WAVELETS": {
+   "on": 1,
+   "t": 1796521686930,
+   "name": "Wavelets",
+   "tab": 8,
+   "sp": 6,
+   "fair": 8.57,
+   "rating": 69.84
+  },
+  "Werribee|4|PRINCING": {
+   "on": 1,
+   "t": 1796521689545,
+   "name": "Princing",
+   "tab": 2,
+   "sp": 2.4,
+   "fair": 3.61,
+   "rating": 84.47
   }
  }
 }
