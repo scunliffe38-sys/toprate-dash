@@ -1,18 +1,18 @@
 {
- "started": "2026-12-06T17:49:02",
+ "started": "2026-12-06T19:21:18",
  "dates": [
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Pinjarra scratched R3 #3",
+ "reason": "Pinjarra scratched R6 #12",
  "status": "ok",
  "acceptors": 534,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-05T21:25:12+00:00",
- "finished": "2026-12-06T18:07:43",
+ "finished": "2026-12-06T19:39:37",
  "going": {
   "Pinjarra": "Good 3",
   "Sha Tin": "Good",
@@ -22,7 +22,7 @@
   "Rockhampton": "Soft 5",
   "Murray Bridge": "Good 4"
  },
- "scratchings": 115,
+ "scratchings": 116,
  "dashboard": "toprate_week_v2_2026-12-06.html",
- "fingerprint": "2012090835d5"
+ "fingerprint": "50da7afdc99f"
 }
