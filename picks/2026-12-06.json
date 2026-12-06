@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T08:17:46.030Z",
+ "saved": "2026-12-06T08:17:55.664Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -316,6 +316,51 @@
    "sp": 1.9,
    "fair": 2.05,
    "rating": 95.4
+  },
+  "Sha Tin|8|PROUDBOX": {
+   "on": 1,
+   "t": 1796545067817,
+   "name": "Proud Box",
+   "tab": 5,
+   "sp": 14.25,
+   "fair": 6.37,
+   "rating": 53.3
+  },
+  "Sha Tin|8|NOBLEHIGHNESS": {
+   "on": 1,
+   "t": 1796545068542,
+   "name": "Noble Highness",
+   "tab": 4,
+   "sp": 18.05,
+   "fair": 7.85,
+   "rating": 52.5
+  },
+  "Sha Tin|8|INVICTUS": {
+   "on": 1,
+   "t": 1796545069756,
+   "name": "Invictus",
+   "tab": 12,
+   "sp": 10.95,
+   "fair": 9.83,
+   "rating": 51.7
+  },
+  "Sha Tin|8|DRAGONSKYFORCE": {
+   "on": 1,
+   "t": 1796545070686,
+   "name": "Dragon Sky Force",
+   "tab": 7,
+   "sp": 6.35,
+   "fair": 11.11,
+   "rating": 51.3
+  },
+  "Sha Tin|8|FLASHCURRENT": {
+   "on": 1,
+   "t": 1796545072461,
+   "name": "Flash Current",
+   "tab": 8,
+   "sp": 12.25,
+   "fair": 11.07,
+   "rating": 51.3
   }
  }
 }
