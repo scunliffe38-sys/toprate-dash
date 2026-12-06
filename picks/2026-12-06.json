@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T01:48:10.067Z",
+ "saved": "2026-12-06T01:48:16.878Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -73,6 +73,24 @@
    "sp": 2.4,
    "fair": 3.61,
    "rating": 84.47
+  },
+  "Werribee|4|ZOVOZO": {
+   "on": 1,
+   "t": 1796521693312,
+   "name": "Zovozo",
+   "tab": 8,
+   "sp": 5,
+   "fair": 5.82,
+   "rating": 82.89
+  },
+  "Werribee|4|PRINCESSTORO": {
+   "on": 1,
+   "t": 1796521693718,
+   "name": "Princess Toro",
+   "tab": 5,
+   "sp": 4.2,
+   "fair": 4.99,
+   "rating": 83.39
   }
  }
 }
