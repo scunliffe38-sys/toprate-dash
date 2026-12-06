@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-06",
+ "saved": "2026-12-06T01:48:00.694Z",
+ "picks": {
+  "Werribee|2|PENNIES": {
+   "on": 1,
+   "t": 1796521674272,
+   "name": "Pennies",
+   "tab": 11,
+   "sp": 1.75,
+   "fair": 1.85,
+   "rating": 78.52
+  },
+  "Werribee|1|CUPANI": {
+   "on": 1,
+   "t": 1796521675954,
+   "name": "Cupani",
+   "tab": 11,
+   "sp": 2,
+   "fair": 2.69,
+   "rating": 76.99
+  },
+  "Werribee|1|LONGISLANDOYSTER": {
+   "on": 1,
+   "t": 1796521677382,
+   "name": "Long Island Oyster",
+   "tab": 4,
+   "sp": 4.8,
+   "fair": 5.36,
+   "rating": 74.84
+  },
+  "Werribee|1|PROLIFICANGEL": {
+   "on": 1,
+   "t": 1796521678144,
+   "name": "Prolific Angel",
+   "tab": 6,
+   "sp": 9,
+   "fair": 8.86,
+   "rating": 73.34
+  }
+ }
+}
