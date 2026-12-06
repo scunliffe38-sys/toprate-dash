@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T04:01:48.745Z",
+ "saved": "2026-12-06T07:24:33.020Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -199,6 +199,42 @@
    "sp": 11,
    "fair": 10.48,
    "rating": 84.7
+  },
+  "Pinjarra|5|TABLETALK": {
+   "on": 1,
+   "t": 1796541865658,
+   "name": "Table Talk",
+   "tab": 4,
+   "sp": 3.1,
+   "fair": 5.94,
+   "rating": 75.01
+  },
+  "Pinjarra|5|RAPTORNOT": {
+   "on": 1,
+   "t": 1796541867095,
+   "name": "Raptor Not",
+   "tab": 11,
+   "sp": 7,
+   "fair": 6.25,
+   "rating": 74.91
+  },
+  "Pinjarra|5|UNIVERSALDUKE": {
+   "on": 1,
+   "t": 1796541869515,
+   "name": "Universal Duke",
+   "tab": 2,
+   "sp": 6.5,
+   "fair": 6.27,
+   "rating": 74.87
+  },
+  "Pinjarra|5|SWINGNROUNDABOUT": {
+   "on": 1,
+   "t": 1796541872827,
+   "name": "Swing'n'roundabout",
+   "tab": 7,
+   "sp": 4.4,
+   "fair": 8.55,
+   "rating": 74.05
   }
  }
 }
