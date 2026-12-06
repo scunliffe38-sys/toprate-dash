@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T08:25:12.392Z",
+ "saved": "2026-12-06T08:25:21.030Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -415,6 +415,24 @@
    "sp": 7.2,
    "fair": 5.43,
    "rating": 72.8
+  },
+  "Sha Tin|11|RIDINGTOGETHER": {
+   "on": 1,
+   "t": 1796545517962,
+   "name": "Riding Together",
+   "tab": 5,
+   "sp": 7.85,
+   "fair": 9.54,
+   "rating": 70.8
+  },
+  "Sha Tin|11|SACREDCOLOR": {
+   "on": 1,
+   "t": 1796545520616,
+   "name": "Sacred Color",
+   "tab": 6,
+   "sp": 27.3,
+   "fair": 9.68,
+   "rating": 70.7
   }
  }
 }
