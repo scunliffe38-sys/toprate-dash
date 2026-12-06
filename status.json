@@ -1,18 +1,18 @@
 {
- "started": "2026-12-06T12:39:02",
+ "started": "2026-12-06T13:44:20",
  "dates": [
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Hawkesbury Soft 5 -> Good 4",
+ "reason": "Armidale scratched R5 #12",
  "status": "ok",
  "acceptors": 534,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-05T21:25:12+00:00",
- "finished": "2026-12-06T12:57:39",
+ "finished": "2026-12-06T14:02:45",
  "going": {
   "Werribee": "Good 4",
   "Hawkesbury": "Good 4",
@@ -22,7 +22,7 @@
   "Sha Tin": "Good",
   "Murray Bridge": "Good 4"
  },
- "scratchings": 111,
+ "scratchings": 112,
  "dashboard": "toprate_week_v2_2026-12-06.html",
- "fingerprint": "b98c876666c5"
+ "fingerprint": "b3282d98d0aa"
 }
