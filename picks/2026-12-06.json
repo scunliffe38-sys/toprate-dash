@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T07:24:35.991Z",
+ "saved": "2026-12-06T07:24:40.907Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -244,6 +244,15 @@
    "sp": 2.9,
    "fair": 2.61,
    "rating": 82.93
+  },
+  "Pinjarra|6|BUSTERSBABE": {
+   "on": 1,
+   "t": 1796541877699,
+   "name": "Buster's Babe",
+   "tab": 5,
+   "sp": 2.3,
+   "fair": 2.72,
+   "rating": 82.87
   }
  }
 }
