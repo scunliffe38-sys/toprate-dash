@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T04:01:29.991Z",
+ "saved": "2026-12-06T04:01:35.400Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -136,6 +136,24 @@
    "sp": 4.8,
    "fair": 6.98,
    "rating": 85.98
+  },
+  "Werribee|7|BUCCLEUCH": {
+   "on": 1,
+   "t": 1796529691233,
+   "name": "Buccleuch",
+   "tab": 3,
+   "sp": 1.65,
+   "fair": 1.72,
+   "rating": 100.35
+  },
+  "Werribee|7|SPACERIDER": {
+   "on": 1,
+   "t": 1796529692235,
+   "name": "Space Rider",
+   "tab": 7,
+   "sp": 5.5,
+   "fair": 6.8,
+   "rating": 96.25
   }
  }
 }
