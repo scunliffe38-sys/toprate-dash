@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T08:18:17.630Z",
+ "saved": "2026-12-06T08:25:12.392Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -406,6 +406,15 @@
    "sp": 25.1,
    "fair": 13.42,
    "rating": 67.7
+  },
+  "Sha Tin|11|PACKINGGLORY": {
+   "on": 1,
+   "t": 1796545509331,
+   "name": "Packing Glory",
+   "tab": 4,
+   "sp": 7.2,
+   "fair": 5.43,
+   "rating": 72.8
   }
  }
 }
