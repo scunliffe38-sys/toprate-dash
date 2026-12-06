@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T08:18:12.360Z",
+ "saved": "2026-12-06T08:18:17.630Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -397,6 +397,15 @@
    "sp": 6.6,
    "fair": 5.57,
    "rating": 70.9
+  },
+  "Sha Tin|10|EGYPTIANPHARAOH": {
+   "on": 1,
+   "t": 1796545094584,
+   "name": "Egyptian Pharaoh",
+   "tab": 10,
+   "sp": 25.1,
+   "fair": 13.42,
+   "rating": 67.7
   }
  }
 }
