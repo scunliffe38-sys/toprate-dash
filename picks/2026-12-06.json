@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T04:01:44.367Z",
+ "saved": "2026-12-06T04:01:48.745Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -190,6 +190,15 @@
    "sp": 3.5,
    "fair": 4.72,
    "rating": 86.97
+  },
+  "Werribee|8|FEELINGDUSTY": {
+   "on": 1,
+   "t": 1796529705574,
+   "name": "Feeling Dusty",
+   "tab": 2,
+   "sp": 11,
+   "fair": 10.48,
+   "rating": 84.7
   }
  }
 }
