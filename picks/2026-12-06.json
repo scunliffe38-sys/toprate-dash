@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T01:48:16.878Z",
+ "saved": "2026-12-06T03:56:52.924Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -91,6 +91,15 @@
    "sp": 4.2,
    "fair": 4.99,
    "rating": 83.39
+  },
+  "Werribee|5|THANKFULSMILE": {
+   "on": 1,
+   "t": 1796529409848,
+   "name": "Thankful Smile",
+   "tab": 12,
+   "sp": 1.65,
+   "fair": 1.7,
+   "rating": 76.59
   }
  }
 }
