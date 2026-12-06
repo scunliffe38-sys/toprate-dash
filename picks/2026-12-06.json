@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T03:56:59.064Z",
+ "saved": "2026-12-06T04:01:29.991Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -109,6 +109,33 @@
    "sp": 5,
    "fair": 2.95,
    "rating": 88.43
+  },
+  "Werribee|6|INTERESTPOINT": {
+   "on": 1,
+   "t": 1796529684521,
+   "name": "Interest Point",
+   "tab": 3,
+   "sp": 4.4,
+   "fair": 9.82,
+   "rating": 84.93
+  },
+  "Werribee|6|DETERMINEDROSE": {
+   "on": 1,
+   "t": 1796529686226,
+   "name": "Determined Rose",
+   "tab": 12,
+   "sp": 13,
+   "fair": 6.93,
+   "rating": 85.98
+  },
+  "Werribee|6|GLAMAWARD": {
+   "on": 1,
+   "t": 1796529686903,
+   "name": "Glam Award",
+   "tab": 13,
+   "sp": 4.8,
+   "fair": 6.98,
+   "rating": 85.98
   }
  }
 }
