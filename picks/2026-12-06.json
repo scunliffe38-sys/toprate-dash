@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T04:01:35.400Z",
+ "saved": "2026-12-06T04:01:44.367Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -154,6 +154,42 @@
    "sp": 5.5,
    "fair": 6.8,
    "rating": 96.25
+  },
+  "Werribee|7|NOFUSS": {
+   "on": 1,
+   "t": 1796529695771,
+   "name": "No Fuss",
+   "tab": 11,
+   "sp": 6.5,
+   "fair": 19.51,
+   "rating": 93.13
+  },
+  "Werribee|7|AIRASSAULT": {
+   "on": 1,
+   "t": 1796529697194,
+   "name": "Air Assault",
+   "tab": 2,
+   "sp": 10,
+   "fair": 14.23,
+   "rating": 94.05
+  },
+  "Werribee|8|PRINCESSGEISHA": {
+   "on": 1,
+   "t": 1796529699358,
+   "name": "Princess Geisha",
+   "tab": 9,
+   "sp": 7,
+   "fair": 3.73,
+   "rating": 87.69
+  },
+  "Werribee|8|HIMALAYAN": {
+   "on": 1,
+   "t": 1796529701157,
+   "name": "Himalayan",
+   "tab": 7,
+   "sp": 3.5,
+   "fair": 4.72,
+   "rating": 86.97
   }
  }
 }
