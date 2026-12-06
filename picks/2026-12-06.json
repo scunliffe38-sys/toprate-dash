@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T07:24:40.907Z",
+ "saved": "2026-12-06T07:24:46.230Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -253,6 +253,24 @@
    "sp": 2.3,
    "fair": 2.72,
    "rating": 82.87
+  },
+  "Pinjarra|7|VONROMMEL": {
+   "on": 1,
+   "t": 1796541881328,
+   "name": "Von Rommel",
+   "tab": 9,
+   "sp": 5,
+   "fair": 7.15,
+   "rating": 88.34
+  },
+  "Pinjarra|7|LINCHPIN": {
+   "on": 1,
+   "t": 1796541882181,
+   "name": "Linchpin",
+   "tab": 2,
+   "sp": 2.8,
+   "fair": 3.13,
+   "rating": 90.44
   }
  }
 }
