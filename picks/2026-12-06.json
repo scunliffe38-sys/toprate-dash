@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T07:24:55.038Z",
+ "saved": "2026-12-06T07:25:00.668Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -289,6 +289,24 @@
    "sp": 3,
    "fair": 3.52,
    "rating": 80.64
+  },
+  "Pinjarra|8|QUOKKAROCKA": {
+   "on": 1,
+   "t": 1796541895522,
+   "name": "Quokka Rocka",
+   "tab": 1,
+   "sp": 2.6,
+   "fair": 3.99,
+   "rating": 80.25
+  },
+  "Pinjarra|8|MIGHTYHOSANNA": {
+   "on": 1,
+   "t": 1796541897573,
+   "name": "Mighty Hosanna",
+   "tab": 3,
+   "sp": 6,
+   "fair": 5.27,
+   "rating": 79.36
   }
  }
 }
