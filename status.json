@@ -1,28 +1,28 @@
 {
- "started": "2026-12-06T16:19:20",
+ "started": "2026-12-06T16:38:22",
  "dates": [
   "2026-12-06",
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Rockhampton Soft 6 -> Soft 5",
+ "reason": "Pinjarra Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 534,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-05T21:25:12+00:00",
- "finished": "2026-12-06T16:37:43",
+ "finished": "2026-12-06T16:56:41",
  "going": {
   "Werribee": "Good 3",
   "Armidale": "Good 4",
   "Rockhampton": "Soft 5",
-  "Pinjarra": "Good 4",
+  "Pinjarra": "Good 3",
   "Sha Tin": "Good",
   "Hawkesbury": "Good 4",
   "Murray Bridge": "Good 4"
  },
  "scratchings": 114,
  "dashboard": "toprate_week_v2_2026-12-06.html",
- "fingerprint": "ee5024d9db43"
+ "fingerprint": "c95e71d08bc7"
 }
