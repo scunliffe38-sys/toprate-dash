@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "saved": "2026-12-06T07:24:33.020Z",
+ "saved": "2026-12-06T07:24:35.991Z",
  "picks": {
   "Werribee|2|PENNIES": {
    "on": 1,
@@ -235,6 +235,15 @@
    "sp": 4.4,
    "fair": 8.55,
    "rating": 74.05
+  },
+  "Pinjarra|6|ALLLACEDUP": {
+   "on": 1,
+   "t": 1796541875502,
+   "name": "All Laced Up",
+   "tab": 2,
+   "sp": 2.9,
+   "fair": 2.61,
+   "rating": 82.93
   }
  }
 }
