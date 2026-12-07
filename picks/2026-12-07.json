@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "saved": "2026-12-07T03:38:11.548Z",
+ "saved": "2026-12-07T03:38:15.987Z",
  "picks": {
   "Hamilton|1|SILENTDEVOTION": {
    "on": 1,
@@ -145,6 +145,15 @@
    "sp": 4.2,
    "fair": 4.22,
    "rating": 77.78
+  },
+  "Hamilton|5|TELLMEWHY": {
+   "on": 1,
+   "t": 1796614692987,
+   "name": "Tell Me Why",
+   "tab": 5,
+   "sp": 4.4,
+   "fair": 6.83,
+   "rating": 76.52
   }
  }
 }
