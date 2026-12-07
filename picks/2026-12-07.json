@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "saved": "2026-12-07T03:38:41.467Z",
+ "saved": "2026-12-07T03:38:50.135Z",
  "picks": {
   "Hamilton|1|SILENTDEVOTION": {
    "on": 1,
@@ -235,6 +235,33 @@
    "sp": 6,
    "fair": 7.88,
    "rating": 77.09
+  },
+  "Hamilton|8|IMDABOSS": {
+   "on": 1,
+   "t": 1796614722499,
+   "name": "I'm Da Boss",
+   "tab": 5,
+   "sp": 5.5,
+   "fair": 4.69,
+   "rating": 76.86
+  },
+  "Hamilton|8|ICYPOLE": {
+   "on": 1,
+   "t": 1796614724843,
+   "name": "Icy Pole",
+   "tab": 6,
+   "sp": 5,
+   "fair": 5.93,
+   "rating": 76.2
+  },
+  "Hamilton|8|BIGVEE": {
+   "on": 1,
+   "t": 1796614727123,
+   "name": "Big Vee",
+   "tab": 1,
+   "sp": 4,
+   "fair": 6.72,
+   "rating": 75.91
   }
  }
 }
