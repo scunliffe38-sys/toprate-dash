@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "saved": "2026-12-07T01:37:56.982Z",
+ "saved": "2026-12-07T01:38:05.266Z",
  "picks": {
   "Hamilton|1|SILENTDEVOTION": {
    "on": 1,
@@ -19,6 +19,15 @@
    "sp": 3.9,
    "fair": 4.96,
    "rating": 75.54
+  },
+  "Hamilton|2|PAREBRISE": {
+   "on": 1,
+   "t": 1796607482243,
+   "name": "Pare Brise",
+   "tab": 6,
+   "sp": 2.6,
+   "fair": 2.53,
+   "rating": 72.27
   }
  }
 }
