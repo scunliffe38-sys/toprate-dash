@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "saved": "2026-12-07T01:38:10.020Z",
+ "saved": "2026-12-07T01:38:16.378Z",
  "picks": {
   "Hamilton|1|SILENTDEVOTION": {
    "on": 1,
@@ -37,6 +37,24 @@
    "sp": 3.7,
    "fair": 4.12,
    "rating": 70.98
+  },
+  "Hamilton|2|JOHNNYTIGHTLIPS": {
+   "on": 1,
+   "t": 1796607493323,
+   "name": "Johnny Tightlips",
+   "tab": 4,
+   "sp": 4.2,
+   "fair": 5.5,
+   "rating": 70.01
+  },
+  "Hamilton|3|VELLURE": {
+   "on": 1,
+   "t": 1796607496339,
+   "name": "Vellure",
+   "tab": 10,
+   "sp": 1.7,
+   "fair": 3.78,
+   "rating": 73.02
   }
  }
 }
