@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "saved": "2026-12-07T03:38:50.135Z",
+ "saved": "2026-12-07T03:39:00.559Z",
  "picks": {
   "Hamilton|1|SILENTDEVOTION": {
    "on": 1,
@@ -262,6 +262,15 @@
    "sp": 4,
    "fair": 6.72,
    "rating": 75.91
+  },
+  "Hamilton|8|BECAUSEYOUREMINE": {
+   "on": 1,
+   "t": 1796614737563,
+   "name": "Becauseyou're Mine",
+   "tab": 8,
+   "sp": 5,
+   "fair": 7.29,
+   "rating": 75.65
   }
  }
 }
