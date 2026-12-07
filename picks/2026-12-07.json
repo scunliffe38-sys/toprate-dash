@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "saved": "2026-12-07T01:38:05.266Z",
+ "saved": "2026-12-07T01:38:10.020Z",
  "picks": {
   "Hamilton|1|SILENTDEVOTION": {
    "on": 1,
@@ -28,6 +28,15 @@
    "sp": 2.6,
    "fair": 2.53,
    "rating": 72.27
+  },
+  "Hamilton|2|PUREPACE": {
+   "on": 1,
+   "t": 1796607486971,
+   "name": "Pure Pace",
+   "tab": 10,
+   "sp": 3.7,
+   "fair": 4.12,
+   "rating": 70.98
   }
  }
 }
