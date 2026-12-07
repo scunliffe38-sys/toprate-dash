@@ -1,22 +1,23 @@
 {
- "started": "2026-12-07T13:44:02",
+ "started": "2026-12-08T03:11:10",
  "dates": [
-  "2026-12-07",
   "2026-12-08"
  ],
- "reason": "Hamilton Soft 5 -> Good 4",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 204,
- "rider_share": 1.0,
+ "acceptors": 351,
+ "rider_share": 0.85,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
- "extract": "2026-12-06T21:25:13+00:00",
- "finished": "2026-12-07T14:01:46",
+ "extract": "2026-12-07T16:09:24+00:00",
+ "finished": "2026-12-08T03:50:18",
  "going": {
-  "Hamilton": "Good 4",
-  "Tuncurry": "Good 4"
+  "Stony Creek": "Soft 6",
+  "Newcastle": "Good 4",
+  "Ballina": "Soft 5",
+  "Cairns": "Soft 5"
  },
- "scratchings": 34,
- "dashboard": "toprate_week_v2_2026-12-07.html",
- "fingerprint": "08f3d01c0cf4"
+ "scratchings": 35,
+ "dashboard": "toprate_week_v2_2026-12-08.html",
+ "fingerprint": "419878802fe3"
 }
