@@ -1,23 +1,25 @@
 {
- "started": "2026-12-08T03:11:10",
+ "started": "2026-12-08T09:13:03",
  "dates": [
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10"
  ],
- "reason": "overnight harvest",
+ "reason": "retry: Ballina Soft 5 -> Heavy 8; Ballina scratched R1 #3/9, R2 #2, R3 #7/9, R4 #9, R5 #10/12, R6 #2/6/15/20, R7 #10/12; Newcastle scratched R2 #6/7, R3 #3/4, R4 #12/16/17, R5 #6/7",
  "status": "ok",
  "acceptors": 351,
- "rider_share": 0.85,
- "extract_max_date": "2026-12-08",
+ "rider_share": 1.0,
+ "extract_max_date": "2026-12-10",
  "card_source": "toprate",
- "extract": "2026-12-07T16:09:24+00:00",
- "finished": "2026-12-08T03:50:18",
+ "extract": "2026-12-07T21:25:31+00:00",
+ "finished": "2026-12-08T09:33:47",
  "going": {
-  "Stony Creek": "Soft 6",
+  "Stony Creek": "Soft 5",
   "Newcastle": "Good 4",
-  "Ballina": "Soft 5",
+  "Ballina": "Heavy 8",
   "Cairns": "Soft 5"
  },
- "scratchings": 35,
+ "scratchings": 84,
  "dashboard": "toprate_week_v2_2026-12-08.html",
- "fingerprint": "419878802fe3"
+ "fingerprint": "0dfd80c8aeea"
 }
