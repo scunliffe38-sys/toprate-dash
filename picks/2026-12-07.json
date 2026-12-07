@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "saved": "2026-12-07T01:38:30.842Z",
+ "saved": "2026-12-07T01:38:40.431Z",
  "picks": {
   "Hamilton|1|SILENTDEVOTION": {
    "on": 1,
@@ -118,6 +118,15 @@
    "sp": 6.5,
    "fair": 8.54,
    "rating": 70.41
+  },
+  "Hamilton|4|BETTERSHAPEUP": {
+   "on": 1,
+   "t": 1796607517379,
+   "name": "Better Shape Up",
+   "tab": 2,
+   "sp": 4.8,
+   "fair": 8.7,
+   "rating": 70.32
   }
  }
 }
