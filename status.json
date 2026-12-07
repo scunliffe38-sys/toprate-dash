@@ -1,22 +1,22 @@
 {
- "started": "2026-12-07T09:12:02",
+ "started": "2026-12-07T13:25:17",
  "dates": [
   "2026-12-07",
   "2026-12-08"
  ],
- "reason": "retry: Hamilton scratched R1 #6, R3 #15/16, R4 #11, R5 #12, R6 #15/16, R8 #16; Tuncurry scratched R1 #4, R3 #8, R4 #8/13, R6 #5/6/12/14, R7 #3/16",
+ "reason": "Tuncurry Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 204,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-08",
  "card_source": "toprate",
  "extract": "2026-12-06T21:25:13+00:00",
- "finished": "2026-12-07T09:30:54",
+ "finished": "2026-12-07T13:42:57",
  "going": {
-  "Hamilton": "Soft 5",
-  "Tuncurry": "Soft 5"
+  "Hamilton": "Good 4",
+  "Tuncurry": "Good 4"
  },
  "scratchings": 34,
  "dashboard": "toprate_week_v2_2026-12-07.html",
- "fingerprint": "56ba41552f3a"
+ "fingerprint": "d72c9e6bc1c5"
 }
