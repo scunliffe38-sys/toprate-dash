@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "saved": "2026-12-07T01:37:53.135Z",
+ "saved": "2026-12-07T01:37:56.982Z",
  "picks": {
   "Hamilton|1|SILENTDEVOTION": {
    "on": 1,
@@ -10,6 +10,15 @@
    "sp": 2.7,
    "fair": 2.8,
    "rating": 77.17
+  },
+  "Hamilton|1|WOOKEETA": {
+   "on": 1,
+   "t": 1796607473964,
+   "name": "Wookeeta",
+   "tab": 5,
+   "sp": 3.9,
+   "fair": 4.96,
+   "rating": 75.54
   }
  }
 }
