@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "saved": "2026-12-07T01:38:40.431Z",
+ "saved": "2026-12-07T03:38:11.548Z",
  "picks": {
   "Hamilton|1|SILENTDEVOTION": {
    "on": 1,
@@ -127,6 +127,24 @@
    "sp": 4.8,
    "fair": 8.7,
    "rating": 70.32
+  },
+  "Hamilton|5|CASTELLIINARIA": {
+   "on": 1,
+   "t": 1796614688468,
+   "name": "Castelli In Aria",
+   "tab": 4,
+   "sp": 2.7,
+   "fair": 2.39,
+   "rating": 79.38
+  },
+  "Hamilton|5|THECELLIST": {
+   "on": 1,
+   "t": 1796614691387,
+   "name": "The Cellist",
+   "tab": 6,
+   "sp": 4.2,
+   "fair": 4.22,
+   "rating": 77.78
   }
  }
 }
