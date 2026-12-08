@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "saved": "2026-12-08T02:42:43.323Z",
+ "saved": "2026-12-08T02:42:47.157Z",
  "picks": {
   "Stony Creek|1|PENTOPAPER": {
    "on": 1,
@@ -64,6 +64,15 @@
    "sp": 4.4,
    "fair": 6.87,
    "rating": 69.16
+  },
+  "Stony Creek|3|ZEFFIRELLI": {
+   "on": 1,
+   "t": 1796697763831,
+   "name": "Zeffirelli",
+   "tab": 9,
+   "sp": 1.95,
+   "fair": 2.55,
+   "rating": 73.91
   }
  }
 }
