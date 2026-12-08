@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "saved": "2026-12-08T02:42:27.157Z",
+ "saved": "2026-12-08T02:42:31.512Z",
  "picks": {
   "Stony Creek|1|PENTOPAPER": {
    "on": 1,
@@ -19,6 +19,15 @@
    "sp": 5,
    "fair": 7.93,
    "rating": 68.45
+  },
+  "Stony Creek|1|PEIRIANT": {
+   "on": 1,
+   "t": 1796697748298,
+   "name": "Peiriant",
+   "tab": 1,
+   "sp": 4,
+   "fair": 8.09,
+   "rating": 68.34
   }
  }
 }
