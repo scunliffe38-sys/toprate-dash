@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "saved": "2026-12-08T02:42:19.094Z",
+ "saved": "2026-12-08T02:42:27.157Z",
  "picks": {
   "Stony Creek|1|PENTOPAPER": {
    "on": 1,
@@ -10,6 +10,15 @@
    "sp": 3.1,
    "fair": 2.82,
    "rating": 71.47
+  },
+  "Stony Creek|1|LEAHJET": {
+   "on": 1,
+   "t": 1796697743824,
+   "name": "Leah Jet",
+   "tab": 11,
+   "sp": 5,
+   "fair": 7.93,
+   "rating": 68.45
   }
  }
 }
