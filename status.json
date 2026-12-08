@@ -1,25 +1,26 @@
 {
- "started": "2026-12-08T08:27:03",
+ "started": "2026-12-08T20:20:23",
  "dates": [
-  "2026-12-08",
   "2026-12-09",
   "2026-12-10"
  ],
- "reason": "morning harvest",
+ "reason": "Stony Creek Soft 5 -> Good 4; Ballina scratched R4 #8, R6 #8, R7 #15/19",
  "status": "ok",
- "acceptors": 351,
- "rider_share": 1.0,
+ "acceptors": 560,
+ "rider_share": 0.94,
  "extract_max_date": "2026-12-10",
  "card_source": "toprate",
  "extract": "2026-12-07T21:25:31+00:00",
- "finished": "2026-12-08T10:19:48",
+ "finished": "2026-12-08T20:38:00",
  "going": {
-  "Stony Creek": "Soft 5",
-  "Newcastle": "Good 4",
-  "Ballina": "Heavy 8",
-  "Cairns": "Soft 5"
+  "Ascot": "Soft 5",
+  "Ipswich": "Good 4",
+  "Sandown": "Good 4",
+  "Strathalbyn": "Good 4",
+  "Wyong": "Soft 5",
+  "Happy Valley": "Good"
  },
- "scratchings": 84,
- "dashboard": "toprate_week_v2_2026-12-08.html",
- "fingerprint": "776707e036f2"
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-09.html",
+ "fingerprint": "1cd6cd0c7195"
 }
