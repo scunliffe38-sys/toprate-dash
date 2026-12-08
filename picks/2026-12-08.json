@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "saved": "2026-12-08T02:43:15.289Z",
+ "saved": "2026-12-08T04:50:46.362Z",
  "picks": {
   "Stony Creek|1|PENTOPAPER": {
    "on": 1,
@@ -127,6 +127,15 @@
    "sp": 5,
    "fair": 4.67,
    "rating": 78.64
+  },
+  "Stony Creek|5|UNRIDDLE": {
+   "on": 1,
+   "t": 1796705443364,
+   "name": "Unriddle",
+   "tab": 1,
+   "sp": 2.15,
+   "fair": 2.84,
+   "rating": 76.98
   }
  }
 }
