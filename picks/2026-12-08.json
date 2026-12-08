@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "saved": "2026-12-08T02:42:47.157Z",
+ "saved": "2026-12-08T02:43:01.655Z",
  "picks": {
   "Stony Creek|1|PENTOPAPER": {
    "on": 1,
@@ -73,6 +73,15 @@
    "sp": 1.95,
    "fair": 2.55,
    "rating": 73.91
+  },
+  "Stony Creek|3|HOTOPERA": {
+   "on": 1,
+   "t": 1796697778410,
+   "name": "Hot Opera",
+   "tab": 10,
+   "sp": 6.5,
+   "fair": 5.63,
+   "rating": 71.66
   }
  }
 }
