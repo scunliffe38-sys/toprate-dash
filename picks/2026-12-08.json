@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "saved": "2026-12-08T02:43:01.655Z",
+ "saved": "2026-12-08T02:43:15.289Z",
  "picks": {
   "Stony Creek|1|PENTOPAPER": {
    "on": 1,
@@ -82,6 +82,51 @@
    "sp": 6.5,
    "fair": 5.63,
    "rating": 71.66
+  },
+  "Stony Creek|4|GREYSABRE": {
+   "on": 1,
+   "t": 1796697785936,
+   "name": "Grey Sabre",
+   "tab": 2,
+   "sp": 4.8,
+   "fair": 8.82,
+   "rating": 76.83
+  },
+  "Stony Creek|4|LOVESPARKLES": {
+   "on": 1,
+   "t": 1796697787852,
+   "name": "Love Sparkles",
+   "tab": 8,
+   "sp": 7,
+   "fair": 8.19,
+   "rating": 77.04
+  },
+  "Stony Creek|4|LARRYOCTANE": {
+   "on": 1,
+   "t": 1796697788852,
+   "name": "Larryoctane",
+   "tab": 4,
+   "sp": 6.5,
+   "fair": 7.15,
+   "rating": 77.41
+  },
+  "Stony Creek|4|STOLEHIM": {
+   "on": 1,
+   "t": 1796697790447,
+   "name": "Stole Him",
+   "tab": 6,
+   "sp": 4.6,
+   "fair": 4.78,
+   "rating": 78.58
+  },
+  "Stony Creek|4|BALLISTICROMEO": {
+   "on": 1,
+   "t": 1796697791912,
+   "name": "Ballistic Romeo",
+   "tab": 1,
+   "sp": 5,
+   "fair": 4.67,
+   "rating": 78.64
   }
  }
 }
