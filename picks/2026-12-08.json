@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "saved": "2026-12-08T02:42:31.512Z",
+ "saved": "2026-12-08T02:42:38.993Z",
  "picks": {
   "Stony Creek|1|PENTOPAPER": {
    "on": 1,
@@ -28,6 +28,33 @@
    "sp": 4,
    "fair": 8.09,
    "rating": 68.34
+  },
+  "Stony Creek|2|SOMETHINGINTHEAIR": {
+   "on": 1,
+   "t": 1796697754291,
+   "name": "Somethingintheair",
+   "tab": 7,
+   "sp": 3.8,
+   "fair": 4.26,
+   "rating": 70.4
+  },
+  "Stony Creek|2|ROYALBUSINESS": {
+   "on": 1,
+   "t": 1796697755793,
+   "name": "Royal Business",
+   "tab": 6,
+   "sp": 5.5,
+   "fair": 4.4,
+   "rating": 70.33
+  },
+  "Stony Creek|2|WELKINSTAR": {
+   "on": 1,
+   "t": 1796697758803,
+   "name": "Welkin Star",
+   "tab": 9,
+   "sp": 2.7,
+   "fair": 5.35,
+   "rating": 69.73
   }
  }
 }
