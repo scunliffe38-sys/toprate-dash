@@ -1,26 +1,28 @@
 {
- "started": "2026-12-09T03:10:44",
+ "started": "2026-12-09T09:13:02",
  "dates": [
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
- "reason": "overnight harvest",
+ "reason": "retry: Wyong Soft 5 -> Good 4; Wyong scratched R1 #1/6, R2 #3/6, R3 #3/8, R4 #1/6, R5 #1/4/10, R6 #10; Ipswich scratched R1 #1/3/5, R2 #2, R3 #2/5/8, R4 #10/11, R5 #8, R6 #3/4, R7 ",
  "status": "ok",
  "acceptors": 560,
- "rider_share": 0.94,
- "extract_max_date": "2026-12-10",
+ "rider_share": 1.0,
+ "extract_max_date": "2026-12-11",
  "card_source": "toprate",
- "extract": "2026-12-08T16:09:11+00:00",
- "finished": "2026-12-09T04:08:40",
+ "extract": "2026-12-08T21:25:36+00:00",
+ "finished": "2026-12-09T09:34:51",
  "going": {
   "Ascot": "Soft 5",
   "Ipswich": "Good 4",
   "Sandown": "Good 4",
   "Strathalbyn": "Good 4",
-  "Wyong": "Soft 5",
-  "Happy Valley": "Good"
+  "Wyong": "Good 4",
+  "Happy Valley": "Good",
+  "Wagga": "Good 4"
  },
- "scratchings": 0,
+ "scratchings": 79,
  "dashboard": "toprate_week_v2_2026-12-09.html",
- "fingerprint": "62b214cf47d1"
+ "fingerprint": "80f41705fa36"
 }
