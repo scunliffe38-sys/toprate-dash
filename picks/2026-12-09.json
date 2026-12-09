@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T10:57:18.781Z",
+ "saved": "2026-12-09T10:57:22.807Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -680,6 +680,24 @@
    "sp": 8.9,
    "fair": 11.13,
    "rating": 53.3
+  },
+  "Happy Valley|5|REDBRICKWARRIOR": {
+   "on": 1,
+   "t": 1796813839714,
+   "name": "Red Brick Warrior",
+   "tab": 12,
+   "sp": 11.85,
+   "fair": 5.79,
+   "rating": 55.5
+  },
+  "Happy Valley|5|LUCKISBACK": {
+   "on": 1,
+   "t": 1796813842559,
+   "name": "Luck Is Back",
+   "tab": 9,
+   "sp": 5.2,
+   "fair": 6.55,
+   "rating": 55
   }
  }
 }
