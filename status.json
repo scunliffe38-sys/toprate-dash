@@ -1,18 +1,18 @@
 {
- "started": "2026-12-09T17:18:17",
+ "started": "2026-12-09T18:45:34",
  "dates": [
   "2026-12-09",
   "2026-12-10",
   "2026-12-11"
  ],
- "reason": "Launceston scratched R1 #6",
+ "reason": "Launceston scratched R4 #8",
  "status": "ok",
  "acceptors": 560,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-11",
  "card_source": "toprate",
  "extract": "2026-12-08T21:25:36+00:00",
- "finished": "2026-12-09T17:36:44",
+ "finished": "2026-12-09T19:03:11",
  "going": {
   "Ascot": "Good 4",
   "Ipswich": "Good 4",
@@ -23,7 +23,7 @@
   "Happy Valley": "Good",
   "Wagga": "Good 4"
  },
- "scratchings": 92,
+ "scratchings": 93,
  "dashboard": "toprate_week_v2_2026-12-09.html",
- "fingerprint": "1e801c73c5fe"
+ "fingerprint": "d246d59b63d2"
 }
