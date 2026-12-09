@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T03:57:01.732Z",
+ "saved": "2026-12-09T05:22:12.672Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -127,6 +127,15 @@
    "sp": 17,
    "fair": 22.02,
    "rating": 81.45
+  },
+  "Ascot|1|WHISPERINGJOHN": {
+   "on": 1,
+   "t": 1796793729551,
+   "name": "Whispering John",
+   "tab": 4,
+   "sp": 2.15,
+   "fair": 2.83,
+   "rating": 80.55
   }
  }
 }
