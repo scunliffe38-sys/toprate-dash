@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T10:56:53.182Z",
+ "saved": "2026-12-09T10:56:57.493Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -635,6 +635,15 @@
    "sp": 3.7,
    "fair": 4.05,
    "rating": 57.7
+  },
+  "Happy Valley|3|KINGLOTUS": {
+   "on": 1,
+   "t": 1796813814340,
+   "name": "King Lotus",
+   "tab": 1,
+   "sp": 4.75,
+   "fair": 6.06,
+   "rating": 56.2
   }
  }
 }
