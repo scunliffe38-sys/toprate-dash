@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T06:49:54.195Z",
+ "saved": "2026-12-09T06:50:01.873Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -334,6 +334,24 @@
    "sp": 11,
    "fair": 9.13,
    "rating": 69.01
+  },
+  "Launceston|3|DUBAIAFFAIR": {
+   "on": 1,
+   "t": 1796798997870,
+   "name": "Dubai Affair",
+   "tab": 4,
+   "sp": 3.1,
+   "fair": 2.17,
+   "rating": 84.16
+  },
+  "Launceston|3|JOEJOE": {
+   "on": 1,
+   "t": 1796798998634,
+   "name": "Joejoe",
+   "tab": 2,
+   "sp": 4.6,
+   "fair": 7.21,
+   "rating": 80.92
   }
  }
 }
