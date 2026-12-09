@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T10:57:22.807Z",
+ "saved": "2026-12-09T10:57:36.196Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -698,6 +698,24 @@
    "sp": 5.2,
    "fair": 6.55,
    "rating": 55
+  },
+  "Happy Valley|5|ABSOLUTEAWAKENED": {
+   "on": 1,
+   "t": 1796813852094,
+   "name": "Absolute Awakened",
+   "tab": 5,
+   "sp": 14,
+   "fair": 9.48,
+   "rating": 53.7
+  },
+  "Happy Valley|5|AMAZINGGAZE": {
+   "on": 1,
+   "t": 1796813853000,
+   "name": "Amazing Gaze",
+   "tab": 6,
+   "sp": 9.15,
+   "fair": 11.32,
+   "rating": 53
   }
  }
 }
