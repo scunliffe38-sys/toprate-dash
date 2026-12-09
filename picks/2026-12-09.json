@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T10:57:05.470Z",
+ "saved": "2026-12-09T10:57:10.602Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -662,6 +662,15 @@
    "sp": 7.1,
    "fair": 7.68,
    "rating": 54.6
+  },
+  "Happy Valley|4|LOOKINGBRIGHT": {
+   "on": 1,
+   "t": 1796813827263,
+   "name": "Looking Bright",
+   "tab": 8,
+   "sp": 24.1,
+   "fair": 8.56,
+   "rating": 54.2
   }
  }
 }
