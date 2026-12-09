@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T10:57:36.196Z",
+ "saved": "2026-12-09T11:23:12.887Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -128,6 +128,42 @@
    "fair": 22.02,
    "rating": 81.45
   },
+  "Sandown|5|VIMVITAE": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "Vim Vitae",
+   "tab": 6,
+   "sp": 3.6,
+   "fair": 3.27,
+   "rating": 87.87
+  },
+  "Sandown|5|HARBOURTOWN": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "Harbour Town",
+   "tab": 4,
+   "sp": 3.5,
+   "fair": 3.57,
+   "rating": 87.67
+  },
+  "Sandown|5|KINGSCORONATION": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "King's Coronation",
+   "tab": 5,
+   "sp": 5,
+   "fair": 9.82,
+   "rating": 84.95
+  },
+  "Sandown|5|FEELINGDUSTY": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "Feeling Dusty",
+   "tab": 3,
+   "sp": 10,
+   "fair": 13.53,
+   "rating": 84.1
+  },
   "Ascot|1|WHISPERINGJOHN": {
    "on": 1,
    "t": 1796793729551,
@@ -217,42 +253,6 @@
    "sp": 6.5,
    "fair": 5.98,
    "rating": 79.49
-  },
-  "Sandown|5|VIMVITAE": {
-   "on": 1,
-   "t": 1796794819864,
-   "name": "Vim Vitae",
-   "tab": 6,
-   "sp": 3.6,
-   "fair": 3.27,
-   "rating": 87.87
-  },
-  "Sandown|5|HARBOURTOWN": {
-   "on": 1,
-   "t": 1796794819864,
-   "name": "Harbour Town",
-   "tab": 4,
-   "sp": 3.5,
-   "fair": 3.57,
-   "rating": 87.67
-  },
-  "Sandown|5|KINGSCORONATION": {
-   "on": 1,
-   "t": 1796794819864,
-   "name": "King's Coronation",
-   "tab": 5,
-   "sp": 5,
-   "fair": 9.82,
-   "rating": 84.95
-  },
-  "Sandown|5|FEELINGDUSTY": {
-   "on": 1,
-   "t": 1796794819864,
-   "name": "Feeling Dusty",
-   "tab": 3,
-   "sp": 10,
-   "fair": 13.53,
-   "rating": 84.1
   },
   "Sandown|6|ROHESIA": {
    "on": 1,
@@ -716,6 +716,42 @@
    "sp": 9.15,
    "fair": 11.32,
    "rating": 53
+  },
+  "Happy Valley|6|CLOUDNINE": {
+   "on": 1,
+   "t": 1796815389757,
+   "name": "Cloud Nine",
+   "tab": 2,
+   "sp": 4.55,
+   "fair": 4.69,
+   "rating": 53.1
+  },
+  "Happy Valley|6|DRAGONFOURSEAS": {
+   "on": 1,
+   "t": 1796815389757,
+   "name": "Dragon Four Seas",
+   "tab": 1,
+   "sp": 8.15,
+   "fair": 10.82,
+   "rating": 50
+  },
+  "Happy Valley|6|CROSSBORDERDUDE": {
+   "on": 1,
+   "t": 1796815389757,
+   "name": "Crossborderdude",
+   "tab": 3,
+   "sp": 11.3,
+   "fair": 11.84,
+   "rating": 49.7
+  },
+  "Happy Valley|6|THEPERFECTMATCH": {
+   "on": 1,
+   "t": 1796815389757,
+   "name": "The Perfect Match",
+   "tab": 4,
+   "sp": 8.35,
+   "fair": 14.23,
+   "rating": 49
   }
  }
 }
