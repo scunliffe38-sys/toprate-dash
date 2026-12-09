@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T05:22:12.672Z",
+ "saved": "2026-12-09T05:22:18.430Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -136,6 +136,33 @@
    "sp": 2.15,
    "fair": 2.83,
    "rating": 80.55
+  },
+  "Ascot|1|JUNIPER": {
+   "on": 1,
+   "t": 1796793733444,
+   "name": "Juniper",
+   "tab": 2,
+   "sp": 4.8,
+   "fair": 3.52,
+   "rating": 79.76
+  },
+  "Ascot|1|CONSIGNMENT": {
+   "on": 1,
+   "t": 1796793735314,
+   "name": "Consignment",
+   "tab": 1,
+   "sp": 2.35,
+   "fair": 3.64,
+   "rating": 79.63
+  },
+  "Ascot|2|UNTAMEDSTARE": {
+   "on": 1,
+   "t": 1796793737971,
+   "name": "Untamed Stare",
+   "tab": 8,
+   "sp": 2.3,
+   "fair": 2.55,
+   "rating": 77.63
   }
  }
 }
