@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T10:56:57.493Z",
+ "saved": "2026-12-09T10:57:05.470Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -644,6 +644,24 @@
    "sp": 4.75,
    "fair": 6.06,
    "rating": 56.2
+  },
+  "Happy Valley|4|COUNTRYPRIDE": {
+   "on": 1,
+   "t": 1796813820304,
+   "name": "Country Pride",
+   "tab": 7,
+   "sp": 3.7,
+   "fair": 4.68,
+   "rating": 56.4
+  },
+  "Happy Valley|4|RUBYTHRIVE": {
+   "on": 1,
+   "t": 1796813822294,
+   "name": "Ruby Thrive",
+   "tab": 4,
+   "sp": 7.1,
+   "fair": 7.68,
+   "rating": 54.6
   }
  }
 }
