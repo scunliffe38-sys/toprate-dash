@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T11:23:33.599Z",
+ "saved": "2026-12-09T11:24:23.644Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -788,6 +788,87 @@
    "sp": 20.1,
    "fair": 19.06,
    "rating": 68.6
+  },
+  "Happy Valley|8|TYCOONRESOURCES": {
+   "on": 1,
+   "t": 1796815460459,
+   "name": "Tycoon Resources",
+   "tab": 5,
+   "sp": 2.4,
+   "fair": 2.4,
+   "rating": 79.9
+  },
+  "Happy Valley|8|ONTHEWAY": {
+   "on": 1,
+   "t": 1796815460459,
+   "name": "On The Way",
+   "tab": 1,
+   "sp": 10,
+   "fair": 12.17,
+   "rating": 74
+  },
+  "Happy Valley|8|LEADINGAGILITY": {
+   "on": 1,
+   "t": 1796815460459,
+   "name": "Leading Agility",
+   "tab": 4,
+   "sp": 9.85,
+   "fair": 12,
+   "rating": 74
+  },
+  "Happy Valley|8|THEHEIR": {
+   "on": 1,
+   "t": 1796815460459,
+   "name": "The Heir",
+   "tab": 6,
+   "sp": 12.7,
+   "fair": 12.28,
+   "rating": 73.9
+  },
+  "Happy Valley|8|SAVVYBRILLIANT": {
+   "on": 1,
+   "t": 1796815460459,
+   "name": "Savvy Brilliant",
+   "tab": 9,
+   "sp": 16.7,
+   "fair": 12.9,
+   "rating": 73.7
+  },
+  "Happy Valley|8|DANICASCHOICE": {
+   "on": 1,
+   "t": 1796815460459,
+   "name": "Danica's Choice",
+   "tab": 7,
+   "sp": 6.75,
+   "fair": 15.44,
+   "rating": 73.1
+  },
+  "Happy Valley|8|GIANTBALLON": {
+   "on": 1,
+   "t": 1796815460459,
+   "name": "Giant Ballon",
+   "tab": 3,
+   "sp": 14.3,
+   "fair": 22.38,
+   "rating": 71.7
+  },
+  "Happy Valley|8|PERFECTGENERAL": {
+   "on": 1,
+   "t": 1796815460459,
+   "name": "Perfect General",
+   "tab": 2,
+   "sp": 15.65,
+   "fair": 28.15,
+   "rating": 70.9
+  },
+  "Happy Valley|8|STORMINGDRAGON": {
+   "on": 1,
+   "t": 1796815460459,
+   "name": "Storming Dragon",
+   "tab": 10,
+   "sp": 27.75,
+   "fair": 31.59,
+   "rating": 70.5
   }
  }
 }
