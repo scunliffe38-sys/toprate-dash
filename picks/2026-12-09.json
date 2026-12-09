@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-09",
+ "saved": "2026-12-09T03:54:16.264Z",
+ "picks": {
+  "Sandown|1|ONAJOURNEY": {
+   "on": 1,
+   "t": 1796788452471,
+   "name": "On A Journey",
+   "tab": 8,
+   "sp": 2.4,
+   "fair": 2.21,
+   "rating": 80.37
+  },
+  "Sandown|1|MONUMENTUM": {
+   "on": 1,
+   "t": 1796788453750,
+   "name": "Monumentum",
+   "tab": 5,
+   "sp": 6,
+   "fair": 3.5,
+   "rating": 79.17
+  }
+ }
+}
