@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T03:54:36.745Z",
+ "saved": "2026-12-09T03:55:44.495Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -28,6 +28,24 @@
    "sp": 2.75,
    "fair": 2.14,
    "rating": 78.91
+  },
+  "Sandown|2|HONSHUHERO": {
+   "on": 1,
+   "t": 1796788541615,
+   "name": "Honshu Hero",
+   "tab": 3,
+   "sp": 4.6,
+   "fair": 9.66,
+   "rating": 74.64
+  },
+  "Sandown|3|DAMEOFDUBAI": {
+   "on": 1,
+   "t": 1796788544430,
+   "name": "Dame Of Dubai",
+   "tab": 3,
+   "sp": 3.1,
+   "fair": 3.1,
+   "rating": 88.98
   }
  }
 }
