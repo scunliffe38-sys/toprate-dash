@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T11:24:23.644Z",
+ "saved": "2026-12-09T11:24:41.387Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -869,6 +869,33 @@
    "sp": 27.75,
    "fair": 31.59,
    "rating": 70.5
+  },
+  "Happy Valley|9|LEZONDA": {
+   "on": 1,
+   "t": 1796815478248,
+   "name": "Le Zonda",
+   "tab": 2,
+   "sp": 5.8,
+   "fair": 6.93,
+   "rating": 86.7
+  },
+  "Happy Valley|9|PROVIDENCE": {
+   "on": 1,
+   "t": 1796815478248,
+   "name": "Providence",
+   "tab": 5,
+   "sp": 4.5,
+   "fair": 7.31,
+   "rating": 86.5
+  },
+  "Happy Valley|9|SOLEILFIGHTER": {
+   "on": 1,
+   "t": 1796815478248,
+   "name": "Soleil Fighter",
+   "tab": 1,
+   "sp": 10.75,
+   "fair": 7.82,
+   "rating": 86.2
   }
  }
 }
