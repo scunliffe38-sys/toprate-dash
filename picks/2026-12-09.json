@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T05:40:22.892Z",
+ "saved": "2026-12-09T05:41:22.819Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -253,6 +253,15 @@
    "sp": 6.5,
    "fair": 5.98,
    "rating": 79.49
+  },
+  "Sandown|6|ROHESIA": {
+   "on": 1,
+   "t": 1796794879899,
+   "name": "Rohesia",
+   "tab": 1,
+   "sp": 2.9,
+   "fair": 3.16,
+   "rating": 88.57
   }
  }
 }
