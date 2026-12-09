@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T06:50:01.873Z",
+ "saved": "2026-12-09T07:01:27.281Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -352,6 +352,51 @@
    "sp": 4.6,
    "fair": 7.21,
    "rating": 80.92
+  },
+  "Launceston|4|MICDROPMOMENT": {
+   "on": 1,
+   "t": 1796799004700,
+   "name": "Mic Drop Moment",
+   "tab": 10,
+   "sp": 3.1,
+   "fair": 3.93,
+   "rating": 77.15
+  },
+  "Launceston|4|ARTEMISLAD": {
+   "on": 1,
+   "t": 1796799005935,
+   "name": "Artemis Lad",
+   "tab": 1,
+   "sp": 3.6,
+   "fair": 4.32,
+   "rating": 76.81
+  },
+  "Launceston|4|LUMEIRA": {
+   "on": 1,
+   "t": 1796799007177,
+   "name": "Lumeira",
+   "tab": 7,
+   "sp": 2.4,
+   "fair": 3.57,
+   "rating": 77.39
+  },
+  "Launceston|5|OZONICA": {
+   "on": 1,
+   "t": 1796799010125,
+   "name": "Ozonica",
+   "tab": 1,
+   "sp": 2.05,
+   "fair": 2.4,
+   "rating": 86.77
+  },
+  "Launceston|5|GEEGEESMISSILE": {
+   "on": 1,
+   "t": 1796799017205,
+   "name": "Geegees Missile",
+   "tab": 4,
+   "sp": 3.7,
+   "fair": 4.78,
+   "rating": 84.47
   }
  }
 }
