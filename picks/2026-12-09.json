@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T07:57:46.660Z",
+ "saved": "2026-12-09T07:58:14.700Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -536,6 +536,33 @@
    "sp": 9,
    "fair": 8.68,
    "rating": 92.12
+  },
+  "Launceston|8|NATIVECLAN": {
+   "on": 1,
+   "t": 1796803091605,
+   "name": "Native Clan",
+   "tab": 3,
+   "sp": 3,
+   "fair": 3.52,
+   "rating": 83.93
+  },
+  "Launceston|8|HAPPYCLAN": {
+   "on": 1,
+   "t": 1796803091605,
+   "name": "Happy Clan",
+   "tab": 1,
+   "sp": 9.5,
+   "fair": 5.6,
+   "rating": 82.52
+  },
+  "Launceston|8|JOHNNIEPINCH": {
+   "on": 1,
+   "t": 1796803091605,
+   "name": "Johnnie Pinch",
+   "tab": 5,
+   "sp": 4.4,
+   "fair": 11.62,
+   "rating": 80.33
   }
  }
 }
