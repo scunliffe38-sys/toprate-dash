@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T11:23:21.479Z",
+ "saved": "2026-12-09T11:23:33.599Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -761,6 +761,33 @@
    "sp": 5.85,
    "fair": 9.76,
    "rating": 50.4
+  },
+  "Happy Valley|7|SOLIDWIN": {
+   "on": 1,
+   "t": 1796815410450,
+   "name": "Solid Win",
+   "tab": 1,
+   "sp": 9.5,
+   "fair": 7.6,
+   "rating": 72
+  },
+  "Happy Valley|7|POWEROFVITAM": {
+   "on": 1,
+   "t": 1796815410450,
+   "name": "Power Of Vitam",
+   "tab": 6,
+   "sp": 5.75,
+   "fair": 7.75,
+   "rating": 71.9
+  },
+  "Happy Valley|7|LOCHTAY": {
+   "on": 1,
+   "t": 1796815410450,
+   "name": "Loch Tay",
+   "tab": 2,
+   "sp": 20.1,
+   "fair": 19.06,
+   "rating": 68.6
   }
  }
 }
