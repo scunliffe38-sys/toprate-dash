@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T03:56:30.368Z",
+ "saved": "2026-12-09T03:56:35.035Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -100,6 +100,15 @@
    "sp": 11,
    "fair": 10.12,
    "rating": 83.42
+  },
+  "Sandown|4|OFFNGAWN": {
+   "on": 1,
+   "t": 1796788592198,
+   "name": "Off'n'gawn",
+   "tab": 12,
+   "sp": 13,
+   "fair": 12.75,
+   "rating": 82.85
   }
  }
 }
