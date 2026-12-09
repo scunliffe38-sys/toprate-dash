@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T05:41:22.819Z",
+ "saved": "2026-12-09T05:41:59.340Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -262,6 +262,42 @@
    "sp": 2.9,
    "fair": 3.16,
    "rating": 88.57
+  },
+  "Sandown|7|YESYOSHI": {
+   "on": 1,
+   "t": 1796794916364,
+   "name": "Yes Yoshi",
+   "tab": 6,
+   "sp": 3.6,
+   "fair": 4.51,
+   "rating": 89.16
+  },
+  "Sandown|7|JACKPOTPARK": {
+   "on": 1,
+   "t": 1796794916364,
+   "name": "Jackpot Park",
+   "tab": 2,
+   "sp": 6,
+   "fair": 4.81,
+   "rating": 88.99
+  },
+  "Sandown|7|BLUELIGHTDISCO": {
+   "on": 1,
+   "t": 1796794916364,
+   "name": "Blue Light Disco",
+   "tab": 10,
+   "sp": 3.2,
+   "fair": 7.9,
+   "rating": 87.66
+  },
+  "Sandown|7|NATIONSTATE": {
+   "on": 1,
+   "t": 1796794916364,
+   "name": "Nation State",
+   "tab": 3,
+   "sp": 10,
+   "fair": 19.72,
+   "rating": 85.21
   }
  }
 }
