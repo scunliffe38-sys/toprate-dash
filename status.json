@@ -1,29 +1,21 @@
 {
- "started": "2026-12-09T18:45:34",
+ "started": "2026-12-10T03:12:10",
  "dates": [
-  "2026-12-09",
   "2026-12-10",
   "2026-12-11"
  ],
- "reason": "Launceston scratched R4 #8",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 560,
+ "acceptors": 396,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-11",
  "card_source": "toprate",
- "extract": "2026-12-08T21:25:36+00:00",
- "finished": "2026-12-09T19:03:11",
+ "extract": "2026-12-09T16:10:24+00:00",
+ "finished": "2026-12-10T04:11:58",
  "going": {
-  "Ascot": "Good 4",
-  "Ipswich": "Good 4",
-  "Launceston": "Good 4",
-  "Sandown": "Good 3",
-  "Strathalbyn": "Good 4",
-  "Wyong": "Good 4",
-  "Happy Valley": "Good",
-  "Wagga": "Good 4"
+  "Pinjarra Park": "Good 4"
  },
- "scratchings": 93,
- "dashboard": "toprate_week_v2_2026-12-09.html",
- "fingerprint": "d246d59b63d2"
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-10.html",
+ "fingerprint": "ae852b225852"
 }
