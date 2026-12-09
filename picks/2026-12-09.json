@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T07:01:27.281Z",
+ "saved": "2026-12-09T07:54:49.211Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -128,6 +128,42 @@
    "fair": 22.02,
    "rating": 81.45
   },
+  "Sandown|5|VIMVITAE": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "Vim Vitae",
+   "tab": 6,
+   "sp": 3.6,
+   "fair": 3.27,
+   "rating": 87.87
+  },
+  "Sandown|5|HARBOURTOWN": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "Harbour Town",
+   "tab": 4,
+   "sp": 3.5,
+   "fair": 3.57,
+   "rating": 87.67
+  },
+  "Sandown|5|KINGSCORONATION": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "King's Coronation",
+   "tab": 5,
+   "sp": 5,
+   "fair": 9.82,
+   "rating": 84.95
+  },
+  "Sandown|5|FEELINGDUSTY": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "Feeling Dusty",
+   "tab": 3,
+   "sp": 10,
+   "fair": 13.53,
+   "rating": 84.1
+  },
   "Ascot|1|WHISPERINGJOHN": {
    "on": 1,
    "t": 1796793729551,
@@ -217,42 +253,6 @@
    "sp": 6.5,
    "fair": 5.98,
    "rating": 79.49
-  },
-  "Sandown|5|VIMVITAE": {
-   "on": 1,
-   "t": 1796794819864,
-   "name": "Vim Vitae",
-   "tab": 6,
-   "sp": 3.6,
-   "fair": 3.27,
-   "rating": 87.87
-  },
-  "Sandown|5|HARBOURTOWN": {
-   "on": 1,
-   "t": 1796794819864,
-   "name": "Harbour Town",
-   "tab": 4,
-   "sp": 3.5,
-   "fair": 3.57,
-   "rating": 87.67
-  },
-  "Sandown|5|KINGSCORONATION": {
-   "on": 1,
-   "t": 1796794819864,
-   "name": "King's Coronation",
-   "tab": 5,
-   "sp": 5,
-   "fair": 9.82,
-   "rating": 84.95
-  },
-  "Sandown|5|FEELINGDUSTY": {
-   "on": 1,
-   "t": 1796794819864,
-   "name": "Feeling Dusty",
-   "tab": 3,
-   "sp": 10,
-   "fair": 13.53,
-   "rating": 84.1
   },
   "Sandown|6|ROHESIA": {
    "on": 1,
@@ -397,6 +397,42 @@
    "sp": 3.7,
    "fair": 4.78,
    "rating": 84.47
+  },
+  "Ascot|6|MYSTICSMILE": {
+   "on": 1,
+   "t": 1796802885967,
+   "name": "Mystic Smile",
+   "tab": 5,
+   "sp": 2,
+   "fair": 2.12,
+   "rating": 85.16
+  },
+  "Ascot|6|BARRAQUITO": {
+   "on": 1,
+   "t": 1796802885967,
+   "name": "Barraquito",
+   "tab": 2,
+   "sp": 2.6,
+   "fair": 5.01,
+   "rating": 82.62
+  },
+  "Ascot|6|GODSGRIN": {
+   "on": 1,
+   "t": 1796802885967,
+   "name": "God's Grin",
+   "tab": 3,
+   "sp": 8,
+   "fair": 13.29,
+   "rating": 79.71
+  },
+  "Ascot|6|SISTERMARY": {
+   "on": 1,
+   "t": 1796802885967,
+   "name": "Sister Mary",
+   "tab": 1,
+   "sp": 31,
+   "fair": 24.58,
+   "rating": 77.9
   }
  }
 }
