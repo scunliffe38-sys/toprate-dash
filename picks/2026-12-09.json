@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T07:58:55.591Z",
+ "saved": "2026-12-09T07:58:59.466Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -581,6 +581,15 @@
    "sp": 4.8,
    "fair": 5.89,
    "rating": 77
+  },
+  "Launceston|9|SUBARASHIIEXPRESS": {
+   "on": 1,
+   "t": 1796803136304,
+   "name": "Subarashii Express",
+   "tab": 1,
+   "sp": 4,
+   "fair": 5.62,
+   "rating": 77.19
   }
  }
 }
