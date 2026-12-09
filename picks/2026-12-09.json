@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T07:54:49.211Z",
+ "saved": "2026-12-09T07:55:19.615Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -433,6 +433,51 @@
    "sp": 31,
    "fair": 24.58,
    "rating": 77.9
+  },
+  "Ascot|7|PERFECTCHANT": {
+   "on": 1,
+   "t": 1796802916541,
+   "name": "Perfect Chant",
+   "tab": 5,
+   "sp": 4,
+   "fair": 4.24,
+   "rating": 83.64
+  },
+  "Ascot|7|SOUNDOFSPEED": {
+   "on": 1,
+   "t": 1796802916541,
+   "name": "Sound Of Speed",
+   "tab": 1,
+   "sp": 7.5,
+   "fair": 8.7,
+   "rating": 81.58
+  },
+  "Ascot|7|MANDIBLEMAGIC": {
+   "on": 1,
+   "t": 1796802916541,
+   "name": "Mandible Magic",
+   "tab": 7,
+   "sp": 18,
+   "fair": 13.65,
+   "rating": 80.3
+  },
+  "Ascot|7|RISETOGLORY": {
+   "on": 1,
+   "t": 1796802916541,
+   "name": "Rise To Glory",
+   "tab": 9,
+   "sp": 17,
+   "fair": 14.69,
+   "rating": 80.1
+  },
+  "Ascot|7|SNIPERSSON": {
+   "on": 1,
+   "t": 1796802916541,
+   "name": "Sniper's Son",
+   "tab": 3,
+   "sp": 26,
+   "fair": 18.4,
+   "rating": 79.46
   }
  }
 }
