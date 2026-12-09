@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T07:58:14.700Z",
+ "saved": "2026-12-09T07:58:55.591Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -563,6 +563,24 @@
    "sp": 4.4,
    "fair": 11.62,
    "rating": 80.33
+  },
+  "Launceston|9|OXIDIZE": {
+   "on": 1,
+   "t": 1796803132111,
+   "name": "Oxidize",
+   "tab": 7,
+   "sp": 3.2,
+   "fair": 5.48,
+   "rating": 77.24
+  },
+  "Launceston|9|LAWRENNYBOYS": {
+   "on": 1,
+   "t": 1796803132111,
+   "name": "Lawrenny Boys",
+   "tab": 5,
+   "sp": 4.8,
+   "fair": 5.89,
+   "rating": 77
   }
  }
 }
