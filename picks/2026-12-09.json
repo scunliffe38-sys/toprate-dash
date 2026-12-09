@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T05:22:28.014Z",
+ "saved": "2026-12-09T05:22:32.968Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -181,6 +181,24 @@
    "sp": 2.45,
    "fair": 2.14,
    "rating": 79.67
+  },
+  "Ascot|3|DIVINEMIRAGE": {
+   "on": 1,
+   "t": 1796793748879,
+   "name": "Divine Mirage",
+   "tab": 12,
+   "sp": 8,
+   "fair": 6.87,
+   "rating": 76.44
+  },
+  "Ascot|3|WINTERBLOOM": {
+   "on": 1,
+   "t": 1796793749777,
+   "name": "Winter Bloom",
+   "tab": 14,
+   "sp": 9,
+   "fair": 10.14,
+   "rating": 75.45
   }
  }
 }
