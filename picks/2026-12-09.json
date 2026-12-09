@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T07:55:42.025Z",
+ "saved": "2026-12-09T07:56:29.044Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -426,13 +426,8 @@
    "rating": 79.71
   },
   "Ascot|6|SISTERMARY": {
-   "on": 1,
-   "t": 1796802885967,
-   "name": "Sister Mary",
-   "tab": 1,
-   "sp": 31,
-   "fair": 24.58,
-   "rating": 77.9
+   "on": 0,
+   "t": 1796802985996
   },
   "Ascot|7|PERFECTCHANT": {
    "on": 1,
