@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T03:54:16.264Z",
+ "saved": "2026-12-09T03:54:36.745Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -19,6 +19,15 @@
    "sp": 6,
    "fair": 3.5,
    "rating": 79.17
+  },
+  "Sandown|2|PERCIPIENT": {
+   "on": 1,
+   "t": 1796788473942,
+   "name": "Percipient",
+   "tab": 6,
+   "sp": 2.75,
+   "fair": 2.14,
+   "rating": 78.91
   }
  }
 }
