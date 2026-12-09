@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T07:55:23.410Z",
+ "saved": "2026-12-09T07:55:32.532Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -487,6 +487,15 @@
    "sp": 2.8,
    "fair": 3.97,
    "rating": 83.84
+  },
+  "Ascot|8|ARIZONASKY": {
+   "on": 1,
+   "t": 1796802929427,
+   "name": "Arizona Sky",
+   "tab": 1,
+   "sp": 2.9,
+   "fair": 1.82,
+   "rating": 81.89
   }
  }
 }
