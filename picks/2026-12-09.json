@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T05:41:59.340Z",
+ "saved": "2026-12-09T06:49:54.195Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -128,42 +128,6 @@
    "fair": 22.02,
    "rating": 81.45
   },
-  "Sandown|5|VIMVITAE": {
-   "on": 1,
-   "t": 1796794819864,
-   "name": "Vim Vitae",
-   "tab": 6,
-   "sp": 3.6,
-   "fair": 3.27,
-   "rating": 87.87
-  },
-  "Sandown|5|HARBOURTOWN": {
-   "on": 1,
-   "t": 1796794819864,
-   "name": "Harbour Town",
-   "tab": 4,
-   "sp": 3.5,
-   "fair": 3.57,
-   "rating": 87.67
-  },
-  "Sandown|5|KINGSCORONATION": {
-   "on": 1,
-   "t": 1796794819864,
-   "name": "King's Coronation",
-   "tab": 5,
-   "sp": 5,
-   "fair": 9.82,
-   "rating": 84.95
-  },
-  "Sandown|5|FEELINGDUSTY": {
-   "on": 1,
-   "t": 1796794819864,
-   "name": "Feeling Dusty",
-   "tab": 3,
-   "sp": 10,
-   "fair": 13.53,
-   "rating": 84.1
-  },
   "Ascot|1|WHISPERINGJOHN": {
    "on": 1,
    "t": 1796793729551,
@@ -254,6 +218,42 @@
    "fair": 5.98,
    "rating": 79.49
   },
+  "Sandown|5|VIMVITAE": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "Vim Vitae",
+   "tab": 6,
+   "sp": 3.6,
+   "fair": 3.27,
+   "rating": 87.87
+  },
+  "Sandown|5|HARBOURTOWN": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "Harbour Town",
+   "tab": 4,
+   "sp": 3.5,
+   "fair": 3.57,
+   "rating": 87.67
+  },
+  "Sandown|5|KINGSCORONATION": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "King's Coronation",
+   "tab": 5,
+   "sp": 5,
+   "fair": 9.82,
+   "rating": 84.95
+  },
+  "Sandown|5|FEELINGDUSTY": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "Feeling Dusty",
+   "tab": 3,
+   "sp": 10,
+   "fair": 13.53,
+   "rating": 84.1
+  },
   "Sandown|6|ROHESIA": {
    "on": 1,
    "t": 1796794879899,
@@ -298,6 +298,42 @@
    "sp": 10,
    "fair": 19.72,
    "rating": 85.21
+  },
+  "Launceston|2|GEEGEESAVALANCHE": {
+   "on": 1,
+   "t": 1796798985869,
+   "name": "Geegees Avalanche",
+   "tab": 3,
+   "sp": 6.5,
+   "fair": 4.76,
+   "rating": 70.78
+  },
+  "Launceston|2|ZUMUMBA": {
+   "on": 1,
+   "t": 1796798987897,
+   "name": "Zumumba",
+   "tab": 7,
+   "sp": 3.5,
+   "fair": 6.92,
+   "rating": 69.78
+  },
+  "Launceston|2|DREAMRIOT": {
+   "on": 1,
+   "t": 1796798988842,
+   "name": "Dream Riot",
+   "tab": 6,
+   "sp": 5.5,
+   "fair": 7.46,
+   "rating": 69.57
+  },
+  "Launceston|2|CHAMPAGNEROCKET": {
+   "on": 1,
+   "t": 1796798991072,
+   "name": "Champagne Rocket",
+   "tab": 10,
+   "sp": 11,
+   "fair": 9.13,
+   "rating": 69.01
   }
  }
 }
