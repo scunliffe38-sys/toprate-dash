@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T05:22:21.128Z",
+ "saved": "2026-12-09T05:22:28.014Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -172,6 +172,15 @@
    "sp": 3.5,
    "fair": 3.89,
    "rating": 76.6
+  },
+  "Ascot|3|WESTERNSUNDAY": {
+   "on": 1,
+   "t": 1796793744540,
+   "name": "Western Sunday",
+   "tab": 16,
+   "sp": 2.45,
+   "fair": 2.14,
+   "rating": 79.67
   }
  }
 }
