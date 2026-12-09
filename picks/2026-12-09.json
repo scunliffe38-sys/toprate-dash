@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T05:22:40.362Z",
+ "saved": "2026-12-09T05:40:22.892Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -127,6 +127,42 @@
    "sp": 17,
    "fair": 22.02,
    "rating": 81.45
+  },
+  "Sandown|5|VIMVITAE": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "Vim Vitae",
+   "tab": 6,
+   "sp": 3.6,
+   "fair": 3.27,
+   "rating": 87.87
+  },
+  "Sandown|5|HARBOURTOWN": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "Harbour Town",
+   "tab": 4,
+   "sp": 3.5,
+   "fair": 3.57,
+   "rating": 87.67
+  },
+  "Sandown|5|KINGSCORONATION": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "King's Coronation",
+   "tab": 5,
+   "sp": 5,
+   "fair": 9.82,
+   "rating": 84.95
+  },
+  "Sandown|5|FEELINGDUSTY": {
+   "on": 1,
+   "t": 1796794819864,
+   "name": "Feeling Dusty",
+   "tab": 3,
+   "sp": 10,
+   "fair": 13.53,
+   "rating": 84.1
   },
   "Ascot|1|WHISPERINGJOHN": {
    "on": 1,
