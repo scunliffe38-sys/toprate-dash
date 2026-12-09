@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T10:56:43.887Z",
+ "saved": "2026-12-09T10:56:53.182Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -617,6 +617,24 @@
    "sp": 4.2,
    "fair": 9.21,
    "rating": 54.3
+  },
+  "Happy Valley|3|WINNINGMACHINE": {
+   "on": 1,
+   "t": 1796813807601,
+   "name": "Winning Machine",
+   "tab": 6,
+   "sp": 3.6,
+   "fair": 3.25,
+   "rating": 58.5
+  },
+  "Happy Valley|3|GALLANTDESIGN": {
+   "on": 1,
+   "t": 1796813809918,
+   "name": "Gallant Design",
+   "tab": 9,
+   "sp": 3.7,
+   "fair": 4.05,
+   "rating": 57.7
   }
  }
 }
