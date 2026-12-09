@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T05:22:18.430Z",
+ "saved": "2026-12-09T05:22:21.128Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -163,6 +163,15 @@
    "sp": 2.3,
    "fair": 2.55,
    "rating": 77.63
+  },
+  "Ascot|2|GOLDCHANTILLY": {
+   "on": 1,
+   "t": 1796793740736,
+   "name": "Gold Chantilly",
+   "tab": 10,
+   "sp": 3.5,
+   "fair": 3.89,
+   "rating": 76.6
   }
  }
 }
