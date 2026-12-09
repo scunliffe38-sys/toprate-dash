@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T03:56:35.035Z",
+ "saved": "2026-12-09T03:57:01.732Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -109,6 +109,24 @@
    "sp": 13,
    "fair": 12.75,
    "rating": 82.85
+  },
+  "Sandown|4|CHOCOLATEROYAL": {
+   "on": 1,
+   "t": 1796788618902,
+   "name": "Chocolate Royal",
+   "tab": 8,
+   "sp": 5.5,
+   "fair": 21.07,
+   "rating": 81.57
+  },
+  "Sandown|4|CALLAWADDA": {
+   "on": 1,
+   "t": 1796788618902,
+   "name": "Callawadda",
+   "tab": 6,
+   "sp": 17,
+   "fair": 22.02,
+   "rating": 81.45
   }
  }
 }
