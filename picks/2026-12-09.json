@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T07:56:29.044Z",
+ "saved": "2026-12-09T07:57:28.943Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -500,6 +500,15 @@
    "sp": 23,
    "fair": 34.43,
    "rating": 73.68
+  },
+  "Launceston|6|ARISTOPOLOS": {
+   "on": 1,
+   "t": 1796803045616,
+   "name": "Aristopolos",
+   "tab": 1,
+   "sp": 1.5,
+   "fair": 1.65,
+   "rating": 86.14
   }
  }
 }
