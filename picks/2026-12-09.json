@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T07:55:19.615Z",
+ "saved": "2026-12-09T07:55:23.410Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -478,6 +478,15 @@
    "sp": 26,
    "fair": 18.4,
    "rating": 79.46
+  },
+  "Ascot|7|ELITEBEAU": {
+   "on": 1,
+   "t": 1796802920300,
+   "name": "Elite Beau",
+   "tab": 4,
+   "sp": 2.8,
+   "fair": 3.97,
+   "rating": 83.84
   }
  }
 }
