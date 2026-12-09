@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T05:22:32.968Z",
+ "saved": "2026-12-09T05:22:40.362Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -199,6 +199,24 @@
    "sp": 9,
    "fair": 10.14,
    "rating": 75.45
+  },
+  "Ascot|4|THATISJUSTICE": {
+   "on": 1,
+   "t": 1796793757016,
+   "name": "That Is Justice",
+   "tab": 5,
+   "sp": 1.34,
+   "fair": 1.83,
+   "rating": 83.12
+  },
+  "Ascot|4|BONDITRAM": {
+   "on": 1,
+   "t": 1796793759787,
+   "name": "Bonditram",
+   "tab": 2,
+   "sp": 6.5,
+   "fair": 5.98,
+   "rating": 79.49
   }
  }
 }
