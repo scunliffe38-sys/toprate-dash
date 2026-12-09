@@ -1,18 +1,18 @@
 {
- "started": "2026-12-09T16:02:02",
+ "started": "2026-12-09T16:45:38",
  "dates": [
   "2026-12-09",
   "2026-12-10",
   "2026-12-11"
  ],
- "reason": "Launceston Soft 5 -> Good 4; Sandown Good 4 -> Good 3",
+ "reason": "Wagga scratched R4 #5",
  "status": "ok",
  "acceptors": 560,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-11",
  "card_source": "toprate",
  "extract": "2026-12-08T21:25:36+00:00",
- "finished": "2026-12-09T16:20:04",
+ "finished": "2026-12-09T17:03:36",
  "going": {
   "Ascot": "Good 4",
   "Ipswich": "Good 4",
@@ -23,7 +23,7 @@
   "Happy Valley": "Good",
   "Wagga": "Good 4"
  },
- "scratchings": 90,
+ "scratchings": 91,
  "dashboard": "toprate_week_v2_2026-12-09.html",
- "fingerprint": "27a09497474b"
+ "fingerprint": "fac67cb6b2d2"
 }
