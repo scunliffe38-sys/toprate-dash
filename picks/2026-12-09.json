@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "saved": "2026-12-09T11:23:12.887Z",
+ "saved": "2026-12-09T11:23:21.479Z",
  "picks": {
   "Sandown|1|ONAJOURNEY": {
    "on": 1,
@@ -752,6 +752,15 @@
    "sp": 8.35,
    "fair": 14.23,
    "rating": 49
+  },
+  "Happy Valley|6|KINGDOM": {
+   "on": 1,
+   "t": 1796815398381,
+   "name": "Kingdom",
+   "tab": 6,
+   "sp": 5.85,
+   "fair": 9.76,
+   "rating": 50.4
   }
  }
 }
