@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:53:14.061Z",
+ "saved": "2026-12-10T05:53:18.465Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -356,6 +356,15 @@
    "sp": null,
    "fair": 6.59,
    "rating": 71.33
+  },
+  "Pinjarra|4|RADARLOVE": {
+   "on": 1,
+   "t": 1796881995437,
+   "name": "Radar Love",
+   "tab": 12,
+   "sp": null,
+   "fair": 7.42,
+   "rating": 70.98
   }
  }
 }
