@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:04:12.514Z",
+ "saved": "2026-12-10T05:04:28.256Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -217,6 +217,24 @@
    "sp": 6,
    "fair": 5.25,
    "rating": 76.82
+  },
+  "Kyneton|9|OUTERBANKS": {
+   "on": 1,
+   "t": 1796879065203,
+   "name": "Outer Banks",
+   "tab": 6,
+   "sp": 4.2,
+   "fair": 4.77,
+   "rating": 81.95
+  },
+  "Kyneton|9|NITROSONIC": {
+   "on": 1,
+   "t": 1796879067807,
+   "name": "Nitro Sonic",
+   "tab": 11,
+   "sp": 4.4,
+   "fair": 6.55,
+   "rating": 81.07
   }
  }
 }
