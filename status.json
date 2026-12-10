@@ -1,21 +1,29 @@
 {
- "started": "2026-12-11T09:23:04",
+ "started": "2026-12-11T10:01:22",
  "dates": [
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-14"
  ],
- "reason": "retry: Canterbury scratched R3 #8/11/12/13, R4 #7, R6 #3, R8 #5/8/13; Morphettville scratched R1 #4, R2 #9/14/15/16, R5 #2/6/8/13, R6 #8/9, R8 #10/14, R9 #2/4/10/16, R10 #9; Canber",
+ "reason": "Morphettville going Soft 5; Canberra going Soft 5; Doomben going Soft 5; Geelong going Good 4; Murwillumbah going Soft 5; Cranbourne going Good 4; Cranbourne scratched R1 #2; Warre",
  "status": "ok",
  "acceptors": 852,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-14",
  "card_source": "toprate",
  "extract": "2026-12-10T21:29:04+00:00",
- "finished": "2026-12-11T09:53:56",
- "going": {},
- "scratchings": 165,
+ "finished": "2026-12-11T10:33:25",
+ "going": {
+  "Cranbourne": "Good 4",
+  "Doomben": "Soft 5",
+  "Morphettville": "Soft 5",
+  "Canberra": "Soft 5",
+  "Geelong": "Good 4",
+  "Murwillumbah": "Soft 5",
+  "Warren": "Good 4"
+ },
+ "scratchings": 166,
  "dashboard": "toprate_week_v2_2026-12-11.html",
- "fingerprint": "8a0346fdc3ff"
+ "fingerprint": "bbae9b06ce4b"
 }
