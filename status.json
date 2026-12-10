@@ -1,24 +1,24 @@
 {
- "started": "2026-12-10T15:01:12",
+ "started": "2026-12-10T16:30:21",
  "dates": [
   "2026-12-10",
   "2026-12-11",
   "2026-12-12"
  ],
- "reason": "Kyneton scratched R1 #15",
+ "reason": "Illawarra Grange Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 396,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-12",
  "card_source": "toprate",
  "extract": "2026-12-09T21:24:31+00:00",
- "finished": "2026-12-10T15:18:38",
+ "finished": "2026-12-10T16:48:47",
  "going": {
-  "Illawarra Grange": "Good 4",
+  "Illawarra Grange": "Good 3",
   "Kyneton": "Soft 5",
   "Pinjarra Park": "Good 4"
  },
  "scratchings": 108,
  "dashboard": "toprate_week_v2_2026-12-10.html",
- "fingerprint": "07482e6745b7"
+ "fingerprint": "a80365f86e12"
 }
