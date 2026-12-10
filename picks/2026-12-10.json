@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:52:53.733Z",
+ "saved": "2026-12-10T05:52:58.208Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -302,6 +302,15 @@
    "sp": null,
    "fair": 8.09,
    "rating": 74.45
+  },
+  "Pinjarra|2|NEWYORKGROOVE": {
+   "on": 1,
+   "t": 1796881975175,
+   "name": "New York Groove",
+   "tab": 4,
+   "sp": null,
+   "fair": 9.79,
+   "rating": 73.83
   }
  }
 }
