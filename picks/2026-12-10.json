@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:03:56.650Z",
+ "saved": "2026-12-10T05:04:02.899Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -181,6 +181,15 @@
    "sp": 6.5,
    "fair": 10.43,
    "rating": 76.17
+  },
+  "Kyneton|7|PLEASEMEDO": {
+   "on": 1,
+   "t": 1796879039855,
+   "name": "Please Me Do",
+   "tab": 11,
+   "sp": 5,
+   "fair": 6.36,
+   "rating": 77.59
   }
  }
 }
