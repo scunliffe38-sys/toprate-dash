@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T04:00:41.061Z",
+ "saved": "2026-12-10T04:01:17.995Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -100,6 +100,15 @@
    "sp": 7.5,
    "fair": 4.67,
    "rating": 66.63
+  },
+  "Kyneton|5|FAITHINZADAR": {
+   "on": 1,
+   "t": 1796875274666,
+   "name": "Faith In Zadar",
+   "tab": 9,
+   "sp": 3.1,
+   "fair": 6.26,
+   "rating": 65.64
   }
  }
 }
