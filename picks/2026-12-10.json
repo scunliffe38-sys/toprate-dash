@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:52:50.272Z",
+ "saved": "2026-12-10T05:52:53.733Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -293,6 +293,15 @@
    "sp": null,
    "fair": 5.98,
    "rating": 75.42
+  },
+  "Pinjarra|2|JOLLYJOY": {
+   "on": 1,
+   "t": 1796881970717,
+   "name": "Jolly Joy",
+   "tab": 10,
+   "sp": null,
+   "fair": 8.09,
+   "rating": 74.45
   }
  }
 }
