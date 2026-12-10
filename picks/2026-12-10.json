@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:53:06.293Z",
+ "saved": "2026-12-10T05:53:09.452Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -329,6 +329,24 @@
    "sp": null,
    "fair": 4.38,
    "rating": 73.33
+  },
+  "Pinjarra|4|ROCCABYE": {
+   "on": 1,
+   "t": 1796881986412,
+   "name": "Roccabye",
+   "tab": 5,
+   "sp": null,
+   "fair": 4.4,
+   "rating": 72.46
+  },
+  "Pinjarra|4|SWEETER": {
+   "on": 1,
+   "t": 1796881989429,
+   "name": "Sweeter",
+   "tab": 4,
+   "sp": null,
+   "fair": 5.85,
+   "rating": 71.68
   }
  }
 }
