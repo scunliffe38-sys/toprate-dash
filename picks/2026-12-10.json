@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:04:32.169Z",
+ "saved": "2026-12-10T05:05:30.089Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -237,13 +237,8 @@
    "rating": 81.07
   },
   "Kyneton|9|VEGASMISSILE": {
-   "on": 1,
-   "t": 1796879069131,
-   "name": "Vegas Missile",
-   "tab": 16,
-   "sp": 7,
-   "fair": 5.37,
-   "rating": 81.64
+   "on": 0,
+   "t": 1796879126698
   }
  }
 }
