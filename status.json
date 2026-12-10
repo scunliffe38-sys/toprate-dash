@@ -1,19 +1,21 @@
 {
- "started": "2026-12-11T03:12:29",
+ "started": "2026-12-11T09:23:04",
  "dates": [
   "2026-12-11",
-  "2026-12-12"
+  "2026-12-12",
+  "2026-12-13",
+  "2026-12-14"
  ],
- "reason": "overnight harvest",
+ "reason": "retry: Canterbury scratched R3 #8/11/12/13, R4 #7, R6 #3, R8 #5/8/13; Morphettville scratched R1 #4, R2 #9/14/15/16, R5 #2/6/8/13, R6 #8/9, R8 #10/14, R9 #2/4/10/16, R10 #9; Canber",
  "status": "ok",
  "acceptors": 852,
  "rider_share": 1.0,
- "extract_max_date": "2026-12-12",
+ "extract_max_date": "2026-12-14",
  "card_source": "toprate",
- "extract": "2026-12-10T16:10:34+00:00",
- "finished": "2026-12-11T04:16:44",
+ "extract": "2026-12-10T21:29:04+00:00",
+ "finished": "2026-12-11T09:53:56",
  "going": {},
- "scratchings": 0,
+ "scratchings": 165,
  "dashboard": "toprate_week_v2_2026-12-11.html",
- "fingerprint": "52caa3cd2430"
+ "fingerprint": "8a0346fdc3ff"
 }
