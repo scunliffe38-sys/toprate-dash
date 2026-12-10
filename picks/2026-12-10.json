@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:04:08.488Z",
+ "saved": "2026-12-10T05:04:12.514Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -208,6 +208,15 @@
    "sp": 2.6,
    "fair": 5.4,
    "rating": 76.73
+  },
+  "Kyneton|8|ETONAFFAIR": {
+   "on": 1,
+   "t": 1796879049362,
+   "name": "Eton Affair",
+   "tab": 2,
+   "sp": 6,
+   "fair": 5.25,
+   "rating": 76.82
   }
  }
 }
