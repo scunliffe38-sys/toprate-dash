@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:05:30.089Z",
+ "saved": "2026-12-10T05:05:42.165Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -239,6 +239,15 @@
   "Kyneton|9|VEGASMISSILE": {
    "on": 0,
    "t": 1796879126698
+  },
+  "Kyneton|9|PACKERSJOURNEY": {
+   "on": 1,
+   "t": 1796879139017,
+   "name": "Packers Journey",
+   "tab": 12,
+   "sp": 8,
+   "fair": 11.37,
+   "rating": 79.51
   }
  }
 }
