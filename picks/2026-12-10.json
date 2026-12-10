@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:04:02.899Z",
+ "saved": "2026-12-10T05:04:08.488Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -190,6 +190,24 @@
    "sp": 5,
    "fair": 6.36,
    "rating": 77.59
+  },
+  "Kyneton|8|SATOSHI": {
+   "on": 1,
+   "t": 1796879045259,
+   "name": "Satoshi",
+   "tab": 6,
+   "sp": 3,
+   "fair": 4.06,
+   "rating": 77.56
+  },
+  "Kyneton|8|UNOBSCURED": {
+   "on": 1,
+   "t": 1796879048365,
+   "name": "Unobscured",
+   "tab": 7,
+   "sp": 2.6,
+   "fair": 5.4,
+   "rating": 76.73
   }
  }
 }
