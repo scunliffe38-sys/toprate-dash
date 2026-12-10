@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:53:18.465Z",
+ "saved": "2026-12-10T08:04:58.605Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -365,6 +365,24 @@
    "sp": null,
    "fair": 7.42,
    "rating": 70.98
+  },
+  "Pinjarra|5|SHENTONROAD": {
+   "on": 1,
+   "t": 1796889893876,
+   "name": "Shenton Road",
+   "tab": 8,
+   "sp": null,
+   "fair": 3.37,
+   "rating": 79.06
+  },
+  "Pinjarra|5|BADGERBOB": {
+   "on": 1,
+   "t": 1796889895546,
+   "name": "Badger Bob",
+   "tab": 3,
+   "sp": null,
+   "fair": 3.82,
+   "rating": 78.71
   }
  }
 }
