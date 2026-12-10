@@ -1,24 +1,19 @@
 {
- "started": "2026-12-10T19:30:19",
+ "started": "2026-12-11T03:12:29",
  "dates": [
-  "2026-12-10",
   "2026-12-11",
   "2026-12-12"
  ],
- "reason": "Pinjarra Park scratched R4 #2",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 396,
+ "acceptors": 852,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-12",
  "card_source": "toprate",
- "extract": "2026-12-09T21:24:31+00:00",
- "finished": "2026-12-10T19:48:40",
- "going": {
-  "Illawarra Grange": "Good 3",
-  "Kyneton": "Soft 5",
-  "Pinjarra Park": "Good 3"
- },
- "scratchings": 109,
- "dashboard": "toprate_week_v2_2026-12-10.html",
- "fingerprint": "36e3cce2bb83"
+ "extract": "2026-12-10T16:10:34+00:00",
+ "finished": "2026-12-11T04:16:44",
+ "going": {},
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-11.html",
+ "fingerprint": "52caa3cd2430"
 }
