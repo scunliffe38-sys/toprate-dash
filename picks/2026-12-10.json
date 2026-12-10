@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T04:00:04.395Z",
+ "saved": "2026-12-10T04:00:41.061Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -91,6 +91,15 @@
    "sp": 5,
    "fair": 6.54,
    "rating": 75.53
+  },
+  "Kyneton|5|OPORA": {
+   "on": 1,
+   "t": 1796875237843,
+   "name": "Opora",
+   "tab": 11,
+   "sp": 7.5,
+   "fair": 4.67,
+   "rating": 66.63
   }
  }
 }
