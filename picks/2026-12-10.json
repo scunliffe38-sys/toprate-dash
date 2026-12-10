@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:53:09.452Z",
+ "saved": "2026-12-10T05:53:14.061Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -347,6 +347,15 @@
    "sp": null,
    "fair": 5.85,
    "rating": 71.68
+  },
+  "Pinjarra|4|BRAGGINGRIGHTS": {
+   "on": 1,
+   "t": 1796881991006,
+   "name": "Bragging Rights",
+   "tab": 8,
+   "sp": null,
+   "fair": 6.59,
+   "rating": 71.33
   }
  }
 }
