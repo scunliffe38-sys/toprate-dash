@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T08:05:21.873Z",
+ "saved": "2026-12-10T08:05:26.400Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -437,6 +437,15 @@
    "sp": null,
    "fair": 5.5,
    "rating": 74.91
+  },
+  "Pinjarra|7|SETAGAYA": {
+   "on": 1,
+   "t": 1796889923330,
+   "name": "Setagaya",
+   "tab": 12,
+   "sp": null,
+   "fair": 8.73,
+   "rating": 73.67
   }
  }
 }
