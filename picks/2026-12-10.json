@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T03:57:29.841Z",
+ "saved": "2026-12-10T04:00:04.395Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -19,6 +19,78 @@
    "sp": 3.5,
    "fair": 4.91,
    "rating": 70.55
+  },
+  "Kyneton|3|MELEYS": {
+   "on": 1,
+   "t": 1796875184677,
+   "name": "Meleys",
+   "tab": 6,
+   "sp": 2.6,
+   "fair": 3.47,
+   "rating": 83.37
+  },
+  "Kyneton|3|LYGONSTREETLUIGI": {
+   "on": 1,
+   "t": 1796875184680,
+   "name": "Lygon Street Luigi",
+   "tab": 4,
+   "sp": 5,
+   "fair": 4.22,
+   "rating": 82.74
+  },
+  "Kyneton|3|CONTOURS": {
+   "on": 1,
+   "t": 1796875184680,
+   "name": "Contours",
+   "tab": 3,
+   "sp": 10,
+   "fair": 9.65,
+   "rating": 80.34
+  },
+  "Kyneton|3|SACROCATINO": {
+   "on": 1,
+   "t": 1796875184680,
+   "name": "Sacro Catino",
+   "tab": 7,
+   "sp": 12,
+   "fair": 12.17,
+   "rating": 79.63
+  },
+  "Kyneton|4|DIAMONDCHAIN": {
+   "on": 1,
+   "t": 1796875196648,
+   "name": "Diamond Chain",
+   "tab": 10,
+   "sp": 2.9,
+   "fair": 3.93,
+   "rating": 77.21
+  },
+  "Kyneton|4|SAVANNAHQUEEN": {
+   "on": 1,
+   "t": 1796875198066,
+   "name": "Savannah Queen",
+   "tab": 7,
+   "sp": 3.1,
+   "fair": 4,
+   "rating": 77.08
+  },
+  "Kyneton|4|REDRABBIT": {
+   "on": 1,
+   "t": 1796875200549,
+   "name": "Red Rabbit",
+   "tab": 6,
+   "sp": 3.7,
+   "fair": 4.33,
+   "rating": 76.78
+  },
+  "Kyneton|4|LUMINAZA": {
+   "on": 1,
+   "t": 1796875203792,
+   "name": "Luminaza",
+   "tab": 5,
+   "sp": 5,
+   "fair": 6.54,
+   "rating": 75.53
   }
  }
 }
