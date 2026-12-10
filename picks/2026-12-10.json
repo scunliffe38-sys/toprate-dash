@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T08:05:10.143Z",
+ "saved": "2026-12-10T08:05:21.873Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -401,6 +401,42 @@
    "sp": null,
    "fair": 2.94,
    "rating": 80.84
+  },
+  "Pinjarra|6|BELVEDEREROCK": {
+   "on": 1,
+   "t": 1796889914424,
+   "name": "Belvedere Rock",
+   "tab": 1,
+   "sp": null,
+   "fair": 8.07,
+   "rating": 77.82
+  },
+  "Pinjarra|6|BOUSSAC": {
+   "on": 1,
+   "t": 1796889914983,
+   "name": "Boussac",
+   "tab": 4,
+   "sp": null,
+   "fair": 6.59,
+   "rating": 78.39
+  },
+  "Pinjarra|7|FEARLESSTALK": {
+   "on": 1,
+   "t": 1796889916772,
+   "name": "Fearless Talk",
+   "tab": 2,
+   "sp": null,
+   "fair": 4.54,
+   "rating": 75.42
+  },
+  "Pinjarra|7|CHERYLSSHOUT": {
+   "on": 1,
+   "t": 1796889918652,
+   "name": "Cheryl's Shout",
+   "tab": 1,
+   "sp": null,
+   "fair": 5.5,
+   "rating": 74.91
   }
  }
 }
