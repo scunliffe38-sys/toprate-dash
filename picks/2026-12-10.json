@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:01:23.514Z",
+ "saved": "2026-12-10T05:02:46.113Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -145,6 +145,15 @@
    "sp": 2.2,
    "fair": 5.11,
    "rating": 78.39
+  },
+  "Kyneton|6|CELESTIALMAGNATE": {
+   "on": 1,
+   "t": 1796878962971,
+   "name": "Celestial Magnate",
+   "tab": 3,
+   "sp": 7,
+   "fair": 7.56,
+   "rating": 77.26
   }
  }
 }
