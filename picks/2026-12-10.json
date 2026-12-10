@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:52:32.015Z",
+ "saved": "2026-12-10T05:52:37.251Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -257,6 +257,15 @@
    "sp": null,
    "fair": 2.73,
    "rating": 77.73
+  },
+  "Pinjarra|1|SHORTSTRAW": {
+   "on": 1,
+   "t": 1796881954178,
+   "name": "Short Straw",
+   "tab": 2,
+   "sp": null,
+   "fair": 6.36,
+   "rating": 75.03
   }
  }
 }
