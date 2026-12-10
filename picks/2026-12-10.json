@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:02:46.113Z",
+ "saved": "2026-12-10T05:02:52.661Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -154,6 +154,15 @@
    "sp": 7,
    "fair": 7.56,
    "rating": 77.26
+  },
+  "Kyneton|7|EXTREMETURBO": {
+   "on": 1,
+   "t": 1796878969565,
+   "name": "Extreme Turbo",
+   "tab": 2,
+   "sp": 5.5,
+   "fair": 5.03,
+   "rating": 78.37
   }
  }
 }
