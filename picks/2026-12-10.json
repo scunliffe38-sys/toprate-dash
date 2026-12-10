@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:05:42.165Z",
+ "saved": "2026-12-10T05:52:32.015Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -248,6 +248,15 @@
    "sp": 8,
    "fair": 11.37,
    "rating": 79.51
+  },
+  "Pinjarra|1|SOLARCHANT": {
+   "on": 1,
+   "t": 1796881949008,
+   "name": "Solar Chant",
+   "tab": 1,
+   "sp": null,
+   "fair": 2.73,
+   "rating": 77.73
   }
  }
 }
