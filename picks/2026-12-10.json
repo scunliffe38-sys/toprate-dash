@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T04:01:17.995Z",
+ "saved": "2026-12-10T04:02:24.489Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -109,6 +109,15 @@
    "sp": 3.1,
    "fair": 6.26,
    "rating": 65.64
+  },
+  "Kyneton|5|SPARKSWIN": {
+   "on": 1,
+   "t": 1796875340989,
+   "name": "Sparks Win",
+   "tab": 13,
+   "sp": 7.5,
+   "fair": 8.93,
+   "rating": 64.76
   }
  }
 }
