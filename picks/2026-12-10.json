@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T04:02:24.489Z",
+ "saved": "2026-12-10T04:03:33.003Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -118,6 +118,15 @@
    "sp": 7.5,
    "fair": 8.93,
    "rating": 64.76
+  },
+  "Kyneton|5|CRYSTALLISE": {
+   "on": 1,
+   "t": 1796875409562,
+   "name": "Crystallise",
+   "tab": 8,
+   "sp": 7,
+   "fair": 20.33,
+   "rating": 62.37
   }
  }
 }
