@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:02:52.661Z",
+ "saved": "2026-12-10T05:03:25.894Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -163,6 +163,15 @@
    "sp": 5.5,
    "fair": 5.03,
    "rating": 78.37
+  },
+  "Kyneton|7|DONELEAVY": {
+   "on": 1,
+   "t": 1796879002453,
+   "name": "Done Leavy",
+   "tab": 7,
+   "sp": 2.35,
+   "fair": 5.42,
+   "rating": 78.11
   }
  }
 }
