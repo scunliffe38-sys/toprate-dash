@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:52:37.251Z",
+ "saved": "2026-12-10T05:52:43.963Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -266,6 +266,15 @@
    "sp": null,
    "fair": 6.36,
    "rating": 75.03
+  },
+  "Pinjarra|2|STERNPLAYER": {
+   "on": 1,
+   "t": 1796881960901,
+   "name": "Stern Player",
+   "tab": 3,
+   "sp": null,
+   "fair": 3.62,
+   "rating": 76.94
   }
  }
 }
