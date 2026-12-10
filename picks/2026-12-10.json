@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:53:01.347Z",
+ "saved": "2026-12-10T05:53:06.293Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -320,6 +320,15 @@
    "sp": null,
    "fair": 2.01,
    "rating": 75.7
+  },
+  "Pinjarra|3|JUSTPETTYCASH": {
+   "on": 1,
+   "t": 1796881983244,
+   "name": "Just Petty Cash",
+   "tab": 7,
+   "sp": null,
+   "fair": 4.38,
+   "rating": 73.33
   }
  }
 }
