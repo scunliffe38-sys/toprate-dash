@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T04:03:33.003Z",
+ "saved": "2026-12-10T05:01:07.762Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -127,6 +127,15 @@
    "sp": 7,
    "fair": 20.33,
    "rating": 62.37
+  },
+  "Kyneton|6|MOUNTATLAS": {
+   "on": 1,
+   "t": 1796878864541,
+   "name": "Mount Atlas",
+   "tab": 6,
+   "sp": 3.2,
+   "fair": 2,
+   "rating": 81.33
   }
  }
 }
