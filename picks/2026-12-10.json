@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:52:43.963Z",
+ "saved": "2026-12-10T05:52:50.272Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -275,6 +275,24 @@
    "sp": null,
    "fair": 3.62,
    "rating": 76.94
+  },
+  "Pinjarra|2|NAKILA": {
+   "on": 1,
+   "t": 1796881964949,
+   "name": "Nakila",
+   "tab": 2,
+   "sp": null,
+   "fair": 4.21,
+   "rating": 76.47
+  },
+  "Pinjarra|2|AUTUMNASH": {
+   "on": 1,
+   "t": 1796881967253,
+   "name": "Autumn Ash",
+   "tab": 1,
+   "sp": null,
+   "fair": 5.98,
+   "rating": 75.42
   }
  }
 }
