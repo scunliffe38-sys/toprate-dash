@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T03:56:38.619Z",
+ "saved": "2026-12-10T03:57:29.841Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -10,6 +10,15 @@
    "sp": 2.3,
    "fair": 2.18,
    "rating": 73.06
+  },
+  "Kyneton|2|BOLOCO": {
+   "on": 1,
+   "t": 1796875046030,
+   "name": "Bo Loco",
+   "tab": 7,
+   "sp": 3.5,
+   "fair": 4.91,
+   "rating": 70.55
   }
  }
 }
