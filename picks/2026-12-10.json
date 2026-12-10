@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T08:04:58.605Z",
+ "saved": "2026-12-10T08:05:10.143Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -383,6 +383,24 @@
    "sp": null,
    "fair": 3.82,
    "rating": 78.71
+  },
+  "Pinjarra|5|ASPENREADY": {
+   "on": 1,
+   "t": 1796889904823,
+   "name": "Aspen Ready",
+   "tab": 10,
+   "sp": null,
+   "fair": 6.67,
+   "rating": 77.13
+  },
+  "Pinjarra|6|CHINOBAY": {
+   "on": 1,
+   "t": 1796889906846,
+   "name": "Chino Bay",
+   "tab": 2,
+   "sp": null,
+   "fair": 2.94,
+   "rating": 80.84
   }
  }
 }
