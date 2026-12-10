@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "saved": "2026-12-10T05:01:07.762Z",
+ "saved": "2026-12-10T05:01:23.514Z",
  "picks": {
   "Kyneton|2|RELIABILITY": {
    "on": 1,
@@ -136,6 +136,15 @@
    "sp": 3.2,
    "fair": 2,
    "rating": 81.33
+  },
+  "Kyneton|6|BOHEMIANRHAPSODY": {
+   "on": 1,
+   "t": 1796878880482,
+   "name": "Bohemian Rhapsody",
+   "tab": 1,
+   "sp": 2.2,
+   "fair": 5.11,
+   "rating": 78.39
   }
  }
 }
