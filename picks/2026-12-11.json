@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:51:09.254Z",
+ "saved": "2026-12-11T08:51:29.765Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -419,6 +419,24 @@
    "sp": 6,
    "fair": 3.43,
    "rating": 89.15
+  },
+  "Canterbury|6|OUTTALINE": {
+   "on": 1,
+   "t": 1796979084829,
+   "name": "Outta Line",
+   "tab": 8,
+   "sp": 4.8,
+   "fair": 3.85,
+   "rating": 88.14
+  },
+  "Canterbury|6|OSHEAMUS": {
+   "on": 1,
+   "t": 1796979086280,
+   "name": "O'sheamus",
+   "tab": 6,
+   "sp": 3.1,
+   "fair": 7.4,
+   "rating": 86.13
   }
  }
 }
