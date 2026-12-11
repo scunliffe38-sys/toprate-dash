@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T02:05:14.854Z",
+ "saved": "2026-12-11T02:05:22.892Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -91,6 +91,15 @@
    "sp": 17,
    "fair": 5.95,
    "rating": 79.25
+  },
+  "Geelong|4|FLYAWAY": {
+   "on": 1,
+   "t": 1796954719490,
+   "name": "Flyaway",
+   "tab": 3,
+   "sp": 3.2,
+   "fair": 5.97,
+   "rating": 79.2
   }
  }
 }
