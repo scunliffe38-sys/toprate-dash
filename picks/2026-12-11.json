@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T04:04:06.509Z",
+ "saved": "2026-12-11T04:04:11.133Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -172,6 +172,15 @@
    "sp": 5.5,
    "fair": 7.19,
    "rating": 83.29
+  },
+  "Geelong|6|LADYTHINKABELL": {
+   "on": 1,
+   "t": 1796961847912,
+   "name": "Lady Thinkabell",
+   "tab": 11,
+   "sp": 6.5,
+   "fair": 9.96,
+   "rating": 82.34
   }
  }
 }
