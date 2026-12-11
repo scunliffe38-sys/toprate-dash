@@ -1,19 +1,19 @@
 {
- "started": "2026-12-12T08:26:08",
+ "started": "2026-12-12T10:01:37",
  "dates": [
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "morning harvest",
+ "reason": "Mackay going Soft 5; Mackay scratched R6 #10; Nanango going Good 4; Nanango scratched R1 #7/16, R2 #2/10, R4 #2, R5 #3; Stawell going Good 4; Gold Coast going Good 4; Gold Coast sc",
  "status": "ok",
  "acceptors": 1658,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-11T21:24:34+00:00",
- "finished": "2026-12-12T10:15:11",
+ "finished": "2026-12-12T10:22:16",
  "going": {
   "Ascot": "Good 4",
   "Eagle Farm": "Soft 5",
@@ -32,5 +32,5 @@
  },
  "scratchings": 239,
  "dashboard": "toprate_week_v2_2026-12-12.html",
- "fingerprint": "91035134a899"
+ "fingerprint": "061ff26525da"
 }
