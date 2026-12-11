@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:53:51.503Z",
+ "saved": "2026-12-11T08:53:59.571Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -536,6 +536,24 @@
    "sp": 4.2,
    "fair": 4.09,
    "rating": 85.19
+  },
+  "Cranbourne|5|BELLUPA": {
+   "on": 1,
+   "t": 1796979235089,
+   "name": "Bel Lupa",
+   "tab": 8,
+   "sp": 5.5,
+   "fair": 4.84,
+   "rating": 84.57
+  },
+  "Cranbourne|5|SALARIA": {
+   "on": 1,
+   "t": 1796979236389,
+   "name": "Salaria",
+   "tab": 4,
+   "sp": 2.9,
+   "fair": 4.12,
+   "rating": 85.1
   }
  }
 }
