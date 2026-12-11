@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:54:17.894Z",
+ "saved": "2026-12-11T08:54:25.003Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -599,6 +599,24 @@
    "sp": 10,
    "fair": 8.88,
    "rating": 81.55
+  },
+  "Cranbourne|6|YEAHRIGHT": {
+   "on": 1,
+   "t": 1796979259462,
+   "name": "Yeah Right",
+   "tab": 6,
+   "sp": 11,
+   "fair": 10.65,
+   "rating": 81.02
+  },
+  "Cranbourne|7|JENNIPOPPINS": {
+   "on": 1,
+   "t": 1796979261877,
+   "name": "Jenni Poppins",
+   "tab": 10,
+   "sp": 2.9,
+   "fair": 3.01,
+   "rating": 85.11
   }
  }
 }
