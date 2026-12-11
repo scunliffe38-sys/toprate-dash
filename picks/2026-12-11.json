@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:54:08.087Z",
+ "saved": "2026-12-11T08:54:12.486Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -572,6 +572,15 @@
    "sp": 10,
    "fair": 7.46,
    "rating": 82.05
+  },
+  "Cranbourne|6|ROUSSILLON": {
+   "on": 1,
+   "t": 1796979249384,
+   "name": "Roussillon",
+   "tab": 3,
+   "sp": 3.9,
+   "fair": 8.78,
+   "rating": 81.55
   }
  }
 }
