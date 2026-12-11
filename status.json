@@ -1,31 +1,27 @@
 {
- "started": "2026-12-11T20:30:22",
+ "started": "2026-12-12T03:10:00",
  "dates": [
-  "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-14"
  ],
- "reason": "Cranbourne scratched R5 #7",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 852,
- "rider_share": 1.0,
+ "acceptors": 1658,
+ "rider_share": 0.98,
  "extract_max_date": "2026-12-14",
  "card_source": "toprate",
- "extract": "2026-12-10T21:29:04+00:00",
- "finished": "2026-12-11T20:48:29",
+ "extract": "2026-12-11T16:08:26+00:00",
+ "finished": "2026-12-12T04:51:30",
  "going": {
-  "Canterbury": "Good 4",
-  "Cranbourne": "Good 3",
-  "Doomben": "Good 3",
-  "Morphettville": "Good 4",
-  "Mt Barker": "Good 4",
-  "Canberra": "Good 4",
-  "Geelong": "Good 3",
-  "Murwillumbah": "Good 4",
-  "Warren": "Good 3"
+  "Ascot": "Good 4",
+  "Eagle Farm": "Soft 5",
+  "Esperance": "Soft 5",
+  "Gawler": "Good 4",
+  "Pakenham": "Good 4",
+  "Randwick": "Soft 5"
  },
- "scratchings": 194,
- "dashboard": "toprate_week_v2_2026-12-11.html",
- "fingerprint": "f00a549f9580"
+ "scratchings": 1,
+ "dashboard": "toprate_week_v2_2026-12-12.html",
+ "fingerprint": "7ea3faf7477a"
 }
