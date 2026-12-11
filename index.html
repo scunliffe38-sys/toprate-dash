@@ -2948,11 +2948,13 @@ function myqUrl(q,ml,amt){
 // The share record carries no stake: on the phone it is typed in the app.
 const tabTitle=s=>String(s||'').toLowerCase().replace(/(^|[\s-])[a-z]/g,c=>c.toUpperCase());
 function myqApp(m,q,ml,web){
-  if(!q.tm||!q.vm||!q.mc||!q.st||q.st.length!==4) return null;
+  // q.mc is often unknown since TAB blocked the box (8 Dec: TABtouch IDs like SRB, MRX don't map). The app opens the quaddie
+  // without it: on his phone, 11 Dec, the same Cranbourne ticket with code M, no code, a blank code and a wrong code all worked.
+  if(!q.tm||!q.vm||!q.st||q.st.length!==4) return null;
   const legs=ml.map((g,i)=>{ const rr=m.races.find(x=>x.no===g.no);
     return {raceNumber:g.no,raceStartTime:q.st[i],allRunners:(rr?rr.runners.map(x=>+x.no):g.sel.map(Number)).sort((a,b)=>a-b),
       selection:{selections:g.sel.map(Number),isField:false,numberOfMysteries:0}}; });
-  const nm=tabTitle(q.tm), data=[{type:'RacingMultiLegsExotics',data:{meetingName:`${nm} (${q.loc||m.state})`,meetingCode:q.mc,
+  const nm=tabTitle(q.tm), data=[{type:'RacingMultiLegsExotics',data:{meetingName:`${nm} (${q.loc||m.state})`,...(q.mc?{meetingCode:q.mc}:{}),
     meetingScheduledType:'R',meetingDate:`${D().date}T00:00:00.000`,legs,raceType:'R',betType:q.p,venueMnemonic:q.vm,
     cashOutEligibility:'Enabled',withoutLocationMeetingName:nm,result:null,canReshare:true}}];
   const p={'$data':JSON.stringify(data),'~feature':'bet share','~campaign':'social betting','~channel':'owned',
@@ -4254,4 +4256,4 @@ window.skyLive=async (ch,forceDirect)=>{
   setInterval(tick,60000); window._trsTick=tick;
 })();
 </script><script>if("serviceWorker" in navigator)addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})});</script>
-<div id="tr-updated" style="position:fixed;left:0;right:0;bottom:0;z-index:9999;font:12.5px/1.4 system-ui,sans-serif;padding:6px 12px;background:#111;color:#ddd;border-top:2px solid #2e7d32;text-align:center">Rated <b>Fri 11 Dec 15:27</b> AEST &middot; Canberra Soft 5 -> Good 4; Geelong Good 4 -> Good 3; Geelong scratched R8 #10</div><div style="height:34px"></div></body></html>
+<div id="tr-updated" style="position:fixed;left:0;right:0;bottom:0;z-index:9999;font:12.5px/1.4 system-ui,sans-serif;padding:6px 12px;background:#111;color:#ddd;border-top:2px solid #2e7d32;text-align:center">Rated <b>Fri 11 Dec 15:28</b> AEST &middot; tabnocode: Send Bet to TAB app link at every venue</div><div style="height:34px"></div></body></html>
