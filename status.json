@@ -1,19 +1,19 @@
 {
- "started": "2026-12-11T12:02:24",
+ "started": "2026-12-11T13:02:33",
  "dates": [
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-14"
  ],
- "reason": "Canterbury scratched R2 #4; Mt Barker going Good 4; Mt Barker scratched R1 #1/6, R5 #8, R6 #2, R7 #13",
+ "reason": "Murwillumbah Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 852,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-14",
  "card_source": "toprate",
  "extract": "2026-12-10T21:29:04+00:00",
- "finished": "2026-12-11T12:25:06",
+ "finished": "2026-12-11T13:25:23",
  "going": {
   "Canterbury": "Good 4",
   "Cranbourne": "Good 4",
@@ -22,10 +22,10 @@
   "Mt Barker": "Good 4",
   "Canberra": "Soft 5",
   "Geelong": "Good 4",
-  "Murwillumbah": "Soft 5",
+  "Murwillumbah": "Good 4",
   "Warren": "Good 4"
  },
  "scratchings": 190,
  "dashboard": "toprate_week_v2_2026-12-11.html",
- "fingerprint": "8a5752bedca4"
+ "fingerprint": "fcce05c7264a"
 }
