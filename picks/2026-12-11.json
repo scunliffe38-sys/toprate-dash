@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T02:04:31.038Z",
+ "saved": "2026-12-11T02:04:35.266Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -46,6 +46,15 @@
    "sp": 5,
    "fair": 10.57,
    "rating": 72.87
+  },
+  "Geelong|2|THECONTENDER": {
+   "on": 1,
+   "t": 1796954671992,
+   "name": "The Contender",
+   "tab": 7,
+   "sp": 8,
+   "fair": 11.38,
+   "rating": 72.67
   }
  }
 }
