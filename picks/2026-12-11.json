@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T02:04:35.266Z",
+ "saved": "2026-12-11T02:04:48.058Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -55,6 +55,15 @@
    "sp": 8,
    "fair": 11.38,
    "rating": 72.67
+  },
+  "Geelong|3|ALPINEPOINT": {
+   "on": 1,
+   "t": 1796954684757,
+   "name": "Alpine Point",
+   "tab": 2,
+   "sp": 3.7,
+   "fair": 2.74,
+   "rating": 75.54
   }
  }
 }
