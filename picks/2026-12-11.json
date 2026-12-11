@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T02:05:31.267Z",
+ "saved": "2026-12-11T02:05:34.904Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -118,6 +118,15 @@
    "sp": 2.9,
    "fair": 3.44,
    "rating": 85.96
+  },
+  "Geelong|5|BOWRIBBON": {
+   "on": 1,
+   "t": 1796954731773,
+   "name": "Bow Ribbon",
+   "tab": 7,
+   "sp": 9.5,
+   "fair": 10,
+   "rating": 82.76
   }
  }
 }
