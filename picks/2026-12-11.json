@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T06:37:57.429Z",
+ "saved": "2026-12-11T06:38:02.523Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -374,6 +374,15 @@
    "sp": 2.6,
    "fair": 3.63,
    "rating": 76.13
+  },
+  "Cranbourne|3|BORIDI": {
+   "on": 1,
+   "t": 1796971079328,
+   "name": "Boridi",
+   "tab": 1,
+   "sp": 8.5,
+   "fair": 6.76,
+   "rating": 74.1
   }
  }
 }
