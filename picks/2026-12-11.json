@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-11",
+ "saved": "2026-12-11T02:04:27.894Z",
+ "picks": {
+  "Geelong|2|BARTHAVEN": {
+   "on": 1,
+   "t": 1796954659962,
+   "name": "Barthaven",
+   "tab": 1,
+   "sp": 4,
+   "fair": 4.71,
+   "rating": 75.28
+  },
+  "Geelong|2|BRUTALTEMPO": {
+   "on": 1,
+   "t": 1796954662159,
+   "name": "Brutal Tempo",
+   "tab": 3,
+   "sp": 3.9,
+   "fair": 7.11,
+   "rating": 74
+  },
+  "Geelong|2|BJORSON": {
+   "on": 1,
+   "t": 1796954663612,
+   "name": "Bjorson",
+   "tab": 2,
+   "sp": 7,
+   "fair": 8.4,
+   "rating": 73.53
+  },
+  "Geelong|2|REIAYANAMI": {
+   "on": 1,
+   "t": 1796954665367,
+   "name": "Rei Ayanami",
+   "tab": 10,
+   "sp": 21,
+   "fair": 8.47,
+   "rating": 73.53
+  }
+ }
+}
