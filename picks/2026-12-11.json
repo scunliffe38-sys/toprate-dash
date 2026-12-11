@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T04:04:31.772Z",
+ "saved": "2026-12-11T04:04:40.902Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -253,6 +253,33 @@
    "sp": 7,
    "fair": 9.43,
    "rating": 84.1
+  },
+  "Geelong|9|STAROFOMAHA": {
+   "on": 1,
+   "t": 1796961875933,
+   "name": "Star Of Omaha",
+   "tab": 10,
+   "sp": 3.5,
+   "fair": 5.2,
+   "rating": 85.77
+  },
+  "Geelong|9|BRAVEMISSION": {
+   "on": 1,
+   "t": 1796961877465,
+   "name": "Brave Mission",
+   "tab": 3,
+   "sp": 7,
+   "fair": 6.65,
+   "rating": 85.08
+  },
+  "Geelong|9|RECYCLEKING": {
+   "on": 1,
+   "t": 1796961880846,
+   "name": "Recycle King",
+   "tab": 9,
+   "sp": 7.5,
+   "fair": 7.03,
+   "rating": 84.9
   }
  }
 }
