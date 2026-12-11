@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T04:04:17.546Z",
+ "saved": "2026-12-11T04:04:25.038Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -199,6 +199,42 @@
    "sp": 7,
    "fair": 5.8,
    "rating": 83.68
+  },
+  "Geelong|7|ALBANIANIAM": {
+   "on": 1,
+   "t": 1796961858594,
+   "name": "Albanian I Am",
+   "tab": 5,
+   "sp": 3.6,
+   "fair": 6.92,
+   "rating": 83.15
+  },
+  "Geelong|7|SAVVIEBLANC": {
+   "on": 1,
+   "t": 1796961859271,
+   "name": "Savvie Blanc",
+   "tab": 4,
+   "sp": 6,
+   "fair": 5.99,
+   "rating": 83.59
+  },
+  "Geelong|8|CRANK": {
+   "on": 1,
+   "t": 1796961861732,
+   "name": "Crank",
+   "tab": 9,
+   "sp": 4.8,
+   "fair": 5.14,
+   "rating": 85.68
+  },
+  "Geelong|8|RESTLESSWIND": {
+   "on": 1,
+   "t": 1796961864819,
+   "name": "Restless Wind",
+   "tab": 7,
+   "sp": 6.5,
+   "fair": 6.62,
+   "rating": 84.94
   }
  }
 }
