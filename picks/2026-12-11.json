@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:54:25.003Z",
+ "saved": "2026-12-11T08:54:29.283Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -617,6 +617,15 @@
    "sp": 2.9,
    "fair": 3.01,
    "rating": 85.11
+  },
+  "Cranbourne|7|MONGOLIANHERO": {
+   "on": 1,
+   "t": 1796979266054,
+   "name": "Mongolian Hero",
+   "tab": 7,
+   "sp": 2,
+   "fair": 3.53,
+   "rating": 84.66
   }
  }
 }
