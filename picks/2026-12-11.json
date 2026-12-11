@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:51:58.650Z",
+ "saved": "2026-12-11T08:52:02.627Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -518,6 +518,15 @@
    "sp": 3.5,
    "fair": 4.51,
    "rating": 89.05
+  },
+  "Canterbury|8|READYFORCOCKTAILS": {
+   "on": 1,
+   "t": 1796979119531,
+   "name": "Ready Forcocktails",
+   "tab": 11,
+   "sp": 3.1,
+   "fair": 4.7,
+   "rating": 88.94
   }
  }
 }
