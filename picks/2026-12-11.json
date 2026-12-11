@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T04:04:28.083Z",
+ "saved": "2026-12-11T04:04:31.772Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -244,6 +244,15 @@
    "sp": 8,
    "fair": 8.1,
    "rating": 84.56
+  },
+  "Geelong|8|ITSAYES": {
+   "on": 1,
+   "t": 1796961868474,
+   "name": "It's A Yes",
+   "tab": 2,
+   "sp": 7,
+   "fair": 9.43,
+   "rating": 84.1
   }
  }
 }
