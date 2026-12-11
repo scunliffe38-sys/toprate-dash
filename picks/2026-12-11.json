@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T06:33:34.128Z",
+ "saved": "2026-12-11T06:33:44.862Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -338,6 +338,15 @@
    "sp": 23,
    "fair": 226.72,
    "rating": 57.85
+  },
+  "Cranbourne|2|TAKASAGO": {
+   "on": 1,
+   "t": 1796970821743,
+   "name": "Takasago",
+   "tab": 10,
+   "sp": 3,
+   "fair": 2.34,
+   "rating": 81.06
   }
  }
 }
