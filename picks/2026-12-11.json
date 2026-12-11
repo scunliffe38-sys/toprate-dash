@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T04:04:25.038Z",
+ "saved": "2026-12-11T04:04:28.083Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -235,6 +235,15 @@
    "sp": 6.5,
    "fair": 6.62,
    "rating": 84.94
+  },
+  "Geelong|8|TATAKAIUTA": {
+   "on": 1,
+   "t": 1796961867648,
+   "name": "Tatakai Uta",
+   "tab": 13,
+   "sp": 8,
+   "fair": 8.1,
+   "rating": 84.56
   }
  }
 }
