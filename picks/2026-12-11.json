@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T02:04:27.894Z",
+ "saved": "2026-12-11T02:04:31.038Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -37,6 +37,15 @@
    "sp": 21,
    "fair": 8.47,
    "rating": 73.53
+  },
+  "Geelong|2|TENNESSEETWOPIECE": {
+   "on": 1,
+   "t": 1796954667924,
+   "name": "Tennesseetwopiece",
+   "tab": 6,
+   "sp": 5,
+   "fair": 10.57,
+   "rating": 72.87
   }
  }
 }
