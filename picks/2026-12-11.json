@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T04:04:02.011Z",
+ "saved": "2026-12-11T04:04:06.509Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -154,6 +154,24 @@
    "sp": 3.2,
    "fair": 4.01,
    "rating": 84.9
+  },
+  "Geelong|6|TWILIGHTELEGANCE": {
+   "on": 1,
+   "t": 1796961843319,
+   "name": "Twilight Elegance",
+   "tab": 8,
+   "sp": 4.6,
+   "fair": 6.45,
+   "rating": 83.55
+  },
+  "Geelong|6|ROYALEMBLEM": {
+   "on": 1,
+   "t": 1796961846354,
+   "name": "Royal Emblem",
+   "tab": 5,
+   "sp": 5.5,
+   "fair": 7.19,
+   "rating": 83.29
   }
  }
 }
