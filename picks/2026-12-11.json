@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T02:05:22.892Z",
+ "saved": "2026-12-11T02:05:31.267Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -100,6 +100,24 @@
    "sp": 3.2,
    "fair": 5.97,
    "rating": 79.2
+  },
+  "Geelong|5|SHAALUTE": {
+   "on": 1,
+   "t": 1796954726710,
+   "name": "Shaalute",
+   "tab": 1,
+   "sp": 4.4,
+   "fair": 3.28,
+   "rating": 86.04
+  },
+  "Geelong|5|REGALSURGE": {
+   "on": 1,
+   "t": 1796954728073,
+   "name": "Regal Surge",
+   "tab": 2,
+   "sp": 2.9,
+   "fair": 3.44,
+   "rating": 85.96
   }
  }
 }
