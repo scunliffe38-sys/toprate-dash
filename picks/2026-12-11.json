@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T02:05:34.904Z",
+ "saved": "2026-12-11T02:08:15.478Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -127,6 +127,15 @@
    "sp": 9.5,
    "fair": 10,
    "rating": 82.76
+  },
+  "Geelong|3|COSMICAWE": {
+   "on": 1,
+   "t": 1796954892411,
+   "name": "Cosmic Awe",
+   "tab": 8,
+   "sp": 6,
+   "fair": 11.04,
+   "rating": 71.37
   }
  }
 }
