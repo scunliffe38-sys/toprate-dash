@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:51:39.932Z",
+ "saved": "2026-12-11T08:51:45.837Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -464,6 +464,24 @@
    "sp": 5,
    "fair": 9.89,
    "rating": 85.24
+  },
+  "Canterbury|6|LUSKAIRE": {
+   "on": 1,
+   "t": 1796979102594,
+   "name": "Luskaire",
+   "tab": 2,
+   "sp": 7,
+   "fair": 10.52,
+   "rating": 85.06
+  },
+  "Canterbury|7|SEEIAYE": {
+   "on": 1,
+   "t": 1796979105395,
+   "name": "Seeiaye",
+   "tab": 5,
+   "sp": 2.9,
+   "fair": 2.65,
+   "rating": 91.21
   }
  }
 }
