@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:53:59.571Z",
+ "saved": "2026-12-11T08:54:03.182Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -554,6 +554,15 @@
    "sp": 2.9,
    "fair": 4.12,
    "rating": 85.1
+  },
+  "Cranbourne|6|HOTSPURREALE": {
+   "on": 1,
+   "t": 1796979240104,
+   "name": "Hotspur Reale",
+   "tab": 7,
+   "sp": 2.45,
+   "fair": 4.92,
+   "rating": 83.2
   }
  }
 }
