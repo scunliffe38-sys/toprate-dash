@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T04:05:17.845Z",
+ "saved": "2026-12-11T06:33:34.128Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -293,6 +293,51 @@
    "sp": 5,
    "fair": 9.18,
    "rating": 84.12
+  },
+  "Cranbourne|1|VESPERS": {
+   "on": 1,
+   "t": 1796970810920,
+   "name": "Vespers",
+   "tab": 8,
+   "sp": 2.6,
+   "fair": 3.29,
+   "rating": 72.75
+  },
+  "Cranbourne|1|FREWDAMOSS": {
+   "on": 1,
+   "t": 1796970810920,
+   "name": "Frewdamoss",
+   "tab": 10,
+   "sp": 3.1,
+   "fair": 3.41,
+   "rating": 72.63
+  },
+  "Cranbourne|1|KADESH": {
+   "on": 1,
+   "t": 1796970810920,
+   "name": "Kadesh",
+   "tab": 4,
+   "sp": 3.1,
+   "fair": 3.55,
+   "rating": 72.47
+  },
+  "Cranbourne|1|TORZANNIE": {
+   "on": 1,
+   "t": 1796970810920,
+   "name": "Torzannie",
+   "tab": 7,
+   "sp": 6,
+   "fair": 8.59,
+   "rating": 69.36
+  },
+  "Cranbourne|1|STATIONROAD": {
+   "on": 1,
+   "t": 1796970810920,
+   "name": "Station Road",
+   "tab": 1,
+   "sp": 23,
+   "fair": 226.72,
+   "rating": 57.85
   }
  }
 }
