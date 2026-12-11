@@ -1,23 +1,23 @@
 {
- "started": "2026-12-11T13:02:33",
+ "started": "2026-12-11T14:02:19",
  "dates": [
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-14"
  ],
- "reason": "Murwillumbah Soft 5 -> Good 4",
+ "reason": "Doomben Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 852,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-14",
  "card_source": "toprate",
  "extract": "2026-12-10T21:29:04+00:00",
- "finished": "2026-12-11T13:25:23",
+ "finished": "2026-12-11T14:23:53",
  "going": {
   "Canterbury": "Good 4",
   "Cranbourne": "Good 4",
-  "Doomben": "Soft 5",
+  "Doomben": "Good 4",
   "Morphettville": "Soft 5",
   "Mt Barker": "Good 4",
   "Canberra": "Soft 5",
@@ -27,5 +27,5 @@
  },
  "scratchings": 190,
  "dashboard": "toprate_week_v2_2026-12-11.html",
- "fingerprint": "fcce05c7264a"
+ "fingerprint": "45c2dd285a0c"
 }
