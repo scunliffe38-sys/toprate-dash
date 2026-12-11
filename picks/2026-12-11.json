@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:54:29.283Z",
+ "saved": "2026-12-11T08:54:35.728Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -626,6 +626,15 @@
    "sp": 2,
    "fair": 3.53,
    "rating": 84.66
+  },
+  "Cranbourne|8|JETSETTERJACK": {
+   "on": 1,
+   "t": 1796979272599,
+   "name": "Jetsetter Jack",
+   "tab": 6,
+   "sp": 2.8,
+   "fair": 2.89,
+   "rating": 87
   }
  }
 }
