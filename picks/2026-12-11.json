@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T06:38:02.523Z",
+ "saved": "2026-12-11T06:38:12.028Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -383,6 +383,15 @@
    "sp": 8.5,
    "fair": 6.76,
    "rating": 74.1
+  },
+  "Cranbourne|4|BEMMRIVER": {
+   "on": 1,
+   "t": 1796971088411,
+   "name": "Bemm River",
+   "tab": 1,
+   "sp": 1.75,
+   "fair": 1.67,
+   "rating": 76.19
   }
  }
 }
