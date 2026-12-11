@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:51:52.799Z",
+ "saved": "2026-12-11T08:51:58.650Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -500,6 +500,24 @@
    "sp": 3.5,
    "fair": 6.88,
    "rating": 88.35
+  },
+  "Canterbury|8|MAGICALMOMENTS": {
+   "on": 1,
+   "t": 1796979113778,
+   "name": "Magical Moments",
+   "tab": 3,
+   "sp": 3.4,
+   "fair": 3.41,
+   "rating": 89.9
+  },
+  "Canterbury|8|HAYSTREET": {
+   "on": 1,
+   "t": 1796979115319,
+   "name": "Hay Street",
+   "tab": 1,
+   "sp": 3.5,
+   "fair": 4.51,
+   "rating": 89.05
   }
  }
 }
