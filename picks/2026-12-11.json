@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T06:40:12.010Z",
+ "saved": "2026-12-11T08:51:09.254Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -401,6 +401,24 @@
    "sp": 2.1,
    "fair": 2.43,
    "rating": 81.2
+  },
+  "Canterbury|5|CELESTIALCHARM": {
+   "on": 1,
+   "t": 1796979064796,
+   "name": "Celestial Charm",
+   "tab": 6,
+   "sp": 3.3,
+   "fair": 3.3,
+   "rating": 89.25
+  },
+  "Canterbury|5|FROMMETOYOU": {
+   "on": 1,
+   "t": 1796979066178,
+   "name": "From Me To You",
+   "tab": 4,
+   "sp": 6,
+   "fair": 3.43,
+   "rating": 89.15
   }
  }
 }
