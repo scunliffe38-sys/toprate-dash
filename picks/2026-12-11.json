@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:54:43.061Z",
+ "saved": "2026-12-11T08:54:51.183Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -644,6 +644,15 @@
    "sp": 9,
    "fair": 11.62,
    "rating": 83.13
+  },
+  "Cranbourne|8|BUTTERFLYBABE": {
+   "on": 1,
+   "t": 1796979288018,
+   "name": "Butterfly Babe",
+   "tab": 11,
+   "sp": 10,
+   "fair": 14.24,
+   "rating": 82.58
   }
  }
 }
