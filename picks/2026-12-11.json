@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T02:08:18.398Z",
+ "saved": "2026-12-11T04:04:02.011Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -145,6 +145,15 @@
    "sp": 4,
    "fair": 6.21,
    "rating": 73.12
+  },
+  "Geelong|6|CATCHTHEMOON": {
+   "on": 1,
+   "t": 1796961838915,
+   "name": "Catch The Moon",
+   "tab": 3,
+   "sp": 3.2,
+   "fair": 4.01,
+   "rating": 84.9
   }
  }
 }
