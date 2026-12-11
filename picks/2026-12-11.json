@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:54:12.486Z",
+ "saved": "2026-12-11T08:54:17.894Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -580,6 +580,24 @@
    "tab": 3,
    "sp": 3.9,
    "fair": 8.78,
+   "rating": 81.55
+  },
+  "Cranbourne|6|CELESTRA": {
+   "on": 1,
+   "t": 1796979254733,
+   "name": "Celestra",
+   "tab": 12,
+   "sp": 7.5,
+   "fair": 8.29,
+   "rating": 81.74
+  },
+  "Cranbourne|6|RADICALDUDE": {
+   "on": 1,
+   "t": 1796979257809,
+   "name": "Radical Dude",
+   "tab": 2,
+   "sp": 10,
+   "fair": 8.88,
    "rating": 81.55
   }
  }
