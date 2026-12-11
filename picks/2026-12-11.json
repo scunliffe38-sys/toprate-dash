@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:52:02.627Z",
+ "saved": "2026-12-11T08:53:51.503Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -527,6 +527,15 @@
    "sp": 3.1,
    "fair": 4.7,
    "rating": 88.94
+  },
+  "Cranbourne|5|DEFARZIO": {
+   "on": 1,
+   "t": 1796979228219,
+   "name": "Defarzio",
+   "tab": 5,
+   "sp": 4.2,
+   "fair": 4.09,
+   "rating": 85.19
   }
  }
 }
