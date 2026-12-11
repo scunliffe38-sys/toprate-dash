@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T06:38:12.028Z",
+ "saved": "2026-12-11T06:40:12.010Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -392,6 +392,15 @@
    "sp": 1.75,
    "fair": 1.67,
    "rating": 76.19
+  },
+  "Canterbury|1|CAPITALILLUSION": {
+   "on": 1,
+   "t": 1796971208846,
+   "name": "Capital Illusion",
+   "tab": 1,
+   "sp": 2.1,
+   "fair": 2.43,
+   "rating": 81.2
   }
  }
 }
