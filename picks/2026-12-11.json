@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T04:04:45.488Z",
+ "saved": "2026-12-11T04:05:17.845Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -282,13 +282,8 @@
    "rating": 84.9
   },
   "Geelong|9|CELTICSPY": {
-   "on": 1,
-   "t": 1796961882218,
-   "name": "Celtic Spy",
-   "tab": 8,
-   "sp": 6.5,
-   "fair": 6.68,
-   "rating": 85.07
+   "on": 0,
+   "t": 1796961914604
   },
   "Geelong|9|ULTRABLUE": {
    "on": 1,
