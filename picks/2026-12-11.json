@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:51:45.837Z",
+ "saved": "2026-12-11T08:51:52.799Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -482,6 +482,24 @@
    "sp": 2.9,
    "fair": 2.65,
    "rating": 91.21
+  },
+  "Canterbury|7|JUSTAWESOME": {
+   "on": 1,
+   "t": 1796979107742,
+   "name": "Just Awesome",
+   "tab": 2,
+   "sp": 4.8,
+   "fair": 4.6,
+   "rating": 89.56
+  },
+  "Canterbury|7|ESCARGOES": {
+   "on": 1,
+   "t": 1796979109510,
+   "name": "Escargoes",
+   "tab": 7,
+   "sp": 3.5,
+   "fair": 6.88,
+   "rating": 88.35
   }
  }
 }
