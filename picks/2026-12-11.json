@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T08:51:29.765Z",
+ "saved": "2026-12-11T08:51:39.932Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -437,6 +437,33 @@
    "sp": 3.1,
    "fair": 7.4,
    "rating": 86.13
+  },
+  "Canterbury|6|VALENTIAGO": {
+   "on": 1,
+   "t": 1796979092395,
+   "name": "Valentiago",
+   "tab": 5,
+   "sp": 6.5,
+   "fair": 7.71,
+   "rating": 85.99
+  },
+  "Canterbury|6|BONDIBLOSSOM": {
+   "on": 1,
+   "t": 1796979094573,
+   "name": "Bondi Blossom",
+   "tab": 7,
+   "sp": 9,
+   "fair": 7.99,
+   "rating": 85.9
+  },
+  "Canterbury|6|LIGULARIA": {
+   "on": 1,
+   "t": 1796979096791,
+   "name": "Ligularia",
+   "tab": 10,
+   "sp": 5,
+   "fair": 9.89,
+   "rating": 85.24
   }
  }
 }
