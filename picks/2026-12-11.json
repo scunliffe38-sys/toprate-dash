@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T04:04:11.133Z",
+ "saved": "2026-12-11T04:04:17.546Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -181,6 +181,24 @@
    "sp": 6.5,
    "fair": 9.96,
    "rating": 82.34
+  },
+  "Geelong|7|WINSTON": {
+   "on": 1,
+   "t": 1796961852554,
+   "name": "Winston",
+   "tab": 6,
+   "sp": 2.6,
+   "fair": 5,
+   "rating": 84.13
+  },
+  "Geelong|7|MALEMODEL": {
+   "on": 1,
+   "t": 1796961854310,
+   "name": "Male Model",
+   "tab": 2,
+   "sp": 7,
+   "fair": 5.8,
+   "rating": 83.68
   }
  }
 }
