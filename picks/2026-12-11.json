@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T02:04:48.058Z",
+ "saved": "2026-12-11T02:05:14.854Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -64,6 +64,33 @@
    "sp": 3.7,
    "fair": 2.74,
    "rating": 75.54
+  },
+  "Geelong|4|INSOLENCE": {
+   "on": 1,
+   "t": 1796954710644,
+   "name": "Insolence",
+   "tab": 4,
+   "sp": 3.4,
+   "fair": 4.01,
+   "rating": 80.44
+  },
+  "Geelong|4|COURVET": {
+   "on": 1,
+   "t": 1796954711708,
+   "name": "Courvet",
+   "tab": 2,
+   "sp": 2.8,
+   "fair": 4.22,
+   "rating": 80.37
+  },
+  "Geelong|4|MERCERISLAND": {
+   "on": 1,
+   "t": 1796954714528,
+   "name": "Mercer Island",
+   "tab": 1,
+   "sp": 17,
+   "fair": 5.95,
+   "rating": 79.25
   }
  }
 }
