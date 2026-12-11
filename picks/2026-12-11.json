@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "saved": "2026-12-11T06:33:51.283Z",
+ "saved": "2026-12-11T06:37:57.429Z",
  "picks": {
   "Geelong|2|BARTHAVEN": {
    "on": 1,
@@ -356,6 +356,24 @@
    "sp": 3.2,
    "fair": 6.12,
    "rating": 78.32
+  },
+  "Cranbourne|3|RENECCA": {
+   "on": 1,
+   "t": 1796971073702,
+   "name": "Renecca",
+   "tab": 8,
+   "sp": 2.8,
+   "fair": 3.06,
+   "rating": 76.71
+  },
+  "Cranbourne|3|SWISSIMPACT": {
+   "on": 1,
+   "t": 1796971073702,
+   "name": "Swiss Impact",
+   "tab": 9,
+   "sp": 2.6,
+   "fair": 3.63,
+   "rating": 76.13
   }
  }
 }
