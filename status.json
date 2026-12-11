@@ -1,31 +1,31 @@
 {
- "started": "2026-12-11T14:02:19",
+ "started": "2026-12-11T15:02:28",
  "dates": [
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
   "2026-12-14"
  ],
- "reason": "Doomben Soft 5 -> Good 4",
+ "reason": "Canberra Soft 5 -> Good 4; Geelong Good 4 -> Good 3; Geelong scratched R8 #10",
  "status": "ok",
  "acceptors": 852,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-14",
  "card_source": "toprate",
  "extract": "2026-12-10T21:29:04+00:00",
- "finished": "2026-12-11T14:23:53",
+ "finished": "2026-12-11T15:27:05",
  "going": {
   "Canterbury": "Good 4",
   "Cranbourne": "Good 4",
   "Doomben": "Good 4",
   "Morphettville": "Soft 5",
   "Mt Barker": "Good 4",
-  "Canberra": "Soft 5",
-  "Geelong": "Good 4",
+  "Canberra": "Good 4",
+  "Geelong": "Good 3",
   "Murwillumbah": "Good 4",
   "Warren": "Good 4"
  },
- "scratchings": 190,
+ "scratchings": 191,
  "dashboard": "toprate_week_v2_2026-12-11.html",
- "fingerprint": "45c2dd285a0c"
+ "fingerprint": "3b76ffe304eb"
 }
