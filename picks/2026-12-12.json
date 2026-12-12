@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:11:59.821Z",
+ "saved": "2026-12-12T04:28:59.220Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -612,6 +612,15 @@
    "sp": 12,
    "fair": 11.21,
    "rating": 91.41
+  },
+  "Randwick|7|PALTROWMISS": {
+   "on": 1,
+   "t": 1797049736188,
+   "name": "Paltrow Miss",
+   "tab": 4,
+   "sp": 2.45,
+   "fair": 1.8,
+   "rating": 101.8
   }
  }
 }
