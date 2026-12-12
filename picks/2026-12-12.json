@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T07:15:47.541Z",
+ "saved": "2026-12-12T07:15:55.138Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -963,6 +963,24 @@
    "sp": 6.5,
    "fair": 7.64,
    "rating": 95.14
+  },
+  "Ascot|9|COSMICCRUSADER": {
+   "on": 1,
+   "t": 1797059751102,
+   "name": "Cosmic Crusader",
+   "tab": 1,
+   "sp": 1.55,
+   "fair": 1.55,
+   "rating": 105.24
+  },
+  "Ascot|9|REYMAGNERIO": {
+   "on": 1,
+   "t": 1797059751950,
+   "name": "Rey Magnerio",
+   "tab": 2,
+   "sp": 4.4,
+   "fair": 9.25,
+   "rating": 100.71
   }
  }
 }
