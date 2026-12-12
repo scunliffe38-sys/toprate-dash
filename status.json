@@ -1,22 +1,22 @@
 {
- "started": "2026-12-12T11:21:02",
+ "started": "2026-12-12T12:02:06",
  "dates": [
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "Gawler scratched R5 #6",
+ "reason": "Mackay scratched R5 #7, R6 #3; Ascot scratched R6 #2, R10 #2; Eagle Farm Soft 5 -> Good 4; Toowoomba scratched R3 #10; Esperance scratched R3 #15, R5 #15/16/17, R6 #13, R7 #13",
  "status": "ok",
  "acceptors": 1658,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-11T21:24:34+00:00",
- "finished": "2026-12-12T11:40:06",
+ "finished": "2026-12-12T12:20:51",
  "going": {
   "Ascot": "Good 4",
-  "Eagle Farm": "Soft 5",
+  "Eagle Farm": "Good 4",
   "Esperance": "Soft 5",
   "Gawler": "Good 4",
   "Gold Coast": "Good 4",
@@ -31,7 +31,7 @@
   "Stawell": "Good 4",
   "Toowoomba": "Good 4"
  },
- "scratchings": 242,
+ "scratchings": 253,
  "dashboard": "toprate_week_v2_2026-12-12.html",
- "fingerprint": "63adb1a65269"
+ "fingerprint": "db69edf68c97"
 }
