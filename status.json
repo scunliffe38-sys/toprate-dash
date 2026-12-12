@@ -1,19 +1,19 @@
 {
- "started": "2026-12-12T12:02:06",
+ "started": "2026-12-12T13:45:33",
  "dates": [
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "Mackay scratched R5 #7, R6 #3; Ascot scratched R6 #2, R10 #2; Eagle Farm Soft 5 -> Good 4; Toowoomba scratched R3 #10; Esperance scratched R3 #15, R5 #15/16/17, R6 #13, R7 #13",
+ "reason": "Randwick scratched R3 #13",
  "status": "ok",
  "acceptors": 1658,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-11T21:24:34+00:00",
- "finished": "2026-12-12T12:20:51",
+ "finished": "2026-12-12T14:04:52",
  "going": {
   "Ascot": "Good 4",
   "Eagle Farm": "Good 4",
@@ -23,15 +23,15 @@
   "Pakenham": "Good 4",
   "Randwick": "Good 4",
   "Albury": "Good 4",
-  "Coffs Harbour": "Soft 5",
+  "Coffs Harbour": "Good 4",
   "Fannie Bay": "Good",
-  "Mackay": "Soft 5",
-  "Nanango": "Good 4",
+  "Mackay": "Good 4",
+  "Nanango": "Good 3",
   "Newcastle": "Good 4",
   "Stawell": "Good 4",
   "Toowoomba": "Good 4"
  },
- "scratchings": 253,
+ "scratchings": 254,
  "dashboard": "toprate_week_v2_2026-12-12.html",
- "fingerprint": "db69edf68c97"
+ "fingerprint": "1a93275fc249"
 }
