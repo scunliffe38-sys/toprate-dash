@@ -1,19 +1,19 @@
 {
- "started": "2026-12-12T15:05:02",
+ "started": "2026-12-12T15:25:02",
  "dates": [
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "Pakenham Good 4 -> Good 3",
+ "reason": "Gold Coast scratched R4 #3/7",
  "status": "ok",
  "acceptors": 1658,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-11T21:24:34+00:00",
- "finished": "2026-12-12T15:24:25",
+ "finished": "2026-12-12T15:43:33",
  "going": {
   "Ascot": "Good 4",
   "Eagle Farm": "Good 4",
@@ -33,5 +33,5 @@
  },
  "scratchings": 257,
  "dashboard": "toprate_week_v2_2026-12-12.html",
- "fingerprint": "ca58b2f2dc6f"
+ "fingerprint": "60ae9a7dec0b"
 }
