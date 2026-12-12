@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:31:55.084Z",
+ "saved": "2026-12-12T02:32:13.622Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -424,6 +424,33 @@
    "sp": 4.6,
    "fair": 5.02,
    "rating": 96.98
+  },
+  "Eagle Farm|6|EARNTOBURN": {
+   "on": 1,
+   "t": 1797042727004,
+   "name": "Earn To Burn",
+   "tab": 3,
+   "sp": 2.65,
+   "fair": 3.59,
+   "rating": 97.46
+  },
+  "Eagle Farm|6|MOULINMISS": {
+   "on": 1,
+   "t": 1797042728314,
+   "name": "Moulin Miss",
+   "tab": 9,
+   "sp": 5.5,
+   "fair": 6.75,
+   "rating": 95.89
+  },
+  "Eagle Farm|6|THEBLACKCLOUD": {
+   "on": 1,
+   "t": 1797042730634,
+   "name": "The Black Cloud",
+   "tab": 8,
+   "sp": 5.5,
+   "fair": 9.85,
+   "rating": 94.95
   }
  }
 }
