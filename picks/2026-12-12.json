@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:32:13.622Z",
+ "saved": "2026-12-12T04:07:15.824Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -451,6 +451,60 @@
    "sp": 5.5,
    "fair": 9.85,
    "rating": 94.95
+  },
+  "Pakenham|7|SWEETHEARTED": {
+   "on": 1,
+   "t": 1797048432546,
+   "name": "Sweethearted",
+   "tab": 6,
+   "sp": 6.5,
+   "fair": 7.4,
+   "rating": 92.34
+  },
+  "Pakenham|7|STOLIBOLLI": {
+   "on": 1,
+   "t": 1797048432546,
+   "name": "Stoli Bolli",
+   "tab": 3,
+   "sp": 5,
+   "fair": 8.7,
+   "rating": 91.93
+  },
+  "Pakenham|7|KAYINGCHEER": {
+   "on": 1,
+   "t": 1797048432547,
+   "name": "Ka Ying Cheer",
+   "tab": 7,
+   "sp": 12,
+   "fair": 9.59,
+   "rating": 91.69
+  },
+  "Pakenham|7|QUISEEN": {
+   "on": 1,
+   "t": 1797048432547,
+   "name": "Quiseen",
+   "tab": 11,
+   "sp": 10,
+   "fair": 10.31,
+   "rating": 91.49
+  },
+  "Pakenham|7|MYTEMPTATION": {
+   "on": 1,
+   "t": 1797048432547,
+   "name": "Mytemptation",
+   "tab": 8,
+   "sp": 17,
+   "fair": 13.8,
+   "rating": 90.76
+  },
+  "Pakenham|7|CELSIUSSTAR": {
+   "on": 1,
+   "t": 1797048432547,
+   "name": "Celsius Star",
+   "tab": 4,
+   "sp": 15,
+   "fair": 17.73,
+   "rating": 90.12
   }
  }
 }
