@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:28:51.447Z",
+ "saved": "2026-12-12T02:31:25.006Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -316,6 +316,24 @@
    "sp": 11,
    "fair": 12.48,
    "rating": 88.56
+  },
+  "Eagle Farm|3|BAUHINIANPRAYERS": {
+   "on": 1,
+   "t": 1797042680770,
+   "name": "Bauhinian Prayers",
+   "tab": 3,
+   "sp": 2.6,
+   "fair": 3.33,
+   "rating": 85.16
+  },
+  "Eagle Farm|3|ROLLINGHOME": {
+   "on": 1,
+   "t": 1797042681928,
+   "name": "Rolling Home",
+   "tab": 2,
+   "sp": 8,
+   "fair": 5.84,
+   "rating": 83.54
   }
  }
 }
