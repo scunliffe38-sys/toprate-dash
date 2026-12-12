@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:28:59.220Z",
+ "saved": "2026-12-12T04:29:34.004Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -621,6 +621,15 @@
    "sp": 2.45,
    "fair": 1.8,
    "rating": 101.8
+  },
+  "Randwick|7|SAVISANTA": {
+   "on": 1,
+   "t": 1797049770845,
+   "name": "Savisanta",
+   "tab": 8,
+   "sp": 4,
+   "fair": 7.16,
+   "rating": 97.89
   }
  }
 }
