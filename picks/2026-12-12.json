@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:29:55.847Z",
+ "saved": "2026-12-12T04:30:06.991Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -675,6 +675,42 @@
    "sp": 2,
    "fair": 2.27,
    "rating": 101.47
+  },
+  "Randwick|9|TUNED": {
+   "on": 1,
+   "t": 1797049799623,
+   "name": "Tuned",
+   "tab": 7,
+   "sp": 7.5,
+   "fair": 8.14,
+   "rating": 97.91
+  },
+  "Randwick|9|INFANCY": {
+   "on": 1,
+   "t": 1797049800955,
+   "name": "Infancy",
+   "tab": 3,
+   "sp": 14,
+   "fair": 8.85,
+   "rating": 97.68
+  },
+  "Randwick|9|KERGUELEN": {
+   "on": 1,
+   "t": 1797049803201,
+   "name": "Kerguelen",
+   "tab": 8,
+   "sp": 5,
+   "fair": 13.59,
+   "rating": 96.5
+  },
+  "Randwick|9|FIRESTAR": {
+   "on": 1,
+   "t": 1797049803971,
+   "name": "Fire Star",
+   "tab": 9,
+   "sp": 12,
+   "fair": 15.16,
+   "rating": 96.21
   }
  }
 }
