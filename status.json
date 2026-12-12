@@ -1,24 +1,29 @@
 {
- "started": "2026-12-13T08:26:16",
+ "started": "2026-12-13T10:01:13",
  "dates": [
   "2026-12-13",
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "morning harvest",
+ "reason": "Nowra going Good 4; Bordertown going Good 4; Sunshine Coast going Good 4; Sunshine Coast scratched R1 #4/8/12/15, R2 #15, R3 #15, R5 #3/7/12, R6 #10, R7 #1/15; Illawarra Grange goi",
  "status": "ok",
  "acceptors": 748,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-12T21:24:45+00:00",
- "finished": "2026-12-13T09:41:39",
+ "finished": "2026-12-13T10:19:15",
  "going": {
   "Bendigo": "Good 4",
+  "Bordertown": "Good 4",
+  "Hobart": "Soft 5",
+  "Nowra": "Good 4",
+  "Sunshine Coast": "Good 4",
+  "Illawarra Grange": "Good 4",
   "Moe": "Good 4",
   "Sha Tin": "Good"
  },
- "scratchings": 146,
+ "scratchings": 158,
  "dashboard": "toprate_week_v2_2026-12-13.html",
- "fingerprint": "e7ba3aff6bab"
+ "fingerprint": "f50ebb773ecd"
 }
