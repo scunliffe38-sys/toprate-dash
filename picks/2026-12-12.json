@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T07:16:06.021Z",
+ "saved": "2026-12-12T07:16:10.690Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -1008,6 +1008,15 @@
    "sp": 4.2,
    "fair": 6.32,
    "rating": 85.85
+  },
+  "Ascot|10|BARRONBILL": {
+   "on": 1,
+   "t": 1797059767561,
+   "name": "Barron Bill",
+   "tab": 11,
+   "sp": 14,
+   "fair": 6.69,
+   "rating": 85.75
   }
  }
 }
