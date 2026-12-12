@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:31:25.006Z",
+ "saved": "2026-12-12T02:31:33.900Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -334,6 +334,42 @@
    "sp": 8,
    "fair": 5.84,
    "rating": 83.54
+  },
+  "Eagle Farm|3|MYUTOPIA": {
+   "on": 1,
+   "t": 1797042686010,
+   "name": "My Utopia",
+   "tab": 5,
+   "sp": 5,
+   "fair": 7.64,
+   "rating": 82.79
+  },
+  "Eagle Farm|3|SAXONSPIRIT": {
+   "on": 1,
+   "t": 1797042687447,
+   "name": "Saxon Spirit",
+   "tab": 6,
+   "sp": 6,
+   "fair": 7.99,
+   "rating": 82.66
+  },
+  "Eagle Farm|3|GRIDLOCK": {
+   "on": 1,
+   "t": 1797042688262,
+   "name": "Gridlock",
+   "tab": 1,
+   "sp": 7.5,
+   "fair": 8.59,
+   "rating": 82.47
+  },
+  "Eagle Farm|3|DOUBLECOOL": {
+   "on": 1,
+   "t": 1797042690782,
+   "name": "Double Cool",
+   "tab": 4,
+   "sp": 8,
+   "fair": 11.87,
+   "rating": 81.55
   }
  }
 }
