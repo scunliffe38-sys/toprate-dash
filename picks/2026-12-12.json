@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T05:36:16.889Z",
+ "saved": "2026-12-12T05:36:28.035Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -828,6 +828,33 @@
    "sp": 6,
    "fair": 7.8,
    "rating": 93.15
+  },
+  "Eagle Farm|10|TOROSTRIKE": {
+   "on": 1,
+   "t": 1797053782626,
+   "name": "Toro Strike",
+   "tab": 3,
+   "sp": 4.4,
+   "fair": 5.6,
+   "rating": 94.04
+  },
+  "Eagle Farm|10|HIGHGROVEROSE": {
+   "on": 1,
+   "t": 1797053784822,
+   "name": "Highgrove Rose",
+   "tab": 15,
+   "sp": 3.5,
+   "fair": 5.94,
+   "rating": 93.9
+  },
+  "Eagle Farm|10|CHIEFINCHARGE": {
+   "on": 1,
+   "t": 1797053788004,
+   "name": "Chief In Charge",
+   "tab": 8,
+   "sp": 6,
+   "fair": 6.87,
+   "rating": 93.52
   }
  }
 }
