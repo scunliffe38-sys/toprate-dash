@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:29:49.862Z",
+ "saved": "2026-12-12T04:29:55.847Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -666,6 +666,15 @@
    "sp": 18,
    "fair": 9.04,
    "rating": 105.43
+  },
+  "Randwick|9|ROSELYNSSTAR": {
+   "on": 1,
+   "t": 1797049792790,
+   "name": "Roselyn's Star",
+   "tab": 2,
+   "sp": 2,
+   "fair": 2.27,
+   "rating": 101.47
   }
  }
 }
