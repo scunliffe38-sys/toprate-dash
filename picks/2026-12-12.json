@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:30:36.228Z",
+ "saved": "2026-12-12T05:35:35.464Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -747,6 +747,33 @@
    "sp": 5,
    "fair": 19.75,
    "rating": 88.14
+  },
+  "Eagle Farm|7|POINTANDSHOOT": {
+   "on": 1,
+   "t": 1797053729442,
+   "name": "Point And Shoot",
+   "tab": 8,
+   "sp": 2.8,
+   "fair": 4.39,
+   "rating": 97.25
+  },
+  "Eagle Farm|7|DIAMONDEPIC": {
+   "on": 1,
+   "t": 1797053730479,
+   "name": "Diamond Epic",
+   "tab": 17,
+   "sp": 7,
+   "fair": 7.35,
+   "rating": 95.98
+  },
+  "Eagle Farm|7|TENDEEP": {
+   "on": 1,
+   "t": 1797053732387,
+   "name": "Ten Deep",
+   "tab": 13,
+   "sp": 9.5,
+   "fair": 7.8,
+   "rating": 95.83
   }
  }
 }
