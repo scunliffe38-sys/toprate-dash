@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T05:35:35.464Z",
+ "saved": "2026-12-12T05:35:55.842Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -774,6 +774,33 @@
    "sp": 9.5,
    "fair": 7.8,
    "rating": 95.83
+  },
+  "Eagle Farm|7|NODRAMA": {
+   "on": 1,
+   "t": 1797053752807,
+   "name": "No Drama",
+   "tab": 14,
+   "sp": 23,
+   "fair": 15.95,
+   "rating": 94.07
+  },
+  "Eagle Farm|7|LASTCOMMAND": {
+   "on": 1,
+   "t": 1797053752807,
+   "name": "Last Command",
+   "tab": 11,
+   "sp": 13,
+   "fair": 16.99,
+   "rating": 93.91
+  },
+  "Eagle Farm|7|RISINGPACIFIC": {
+   "on": 1,
+   "t": 1797053752807,
+   "name": "Rising Pacific",
+   "tab": 12,
+   "sp": 7,
+   "fair": 19.15,
+   "rating": 93.61
   }
  }
 }
