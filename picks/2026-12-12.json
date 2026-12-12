@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T07:15:43.511Z",
+ "saved": "2026-12-12T07:15:47.541Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -945,6 +945,24 @@
    "sp": 8,
    "fair": 5.92,
    "rating": 95.8
+  },
+  "Ascot|8|AUTOCRUISE": {
+   "on": 1,
+   "t": 1797059744504,
+   "name": "Auto Cruise",
+   "tab": 3,
+   "sp": 7.5,
+   "fair": 6.01,
+   "rating": 95.77
+  },
+  "Ascot|8|WESTERNMISS": {
+   "on": 1,
+   "t": 1797059747299,
+   "name": "Western Miss",
+   "tab": 11,
+   "sp": 6.5,
+   "fair": 7.64,
+   "rating": 95.14
   }
  }
 }
