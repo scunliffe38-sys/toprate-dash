@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:10:32.659Z",
+ "saved": "2026-12-12T04:11:29.633Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -480,13 +480,8 @@
    "rating": 91.69
   },
   "Pakenham|7|QUISEEN": {
-   "on": 1,
-   "t": 1797048432547,
-   "name": "Quiseen",
-   "tab": 11,
-   "sp": 10,
-   "fair": 10.31,
-   "rating": 91.49
+   "on": 0,
+   "t": 1797048686372
   },
   "Pakenham|7|MYTEMPTATION": {
    "on": 1,
