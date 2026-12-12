@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:30:12.525Z",
+ "saved": "2026-12-12T04:30:18.950Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -720,6 +720,24 @@
    "sp": 2.7,
    "fair": 2.66,
    "rating": 93.74
+  },
+  "Randwick|10|ALABAMAFOX": {
+   "on": 1,
+   "t": 1797049814435,
+   "name": "Alabama Fox",
+   "tab": 6,
+   "sp": 3.8,
+   "fair": 4.43,
+   "rating": 92.29
+  },
+  "Randwick|10|MAWJOOD": {
+   "on": 1,
+   "t": 1797049815896,
+   "name": "Mawjood",
+   "tab": 1,
+   "sp": 7,
+   "fair": 7.27,
+   "rating": 90.89
   }
  }
 }
