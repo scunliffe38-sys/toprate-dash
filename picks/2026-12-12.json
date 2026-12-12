@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:25:14.294Z",
+ "saved": "2026-12-12T02:25:19.632Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -172,6 +172,42 @@
    "sp": 21,
    "fair": 12.28,
    "rating": 88.42
+  },
+  "Randwick|5|TOTATSU": {
+   "on": 1,
+   "t": 1797042314477,
+   "name": "Totatsu",
+   "tab": 6,
+   "sp": 5.5,
+   "fair": 15.7,
+   "rating": 87.76
+  },
+  "Randwick|5|LIVEFREE": {
+   "on": 1,
+   "t": 1797042315310,
+   "name": "Live Free",
+   "tab": 9,
+   "sp": 5.5,
+   "fair": 7.58,
+   "rating": 89.75
+  },
+  "Randwick|5|ODENKIRK": {
+   "on": 1,
+   "t": 1797042315820,
+   "name": "Odenkirk",
+   "tab": 4,
+   "sp": 3.7,
+   "fair": 5.53,
+   "rating": 90.56
+  },
+  "Randwick|5|LUCKYLAKOTA": {
+   "on": 1,
+   "t": 1797042316600,
+   "name": "Lucky Lakota",
+   "tab": 10,
+   "sp": 4.8,
+   "fair": 4,
+   "rating": 91.43
   }
  }
 }
