@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:25:19.632Z",
+ "saved": "2026-12-12T02:25:24.536Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -208,6 +208,24 @@
    "sp": 4.8,
    "fair": 4,
    "rating": 91.43
+  },
+  "Randwick|6|ROCKEMPIRE": {
+   "on": 1,
+   "t": 1797042321521,
+   "name": "Rock Empire",
+   "tab": 4,
+   "sp": 3.5,
+   "fair": 2.66,
+   "rating": 96.55
+  },
+  "Randwick|6|AMREEKIYAH": {
+   "on": 1,
+   "t": 1797042324090,
+   "name": "Amreekiyah",
+   "tab": 10,
+   "sp": 3.6,
+   "fair": 5.54,
+   "rating": 94.66
   }
  }
 }
