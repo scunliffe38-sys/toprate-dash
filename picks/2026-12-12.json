@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:25:27.190Z",
+ "saved": "2026-12-12T02:25:37.738Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -235,6 +235,24 @@
    "sp": 8.5,
    "fair": 10.48,
    "rating": 93
+  },
+  "Randwick|4|RIPLEY": {
+   "on": 1,
+   "t": 1797042333039,
+   "name": "Ripley",
+   "tab": 4,
+   "sp": 1.65,
+   "fair": 1.69,
+   "rating": 96.11
+  },
+  "Randwick|4|LIGHTNINGGLORY": {
+   "on": 1,
+   "t": 1797042334736,
+   "name": "Lightning Glory",
+   "tab": 2,
+   "sp": 7.5,
+   "fair": 8.82,
+   "rating": 91.58
   }
  }
 }
