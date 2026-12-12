@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:07:15.824Z",
+ "saved": "2026-12-12T04:07:35.029Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -505,6 +505,15 @@
    "sp": 15,
    "fair": 17.73,
    "rating": 90.12
+  },
+  "Pakenham|7|EVERAIN": {
+   "on": 1,
+   "t": 1797048451976,
+   "name": "Everain",
+   "tab": 12,
+   "sp": 8.5,
+   "fair": 16.23,
+   "rating": 90.34
   }
  }
 }
