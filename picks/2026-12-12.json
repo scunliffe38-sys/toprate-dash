@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:10:50.725Z",
+ "saved": "2026-12-12T02:11:01.774Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -46,6 +46,33 @@
    "sp": 5.5,
    "fair": 8.52,
    "rating": 94
+  },
+  "Pakenham|5|MATHEMATICIAN": {
+   "on": 1,
+   "t": 1797041458679,
+   "name": "Mathematician",
+   "tab": 4,
+   "sp": 2.8,
+   "fair": 2.53,
+   "rating": 95.03
+  },
+  "Pakenham|5|FIELDELO": {
+   "on": 1,
+   "t": 1797041458679,
+   "name": "Fieldelo",
+   "tab": 5,
+   "sp": 3.2,
+   "fair": 3.9,
+   "rating": 93.9
+  },
+  "Pakenham|5|WINTERY": {
+   "on": 1,
+   "t": 1797041458679,
+   "name": "Wintery",
+   "tab": 7,
+   "sp": 8.5,
+   "fair": 9.64,
+   "rating": 91.56
   }
  }
 }
