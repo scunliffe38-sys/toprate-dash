@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:31:42.848Z",
+ "saved": "2026-12-12T02:31:55.084Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -406,6 +406,24 @@
    "sp": 10,
    "fair": 9.4,
    "rating": 90.2
+  },
+  "Eagle Farm|5|SOUTHERNHEIRESS": {
+   "on": 1,
+   "t": 1797042712050,
+   "name": "Southern Heiress",
+   "tab": 9,
+   "sp": 2.75,
+   "fair": 4.26,
+   "rating": 97.42
+  },
+  "Eagle Farm|5|BIANCELLI": {
+   "on": 1,
+   "t": 1797042714932,
+   "name": "Biancelli",
+   "tab": 4,
+   "sp": 4.6,
+   "fair": 5.02,
+   "rating": 96.98
   }
  }
 }
