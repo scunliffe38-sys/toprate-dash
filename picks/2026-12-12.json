@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T07:15:33.342Z",
+ "saved": "2026-12-12T07:15:43.511Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -918,6 +918,33 @@
    "sp": 6.5,
    "fair": 6.15,
    "rating": 92.55
+  },
+  "Ascot|8|CINQUESTELLE": {
+   "on": 1,
+   "t": 1797059739350,
+   "name": "Cinque Stelle",
+   "tab": 5,
+   "sp": 2.1,
+   "fair": 5.63,
+   "rating": 95.94
+  },
+  "Ascot|8|LADIESPRO": {
+   "on": 1,
+   "t": 1797059740316,
+   "name": "Ladies Pro",
+   "tab": 1,
+   "sp": 6.5,
+   "fair": 5.89,
+   "rating": 95.82
+  },
+  "Ascot|8|INCONFIDENCE": {
+   "on": 1,
+   "t": 1797059743180,
+   "name": "In Confidence",
+   "tab": 10,
+   "sp": 8,
+   "fair": 5.92,
+   "rating": 95.8
   }
  }
 }
