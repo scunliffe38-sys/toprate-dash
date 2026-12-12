@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:31:33.900Z",
+ "saved": "2026-12-12T02:31:42.848Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -370,6 +370,42 @@
    "sp": 8,
    "fair": 11.87,
    "rating": 81.55
+  },
+  "Eagle Farm|4|DRAWATTENTION": {
+   "on": 1,
+   "t": 1797042695156,
+   "name": "Draw Attention",
+   "tab": 6,
+   "sp": 3.1,
+   "fair": 3.8,
+   "rating": 92.44
+  },
+  "Eagle Farm|4|EASYLOVE": {
+   "on": 1,
+   "t": 1797042697001,
+   "name": "Easy Love",
+   "tab": 1,
+   "sp": 7.5,
+   "fair": 5.15,
+   "rating": 91.69
+  },
+  "Eagle Farm|4|HALFLISTENING": {
+   "on": 1,
+   "t": 1797042697582,
+   "name": "Half Listening",
+   "tab": 10,
+   "sp": 5.5,
+   "fair": 6.06,
+   "rating": 91.34
+  },
+  "Eagle Farm|4|HOTMAJESTY": {
+   "on": 1,
+   "t": 1797042699830,
+   "name": "Hot Majesty",
+   "tab": 4,
+   "sp": 10,
+   "fair": 9.4,
+   "rating": 90.2
   }
  }
 }
