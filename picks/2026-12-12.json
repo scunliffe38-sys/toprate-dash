@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T07:15:55.138Z",
+ "saved": "2026-12-12T07:16:02.276Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -981,6 +981,15 @@
    "sp": 4.4,
    "fair": 9.25,
    "rating": 100.71
+  },
+  "Ascot|9|OSCARSFORTUNE": {
+   "on": 1,
+   "t": 1797059759244,
+   "name": "Oscar's Fortune",
+   "tab": 3,
+   "sp": 14,
+   "fair": 12.52,
+   "rating": 99.95
   }
  }
 }
