@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:11:26.983Z",
+ "saved": "2026-12-12T02:25:14.294Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -145,6 +145,33 @@
    "sp": 5.5,
    "fair": 5.12,
    "rating": 95.26
+  },
+  "Randwick|5|SHESSUPREME": {
+   "on": 1,
+   "t": 1797042308667,
+   "name": "She's Supreme",
+   "tab": 11,
+   "sp": 12,
+   "fair": 8.89,
+   "rating": 89.27
+  },
+  "Randwick|5|TRUEICON": {
+   "on": 1,
+   "t": 1797042311073,
+   "name": "True Icon",
+   "tab": 7,
+   "sp": 7.5,
+   "fair": 8.31,
+   "rating": 89.5
+  },
+  "Randwick|5|MUNGER": {
+   "on": 1,
+   "t": 1797042313911,
+   "name": "Munger",
+   "tab": 2,
+   "sp": 21,
+   "fair": 12.28,
+   "rating": 88.42
   }
  }
 }
