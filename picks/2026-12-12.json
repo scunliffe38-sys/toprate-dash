@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T05:36:41.437Z",
+ "saved": "2026-12-12T05:36:46.145Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -891,6 +891,15 @@
    "sp": 6.5,
    "fair": 8.26,
    "rating": 96.23
+  },
+  "Eagle Farm|8|RUINATION": {
+   "on": 1,
+   "t": 1797053802953,
+   "name": "Ruination",
+   "tab": 7,
+   "sp": 7.5,
+   "fair": 9.8,
+   "rating": 95.79
   }
  }
 }
