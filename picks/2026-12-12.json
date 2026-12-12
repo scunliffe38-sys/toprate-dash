@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:10:02.909Z",
+ "saved": "2026-12-12T04:10:32.659Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -613,6 +613,15 @@
    "sp": 2.35,
    "fair": 2.24,
    "rating": 95.57
+  },
+  "Pakenham|10|PRESSER": {
+   "on": 1,
+   "t": 1797048629620,
+   "name": "Presser",
+   "tab": 1,
+   "sp": 12,
+   "fair": 11.21,
+   "rating": 91.41
   }
  }
 }
