@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T07:15:29.381Z",
+ "saved": "2026-12-12T07:15:33.342Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -909,6 +909,15 @@
    "sp": 2.25,
    "fair": 3.05,
    "rating": 94.48
+  },
+  "Ascot|7|TIMELESSGEM": {
+   "on": 1,
+   "t": 1797059729967,
+   "name": "Timeless Gem",
+   "tab": 9,
+   "sp": 6.5,
+   "fair": 6.15,
+   "rating": 92.55
   }
  }
 }
