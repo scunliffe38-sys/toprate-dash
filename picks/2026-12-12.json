@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:28:19.303Z",
+ "saved": "2026-12-12T02:28:51.447Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -307,6 +307,15 @@
    "sp": 9.5,
    "fair": 10.48,
    "rating": 91.13
+  },
+  "Randwick|3|MAIDOFF": {
+   "on": 1,
+   "t": 1797042528351,
+   "name": "Maidoff",
+   "tab": 9,
+   "sp": 11,
+   "fair": 12.48,
+   "rating": 88.56
   }
  }
 }
