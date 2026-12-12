@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:25:24.536Z",
+ "saved": "2026-12-12T02:25:27.190Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -226,6 +226,15 @@
    "sp": 3.6,
    "fair": 5.54,
    "rating": 94.66
+  },
+  "Randwick|6|SACRIFY": {
+   "on": 1,
+   "t": 1797042327066,
+   "name": "Sacrify",
+   "tab": 6,
+   "sp": 8.5,
+   "fair": 10.48,
+   "rating": 93
   }
  }
 }
