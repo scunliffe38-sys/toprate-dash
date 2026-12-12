@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T05:35:55.842Z",
+ "saved": "2026-12-12T05:36:07.633Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -801,6 +801,15 @@
    "sp": 7,
    "fair": 19.15,
    "rating": 93.61
+  },
+  "Eagle Farm|9|NOBLEDECREE": {
+   "on": 1,
+   "t": 1797053764604,
+   "name": "Noble Decree",
+   "tab": 8,
+   "sp": 2.15,
+   "fair": 2.49,
+   "rating": 96.25
   }
  }
 }
