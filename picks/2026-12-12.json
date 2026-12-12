@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:25:37.738Z",
+ "saved": "2026-12-12T02:25:46.801Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -253,6 +253,51 @@
    "sp": 7.5,
    "fair": 8.82,
    "rating": 91.58
+  },
+  "Randwick|3|ISAWYOU": {
+   "on": 1,
+   "t": 1797042337916,
+   "name": "Isawyou",
+   "tab": 13,
+   "sp": 3.4,
+   "fair": 7.9,
+   "rating": 89.74
+  },
+  "Randwick|3|MASTERYODA": {
+   "on": 1,
+   "t": 1797042338960,
+   "name": "Master Yoda",
+   "tab": 5,
+   "sp": 7.5,
+   "fair": 8.04,
+   "rating": 89.68
+  },
+  "Randwick|3|JUSTRESPONSE": {
+   "on": 1,
+   "t": 1797042341318,
+   "name": "Just Response",
+   "tab": 6,
+   "sp": 6.5,
+   "fair": 8.85,
+   "rating": 89.42
+  },
+  "Randwick|3|PELEUS": {
+   "on": 1,
+   "t": 1797042342582,
+   "name": "Peleus",
+   "tab": 11,
+   "sp": 11,
+   "fair": 8.89,
+   "rating": 89.4
+  },
+  "Randwick|3|DIRTBALLER": {
+   "on": 1,
+   "t": 1797042343773,
+   "name": "Dirtballer",
+   "tab": 14,
+   "sp": 9.5,
+   "fair": 10.06,
+   "rating": 89.12
   }
  }
 }
