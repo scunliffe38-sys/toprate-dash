@@ -1,19 +1,19 @@
 {
- "started": "2026-12-12T19:01:13",
+ "started": "2026-12-12T19:45:23",
  "dates": [
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "Esperance Soft 5 -> Good 4",
+ "reason": "Toowoomba scratched R3 #8",
  "status": "ok",
  "acceptors": 1658,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-11T21:24:34+00:00",
- "finished": "2026-12-12T19:19:51",
+ "finished": "2026-12-12T20:04:40",
  "going": {
   "Ascot": "Good 4",
   "Eagle Farm": "Good 4",
@@ -31,7 +31,7 @@
   "Stawell": "Good 4",
   "Toowoomba": "Good 4"
  },
- "scratchings": 259,
+ "scratchings": 260,
  "dashboard": "toprate_week_v2_2026-12-12.html",
- "fingerprint": "130cc639294b"
+ "fingerprint": "7dc6c68674cf"
 }
