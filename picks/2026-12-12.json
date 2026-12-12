@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:09:58.401Z",
+ "saved": "2026-12-12T04:10:02.909Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -604,6 +604,15 @@
    "sp": 11,
    "fair": 10.42,
    "rating": 96.45
+  },
+  "Pakenham|10|TESTOFLOVE": {
+   "on": 1,
+   "t": 1797048599702,
+   "name": "Test Of Love",
+   "tab": 6,
+   "sp": 2.35,
+   "fair": 2.24,
+   "rating": 95.57
   }
  }
 }
