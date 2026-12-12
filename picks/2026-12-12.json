@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T05:36:28.035Z",
+ "saved": "2026-12-12T05:36:41.437Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -855,6 +855,42 @@
    "sp": 6,
    "fair": 6.87,
    "rating": 93.52
+  },
+  "Eagle Farm|8|JOURNEYMAN": {
+   "on": 1,
+   "t": 1797053794894,
+   "name": "Journeyman",
+   "tab": 13,
+   "sp": 2.8,
+   "fair": 5.17,
+   "rating": 97.46
+  },
+  "Eagle Farm|8|RIVELLINO": {
+   "on": 1,
+   "t": 1797053796387,
+   "name": "Rivellino",
+   "tab": 2,
+   "sp": 8.5,
+   "fair": 6.2,
+   "rating": 96.91
+  },
+  "Eagle Farm|8|BRAVEMONARCH": {
+   "on": 1,
+   "t": 1797053797515,
+   "name": "Brave Monarch",
+   "tab": 1,
+   "sp": 8,
+   "fair": 6.55,
+   "rating": 96.78
+  },
+  "Eagle Farm|8|YOURENOTTHEKING": {
+   "on": 1,
+   "t": 1797053798430,
+   "name": "Youre Not The King",
+   "tab": 8,
+   "sp": 6.5,
+   "fair": 8.26,
+   "rating": 96.23
   }
  }
 }
