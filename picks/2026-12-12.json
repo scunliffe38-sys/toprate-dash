@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T07:16:02.276Z",
+ "saved": "2026-12-12T07:16:06.021Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -990,6 +990,24 @@
    "sp": 14,
    "fair": 12.52,
    "rating": 99.95
+  },
+  "Ascot|10|HASANI": {
+   "on": 1,
+   "t": 1797059762977,
+   "name": "Hasani",
+   "tab": 5,
+   "sp": 4,
+   "fair": 3.73,
+   "rating": 87.26
+  },
+  "Ascot|10|VEXATIOUSROSE": {
+   "on": 1,
+   "t": 1797059765926,
+   "name": "Vexatious Rose",
+   "tab": 9,
+   "sp": 4.2,
+   "fair": 6.32,
+   "rating": 85.85
   }
  }
 }
