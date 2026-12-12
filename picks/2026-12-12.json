@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:11:01.774Z",
+ "saved": "2026-12-12T02:11:18.942Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -73,6 +73,69 @@
    "sp": 8.5,
    "fair": 9.64,
    "rating": 91.56
+  },
+  "Pakenham|6|ALERO": {
+   "on": 1,
+   "t": 1797041475202,
+   "name": "Alero",
+   "tab": 4,
+   "sp": 3.7,
+   "fair": 5.39,
+   "rating": 95.13
+  },
+  "Pakenham|6|ROYALSWAY": {
+   "on": 1,
+   "t": 1797041475202,
+   "name": "Royal Sway",
+   "tab": 7,
+   "sp": 5,
+   "fair": 8.11,
+   "rating": 94.04
+  },
+  "Pakenham|6|ARCANDAM": {
+   "on": 1,
+   "t": 1797041475202,
+   "name": "Arcandam",
+   "tab": 6,
+   "sp": 9,
+   "fair": 8.44,
+   "rating": 93.92
+  },
+  "Pakenham|6|BEFUDDLE": {
+   "on": 1,
+   "t": 1797041475202,
+   "name": "Befuddle",
+   "tab": 8,
+   "sp": 6,
+   "fair": 10.45,
+   "rating": 93.35
+  },
+  "Pakenham|6|OBVIOUS": {
+   "on": 1,
+   "t": 1797041475202,
+   "name": "Obvious",
+   "tab": 9,
+   "sp": 12,
+   "fair": 13.75,
+   "rating": 92.59
+  },
+  "Pakenham|6|UNTAPPED": {
+   "on": 1,
+   "t": 1797041475202,
+   "name": "Untapped",
+   "tab": 10,
+   "sp": 18,
+   "fair": 15.11,
+   "rating": 92.35
+  },
+  "Pakenham|6|IMMORTALSTAR": {
+   "on": 1,
+   "t": 1797041475202,
+   "name": "Immortal Star",
+   "tab": 2,
+   "sp": 14,
+   "fair": 15.82,
+   "rating": 92.23
   }
  }
 }
