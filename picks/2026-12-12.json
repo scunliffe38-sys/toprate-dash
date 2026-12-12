@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:30:06.991Z",
+ "saved": "2026-12-12T04:30:12.525Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -711,6 +711,15 @@
    "sp": 12,
    "fair": 15.16,
    "rating": 96.21
+  },
+  "Randwick|10|ENAMORADA": {
+   "on": 1,
+   "t": 1797049809418,
+   "name": "Enamorada",
+   "tab": 3,
+   "sp": 2.7,
+   "fair": 2.66,
+   "rating": 93.74
   }
  }
 }
