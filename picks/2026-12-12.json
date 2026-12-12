@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T05:36:07.633Z",
+ "saved": "2026-12-12T05:36:10.879Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -810,6 +810,15 @@
    "sp": 2.15,
    "fair": 2.49,
    "rating": 96.25
+  },
+  "Eagle Farm|9|DOMINANTDARCY": {
+   "on": 1,
+   "t": 1797053767858,
+   "name": "Dominant Darcy",
+   "tab": 14,
+   "sp": 3.8,
+   "fair": 4.1,
+   "rating": 94.91
   }
  }
 }
