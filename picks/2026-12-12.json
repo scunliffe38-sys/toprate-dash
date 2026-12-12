@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:07:53.896Z",
+ "saved": "2026-12-12T04:08:46.859Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -559,6 +559,15 @@
    "sp": 8.5,
    "fair": 12.03,
    "rating": 98.26
+  },
+  "Pakenham|8|ZOUSENSATION": {
+   "on": 1,
+   "t": 1797048523563,
+   "name": "Zou Sensation",
+   "tab": 8,
+   "sp": 10,
+   "fair": 14.75,
+   "rating": 97.74
   }
  }
 }
