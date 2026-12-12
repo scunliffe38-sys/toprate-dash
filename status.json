@@ -1,19 +1,19 @@
 {
- "started": "2026-12-12T13:45:33",
+ "started": "2026-12-12T14:06:01",
  "dates": [
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "Randwick scratched R3 #13",
+ "reason": "Mackay Soft 5 -> Good 4; Nanango Good 4 -> Good 3; Coffs Harbour Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 1658,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-11T21:24:34+00:00",
- "finished": "2026-12-12T14:04:52",
+ "finished": "2026-12-12T14:25:12",
  "going": {
   "Ascot": "Good 4",
   "Eagle Farm": "Good 4",
@@ -33,5 +33,5 @@
  },
  "scratchings": 254,
  "dashboard": "toprate_week_v2_2026-12-12.html",
- "fingerprint": "1a93275fc249"
+ "fingerprint": "9eeb4ddc27db"
 }
