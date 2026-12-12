@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:09:35.626Z",
+ "saved": "2026-12-12T04:09:58.401Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -595,6 +595,15 @@
    "sp": 10,
    "fair": 10.13,
    "rating": 96.53
+  },
+  "Pakenham|9|SMOKINROMANS": {
+   "on": 1,
+   "t": 1797048595359,
+   "name": "Smokin' Romans",
+   "tab": 2,
+   "sp": 11,
+   "fair": 10.42,
+   "rating": 96.45
   }
  }
 }
