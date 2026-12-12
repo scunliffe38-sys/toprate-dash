@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T05:36:46.145Z",
+ "saved": "2026-12-12T07:15:29.381Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -900,6 +900,15 @@
    "sp": 7.5,
    "fair": 9.8,
    "rating": 95.79
+  },
+  "Ascot|7|NICCIANA": {
+   "on": 1,
+   "t": 1797059726199,
+   "name": "Nicciana",
+   "tab": 7,
+   "sp": 2.25,
+   "fair": 3.05,
+   "rating": 94.48
   }
  }
 }
