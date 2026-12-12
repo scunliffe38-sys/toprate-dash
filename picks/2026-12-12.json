@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:29:34.004Z",
+ "saved": "2026-12-12T04:29:43.257Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -630,6 +630,33 @@
    "sp": 4,
    "fair": 7.16,
    "rating": 97.89
+  },
+  "Randwick|8|DECORUM": {
+   "on": 1,
+   "t": 1797049777370,
+   "name": "Decorum",
+   "tab": 2,
+   "sp": 3.8,
+   "fair": 4.7,
+   "rating": 106.99
+  },
+  "Randwick|8|GRINGOTTS": {
+   "on": 1,
+   "t": 1797049778820,
+   "name": "Gringotts",
+   "tab": 1,
+   "sp": 6.5,
+   "fair": 4.91,
+   "rating": 106.79
+  },
+  "Randwick|8|LINEBACKER": {
+   "on": 1,
+   "t": 1797049780188,
+   "name": "Linebacker",
+   "tab": 9,
+   "sp": 5,
+   "fair": 7.64,
+   "rating": 105.8
   }
  }
 }
