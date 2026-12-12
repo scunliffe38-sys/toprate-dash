@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T02:10:24.431Z",
+ "saved": "2026-12-12T02:10:50.725Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -19,6 +19,33 @@
    "sp": 3.6,
    "fair": 4.61,
    "rating": 93.7
+  },
+  "Pakenham|4|ICHNUSA": {
+   "on": 1,
+   "t": 1797041447586,
+   "name": "Ichnusa",
+   "tab": 11,
+   "sp": 1.85,
+   "fair": 2.1,
+   "rating": 97.62
+  },
+  "Pakenham|4|BLACKPEPPERMINT": {
+   "on": 1,
+   "t": 1797041447587,
+   "name": "Black Peppermint",
+   "tab": 1,
+   "sp": 17,
+   "fair": 8.25,
+   "rating": 94.05
+  },
+  "Pakenham|4|SILVASISTA": {
+   "on": 1,
+   "t": 1797041447587,
+   "name": "Silvasista",
+   "tab": 5,
+   "sp": 5.5,
+   "fair": 8.52,
+   "rating": 94
   }
  }
 }
