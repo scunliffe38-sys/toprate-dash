@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:11:29.633Z",
+ "saved": "2026-12-12T04:11:59.821Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -471,13 +471,8 @@
    "rating": 91.93
   },
   "Pakenham|7|KAYINGCHEER": {
-   "on": 1,
-   "t": 1797048432547,
-   "name": "Ka Ying Cheer",
-   "tab": 7,
-   "sp": 12,
-   "fair": 9.59,
-   "rating": 91.69
+   "on": 0,
+   "t": 1797048716789
   },
   "Pakenham|7|QUISEEN": {
    "on": 0,
