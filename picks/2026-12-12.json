@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "saved": "2026-12-12T04:07:43.460Z",
+ "saved": "2026-12-12T04:07:53.896Z",
  "picks": {
   "Pakenham|3|HOUDINI": {
    "on": 1,
@@ -523,6 +523,42 @@
    "sp": 7.5,
    "fair": 9.48,
    "rating": 91.72
+  },
+  "Pakenham|8|GENERALSALUTE": {
+   "on": 1,
+   "t": 1797048466819,
+   "name": "General Salute",
+   "tab": 2,
+   "sp": 3,
+   "fair": 2.69,
+   "rating": 102.01
+  },
+  "Pakenham|8|WARNIE": {
+   "on": 1,
+   "t": 1797048468934,
+   "name": "Warnie",
+   "tab": 1,
+   "sp": 5.5,
+   "fair": 9.25,
+   "rating": 98.91
+  },
+  "Pakenham|8|RECON": {
+   "on": 1,
+   "t": 1797048470443,
+   "name": "Recon",
+   "tab": 5,
+   "sp": 12,
+   "fair": 11.68,
+   "rating": 98.33
+  },
+  "Pakenham|8|MERIDIUS": {
+   "on": 1,
+   "t": 1797048470875,
+   "name": "Meridius",
+   "tab": 10,
+   "sp": 8.5,
+   "fair": 12.03,
+   "rating": 98.26
   }
  }
 }
