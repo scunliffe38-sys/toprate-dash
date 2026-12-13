@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "saved": "2026-12-13T07:38:15.554Z",
+ "saved": "2026-12-13T07:38:25.696Z",
  "picks": {
   "Geraldton|5|MTMAGNETGOLD": {
    "on": 1,
@@ -226,6 +226,42 @@
    "sp": 2.85,
    "fair": 4.27,
    "rating": 76.6
+  },
+  "Sha Tin|10|HOTDELIGHT": {
+   "on": 1,
+   "t": 1797147498183,
+   "name": "Hot Delight",
+   "tab": 5,
+   "sp": 3.5,
+   "fair": 3.41,
+   "rating": 94.4
+  },
+  "Sha Tin|10|CIRCUITCHAMPION": {
+   "on": 1,
+   "t": 1797147499733,
+   "name": "Circuit Champion",
+   "tab": 11,
+   "sp": 7.75,
+   "fair": 5.25,
+   "rating": 92.8
+  },
+  "Sha Tin|10|SOLIDSTATE": {
+   "on": 1,
+   "t": 1797147501330,
+   "name": "Solid State",
+   "tab": 14,
+   "sp": 10.15,
+   "fair": 8.38,
+   "rating": 91.1
+  },
+  "Sha Tin|10|SALONS": {
+   "on": 1,
+   "t": 1797147502547,
+   "name": "Salon S",
+   "tab": 8,
+   "sp": 13.95,
+   "fair": 11.32,
+   "rating": 90
   }
  }
 }
