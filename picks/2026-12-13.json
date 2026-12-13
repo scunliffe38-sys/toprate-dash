@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "saved": "2026-12-13T07:21:42.969Z",
+ "saved": "2026-12-13T07:21:46.673Z",
  "picks": {
   "Geraldton|5|MTMAGNETGOLD": {
    "on": 1,
@@ -37,6 +37,15 @@
    "sp": 6,
    "fair": 9.03,
    "rating": 74.57
+  },
+  "Geraldton|6|WRITTENWORDS": {
+   "on": 1,
+   "t": 1797146503414,
+   "name": "Written Words",
+   "tab": 3,
+   "sp": 7,
+   "fair": 2.79,
+   "rating": 79.84
   }
  }
 }
