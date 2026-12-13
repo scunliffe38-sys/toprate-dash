@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "saved": "2026-12-13T07:22:00.354Z",
+ "saved": "2026-12-13T07:22:09.288Z",
  "picks": {
   "Geraldton|5|MTMAGNETGOLD": {
    "on": 1,
@@ -91,6 +91,42 @@
    "sp": 3,
    "fair": 5.49,
    "rating": 84.39
+  },
+  "Geraldton|8|FORBIDDENAPPLE": {
+   "on": 1,
+   "t": 1797146521247,
+   "name": "Forbidden Apple",
+   "tab": 4,
+   "sp": 3.3,
+   "fair": 3.17,
+   "rating": 84.28
+  },
+  "Geraldton|8|PATCHWORK": {
+   "on": 1,
+   "t": 1797146522905,
+   "name": "Patchwork",
+   "tab": 3,
+   "sp": 3.9,
+   "fair": 5.46,
+   "rating": 82.8
+  },
+  "Geraldton|8|NOBLETOUCH": {
+   "on": 1,
+   "t": 1797146524665,
+   "name": "Noble Touch",
+   "tab": 13,
+   "sp": 7,
+   "fair": 6.02,
+   "rating": 82.6
+  },
+  "Geraldton|8|HARDQUESTIONS": {
+   "on": 1,
+   "t": 1797146526042,
+   "name": "Hard Questions",
+   "tab": 1,
+   "sp": 11,
+   "fair": 8.84,
+   "rating": 81.53
   }
  }
 }
