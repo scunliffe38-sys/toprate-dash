@@ -1,22 +1,22 @@
 {
- "started": "2026-12-14T08:25:35",
+ "started": "2026-12-14T09:11:02",
  "dates": [
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "morning harvest",
+ "reason": "retry: Armidale going Soft 5; Armidale scratched R1 #7, R2 #4/8/9, R3 #7, R4 #7, R5 #6/8, R6 #8/9, R7 #1/4/7/8; Orange going Good 4; Orange scratched R1 #3/7/8/9, R2 #1/5/10, R3 #1",
  "status": "ok",
  "acceptors": 146,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-13T21:24:04+00:00",
- "finished": "2026-12-14T09:23:06",
+ "finished": "2026-12-14T09:29:13",
  "going": {
   "Orange": "Good 4",
   "Armidale": "Soft 5"
  },
  "scratchings": 35,
  "dashboard": "toprate_week_v2_2026-12-14.html",
- "fingerprint": "c60e6e713f23"
+ "fingerprint": "31eddb16249a"
 }
