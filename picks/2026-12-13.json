@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "saved": "2026-12-13T07:38:00.398Z",
+ "saved": "2026-12-13T07:38:07.770Z",
  "picks": {
   "Geraldton|5|MTMAGNETGOLD": {
    "on": 1,
@@ -172,6 +172,33 @@
    "sp": 5.05,
    "fair": 9.09,
    "rating": 118.2
+  },
+  "Sha Tin|8|DUREZZA": {
+   "on": 1,
+   "t": 1797147480982,
+   "name": "Durezza",
+   "tab": 6,
+   "sp": 20.7,
+   "fair": 5.86,
+   "rating": 110
+  },
+  "Sha Tin|8|MINNIEHAUK": {
+   "on": 1,
+   "t": 1797147482563,
+   "name": "Minnie Hauk",
+   "tab": 13,
+   "sp": 7.25,
+   "fair": 6.24,
+   "rating": 109.8
+  },
+  "Sha Tin|8|ALMAQAM": {
+   "on": 1,
+   "t": 1797147484644,
+   "name": "Almaqam",
+   "tab": 1,
+   "sp": 11.35,
+   "fair": 9,
+   "rating": 108.5
   }
  }
 }
