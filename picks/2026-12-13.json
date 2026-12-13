@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "saved": "2026-12-13T07:38:12.070Z",
+ "saved": "2026-12-13T07:38:15.554Z",
  "picks": {
   "Geraldton|5|MTMAGNETGOLD": {
    "on": 1,
@@ -217,6 +217,15 @@
    "sp": 5.4,
    "fair": 4.1,
    "rating": 76.7
+  },
+  "Sha Tin|9|PACKINGSMART": {
+   "on": 1,
+   "t": 1797147492476,
+   "name": "Packing Smart",
+   "tab": 14,
+   "sp": 2.85,
+   "fair": 4.27,
+   "rating": 76.6
   }
  }
 }
