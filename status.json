@@ -1,18 +1,18 @@
 {
- "started": "2026-12-13T15:14:02",
+ "started": "2026-12-13T15:33:02",
  "dates": [
   "2026-12-13",
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "Hobart Soft 5 -> Good 4",
+ "reason": "Hobart scratched R5 #8/14",
  "status": "ok",
  "acceptors": 748,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-12T21:24:45+00:00",
- "finished": "2026-12-13T15:31:58",
+ "finished": "2026-12-13T15:51:01",
  "going": {
   "Bendigo": "Good 4",
   "Bordertown": "Good 4",
@@ -26,5 +26,5 @@
  },
  "scratchings": 171,
  "dashboard": "toprate_week_v2_2026-12-13.html",
- "fingerprint": "f6dc14d1c577"
+ "fingerprint": "97b272cf9aef"
 }
