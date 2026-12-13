@@ -1,19 +1,22 @@
 {
- "started": "2026-12-14T03:09:56",
+ "started": "2026-12-14T08:25:35",
  "dates": [
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "overnight harvest",
+ "reason": "morning harvest",
  "status": "ok",
  "acceptors": 146,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
- "extract": "2026-12-13T16:08:22+00:00",
- "finished": "2026-12-14T04:03:31",
- "going": {},
- "scratchings": 0,
+ "extract": "2026-12-13T21:24:04+00:00",
+ "finished": "2026-12-14T09:23:06",
+ "going": {
+  "Orange": "Good 4",
+  "Armidale": "Soft 5"
+ },
+ "scratchings": 35,
  "dashboard": "toprate_week_v2_2026-12-14.html",
- "fingerprint": "c53cd58ed54d"
+ "fingerprint": "c60e6e713f23"
 }
