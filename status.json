@@ -1,18 +1,18 @@
 {
- "started": "2026-12-13T13:32:01",
+ "started": "2026-12-13T14:01:17",
  "dates": [
   "2026-12-13",
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "Illawarra Grange scratched R1 #1; Bendigo scratched R2 #8",
+ "reason": "Bordertown scratched R4 #12; Hobart scratched R6 #7",
  "status": "ok",
  "acceptors": 748,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-12T21:24:45+00:00",
- "finished": "2026-12-13T13:49:51",
+ "finished": "2026-12-13T14:19:06",
  "going": {
   "Bendigo": "Good 4",
   "Bordertown": "Good 4",
@@ -24,7 +24,7 @@
   "Moe": "Good 4",
   "Sha Tin": "Good"
  },
- "scratchings": 167,
+ "scratchings": 169,
  "dashboard": "toprate_week_v2_2026-12-13.html",
- "fingerprint": "25239d4005c6"
+ "fingerprint": "c2ce80af6741"
 }
