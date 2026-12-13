@@ -1,18 +1,18 @@
 {
- "started": "2026-12-13T12:01:19",
+ "started": "2026-12-13T13:14:02",
  "dates": [
   "2026-12-13",
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "Moe scratched R6 #7; Geraldton going Good 4; Geraldton scratched R5 #13/14/15/16, R8 #7",
+ "reason": "Bordertown scratched R4 #13",
  "status": "ok",
  "acceptors": 748,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-12T21:24:45+00:00",
- "finished": "2026-12-13T12:18:56",
+ "finished": "2026-12-13T13:31:39",
  "going": {
   "Bendigo": "Good 4",
   "Bordertown": "Good 4",
@@ -24,7 +24,7 @@
   "Moe": "Good 4",
   "Sha Tin": "Good"
  },
- "scratchings": 164,
+ "scratchings": 167,
  "dashboard": "toprate_week_v2_2026-12-13.html",
- "fingerprint": "034dfa62161f"
+ "fingerprint": "273ebf1a2614"
 }
