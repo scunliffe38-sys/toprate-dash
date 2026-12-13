@@ -1,21 +1,22 @@
 {
- "started": "2026-12-13T10:01:13",
+ "started": "2026-12-13T12:01:19",
  "dates": [
   "2026-12-13",
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "Nowra going Good 4; Bordertown going Good 4; Sunshine Coast going Good 4; Sunshine Coast scratched R1 #4/8/12/15, R2 #15, R3 #15, R5 #3/7/12, R6 #10, R7 #1/15; Illawarra Grange goi",
+ "reason": "Moe scratched R6 #7; Geraldton going Good 4; Geraldton scratched R5 #13/14/15/16, R8 #7",
  "status": "ok",
  "acceptors": 748,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-12T21:24:45+00:00",
- "finished": "2026-12-13T10:19:15",
+ "finished": "2026-12-13T12:18:56",
  "going": {
   "Bendigo": "Good 4",
   "Bordertown": "Good 4",
+  "Geraldton": "Good 4",
   "Hobart": "Soft 5",
   "Nowra": "Good 4",
   "Sunshine Coast": "Good 4",
@@ -23,7 +24,7 @@
   "Moe": "Good 4",
   "Sha Tin": "Good"
  },
- "scratchings": 158,
+ "scratchings": 164,
  "dashboard": "toprate_week_v2_2026-12-13.html",
- "fingerprint": "f50ebb773ecd"
+ "fingerprint": "034dfa62161f"
 }
