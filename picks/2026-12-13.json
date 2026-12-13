@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "saved": "2026-12-13T07:22:09.288Z",
+ "saved": "2026-12-13T07:38:00.398Z",
  "picks": {
   "Geraldton|5|MTMAGNETGOLD": {
    "on": 1,
@@ -127,6 +127,51 @@
    "sp": 11,
    "fair": 8.84,
    "rating": 81.53
+  },
+  "Sha Tin|7|LITTLEPARADISE": {
+   "on": 1,
+   "t": 1797147470153,
+   "name": "Little Paradise",
+   "tab": 8,
+   "sp": 4.4,
+   "fair": 6.27,
+   "rating": 119.6
+  },
+  "Sha Tin|7|MYWISH": {
+   "on": 1,
+   "t": 1797147471958,
+   "name": "My Wish",
+   "tab": 1,
+   "sp": 2.95,
+   "fair": 7.13,
+   "rating": 119.1
+  },
+  "Sha Tin|7|OFFTRAIL": {
+   "on": 1,
+   "t": 1797147473483,
+   "name": "Off Trail",
+   "tab": 2,
+   "sp": 20.25,
+   "fair": 8.64,
+   "rating": 118.4
+  },
+  "Sha Tin|7|TRUELOVE": {
+   "on": 1,
+   "t": 1797147475682,
+   "name": "True Love",
+   "tab": 14,
+   "sp": 17.05,
+   "fair": 8.67,
+   "rating": 118.4
+  },
+  "Sha Tin|7|STARANISE": {
+   "on": 1,
+   "t": 1797147477132,
+   "name": "Star Anise",
+   "tab": 13,
+   "sp": 5.05,
+   "fair": 9.09,
+   "rating": 118.2
   }
  }
 }
