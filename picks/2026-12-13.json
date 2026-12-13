@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "saved": "2026-12-13T07:21:50.451Z",
+ "saved": "2026-12-13T07:22:00.354Z",
  "picks": {
   "Geraldton|5|MTMAGNETGOLD": {
    "on": 1,
@@ -55,6 +55,42 @@
    "sp": 3.2,
    "fair": 4.13,
    "rating": 78.88
+  },
+  "Geraldton|6|PERFECTSCORE": {
+   "on": 1,
+   "t": 1797146511368,
+   "name": "Perfect Score",
+   "tab": 9,
+   "sp": 2.8,
+   "fair": 6.54,
+   "rating": 77.61
+  },
+  "Geraldton|7|INSITU": {
+   "on": 1,
+   "t": 1797146513556,
+   "name": "In Situ",
+   "tab": 2,
+   "sp": 2.9,
+   "fair": 2.42,
+   "rating": 86.73
+  },
+  "Geraldton|7|SOUTHLAND": {
+   "on": 1,
+   "t": 1797146514704,
+   "name": "Southland",
+   "tab": 4,
+   "sp": 3.8,
+   "fair": 5.06,
+   "rating": 84.65
+  },
+  "Geraldton|7|SCURGEOFTHEWEST": {
+   "on": 1,
+   "t": 1797146517161,
+   "name": "Scurgeofthewest",
+   "tab": 3,
+   "sp": 3,
+   "fair": 5.49,
+   "rating": 84.39
   }
  }
 }
