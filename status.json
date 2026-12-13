@@ -1,30 +1,30 @@
 {
- "started": "2026-12-13T14:01:17",
+ "started": "2026-12-13T15:14:02",
  "dates": [
   "2026-12-13",
   "2026-12-14",
   "2026-12-15"
  ],
- "reason": "Bordertown scratched R4 #12; Hobart scratched R6 #7",
+ "reason": "Hobart Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 748,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
  "extract": "2026-12-12T21:24:45+00:00",
- "finished": "2026-12-13T14:19:06",
+ "finished": "2026-12-13T15:31:58",
  "going": {
   "Bendigo": "Good 4",
   "Bordertown": "Good 4",
   "Geraldton": "Good 4",
-  "Hobart": "Soft 5",
+  "Hobart": "Good 4",
   "Nowra": "Good 4",
   "Sunshine Coast": "Good 4",
   "Illawarra Grange": "Good 4",
   "Moe": "Good 4",
-  "Sha Tin": "Good"
+  "Sha Tin": "Soft"
  },
- "scratchings": 169,
+ "scratchings": 171,
  "dashboard": "toprate_week_v2_2026-12-13.html",
- "fingerprint": "c2ce80af6741"
+ "fingerprint": "f6dc14d1c577"
 }
