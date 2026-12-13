@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-13",
+ "saved": "2026-12-13T07:21:42.969Z",
+ "picks": {
+  "Geraldton|5|MTMAGNETGOLD": {
+   "on": 1,
+   "t": 1797146495548,
+   "name": "Mt Magnet Gold",
+   "tab": 11,
+   "sp": 4,
+   "fair": 5.19,
+   "rating": 76.13
+  },
+  "Geraldton|5|ENCOSTADEMONEY": {
+   "on": 1,
+   "t": 1797146496828,
+   "name": "Encosta De Money",
+   "tab": 1,
+   "sp": 4.4,
+   "fair": 5.43,
+   "rating": 76.01
+  },
+  "Geraldton|5|CLEVERCOMBAT": {
+   "on": 1,
+   "t": 1797146498448,
+   "name": "Clever Combat",
+   "tab": 5,
+   "sp": 10,
+   "fair": 8.14,
+   "rating": 74.86
+  },
+  "Geraldton|5|SHOOTTOFAME": {
+   "on": 1,
+   "t": 1797146500450,
+   "name": "Shoot To Fame",
+   "tab": 6,
+   "sp": 6,
+   "fair": 9.03,
+   "rating": 74.57
+  }
+ }
+}
