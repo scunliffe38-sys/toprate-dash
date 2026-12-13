@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "saved": "2026-12-13T07:38:07.770Z",
+ "saved": "2026-12-13T07:38:12.070Z",
  "picks": {
   "Geraldton|5|MTMAGNETGOLD": {
    "on": 1,
@@ -199,6 +199,24 @@
    "sp": 11.35,
    "fair": 9,
    "rating": 108.5
+  },
+  "Sha Tin|8|ZAYDANN": {
+   "on": 1,
+   "t": 1797147488988,
+   "name": "Zaydann",
+   "tab": 5,
+   "sp": 5.2,
+   "fair": 10.29,
+   "rating": 108
+  },
+  "Sha Tin|9|KAYINGLIGHTNING": {
+   "on": 1,
+   "t": 1797147491601,
+   "name": "Ka Ying Lightning",
+   "tab": 6,
+   "sp": 5.4,
+   "fair": 4.1,
+   "rating": 76.7
   }
  }
 }
