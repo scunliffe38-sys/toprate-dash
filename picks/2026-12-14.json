@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "saved": "2026-12-14T02:43:26.028Z",
+ "saved": "2026-12-14T02:43:31.713Z",
  "picks": {
   "Orange|1|COMRADESHIP": {
    "on": 1,
@@ -37,6 +37,42 @@
    "sp": 3,
    "fair": 3.81,
    "rating": 66.25
+  },
+  "Orange|3|DUNDEELFLYER": {
+   "on": 1,
+   "t": 1797216207648,
+   "name": "Dundeel Flyer",
+   "tab": 4,
+   "sp": 4.6,
+   "fair": 4.42,
+   "rating": 74.86
+  },
+  "Orange|3|MISSDEFY": {
+   "on": 1,
+   "t": 1797216208192,
+   "name": "Miss Defy",
+   "tab": 3,
+   "sp": 3.2,
+   "fair": 4.77,
+   "rating": 74.61
+  },
+  "Orange|3|WILLTOEXCEL": {
+   "on": 1,
+   "t": 1797216208695,
+   "name": "Will To Excel",
+   "tab": 2,
+   "sp": 7,
+   "fair": 6.59,
+   "rating": 73.63
+  },
+  "Orange|3|ICHIKA": {
+   "on": 1,
+   "t": 1797216211447,
+   "name": "Ichika",
+   "tab": 7,
+   "sp": 8.5,
+   "fair": 7.2,
+   "rating": 73.39
   }
  }
 }
