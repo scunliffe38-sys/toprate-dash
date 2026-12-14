@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "saved": "2026-12-14T02:43:31.713Z",
+ "saved": "2026-12-14T02:43:35.778Z",
  "picks": {
   "Orange|1|COMRADESHIP": {
    "on": 1,
@@ -73,6 +73,15 @@
    "sp": 8.5,
    "fair": 7.2,
    "rating": 73.39
+  },
+  "Orange|3|MINISTERGARRETT": {
+   "on": 1,
+   "t": 1797216212739,
+   "name": "Minister Garrett",
+   "tab": 9,
+   "sp": 11,
+   "fair": 7.38,
+   "rating": 73.31
   }
  }
 }
