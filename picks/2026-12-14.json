@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-14",
+ "saved": "2026-12-14T02:43:26.028Z",
+ "picks": {
+  "Orange|1|COMRADESHIP": {
+   "on": 1,
+   "t": 1797216197426,
+   "name": "Comradeship",
+   "tab": 2,
+   "sp": 2.7,
+   "fair": 2.79,
+   "rating": 71.6
+  },
+  "Orange|1|CALLTHEOPTION": {
+   "on": 1,
+   "t": 1797216199800,
+   "name": "Call The Option",
+   "tab": 1,
+   "sp": 1.7,
+   "fair": 2.96,
+   "rating": 71.47
+  },
+  "Orange|2|MOONDART": {
+   "on": 1,
+   "t": 1797216202096,
+   "name": "Moon Dart",
+   "tab": 4,
+   "sp": 3.1,
+   "fair": 2.44,
+   "rating": 67.68
+  },
+  "Orange|2|COSMICROSA": {
+   "on": 1,
+   "t": 1797216203512,
+   "name": "Cosmic Rosa",
+   "tab": 2,
+   "sp": 3,
+   "fair": 3.81,
+   "rating": 66.25
+  }
+ }
+}
