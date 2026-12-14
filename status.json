@@ -1,22 +1,18 @@
 {
- "started": "2026-12-14T15:14:16",
+ "started": "2026-12-15T03:10:07",
  "dates": [
-  "2026-12-14",
   "2026-12-15"
  ],
- "reason": "Orange scratched R3 #8",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 146,
- "rider_share": 1.0,
+ "acceptors": 375,
+ "rider_share": 0.96,
  "extract_max_date": "2026-12-15",
  "card_source": "toprate",
- "extract": "2026-12-13T21:24:04+00:00",
- "finished": "2026-12-14T15:32:19",
- "going": {
-  "Orange": "Good 4",
-  "Armidale": "Soft 5"
- },
- "scratchings": 36,
- "dashboard": "toprate_week_v2_2026-12-14.html",
- "fingerprint": "43a999cd5ab8"
+ "extract": "2026-12-14T16:08:28+00:00",
+ "finished": "2026-12-15T03:48:24",
+ "going": {},
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-15.html",
+ "fingerprint": "4b34efd11efb"
 }
