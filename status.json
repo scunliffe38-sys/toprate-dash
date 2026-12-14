@@ -1,18 +1,18 @@
 {
- "started": "2026-12-15T08:26:16",
+ "started": "2026-12-15T10:00:39",
  "dates": [
   "2026-12-15",
   "2026-12-16",
   "2026-12-17"
  ],
- "reason": "morning harvest",
+ "reason": "Kempsey going Soft 6; Scone going Good 4",
  "status": "ok",
  "acceptors": 375,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-17",
  "card_source": "toprate",
  "extract": "2026-12-14T21:24:13+00:00",
- "finished": "2026-12-15T10:12:44",
+ "finished": "2026-12-15T10:19:34",
  "going": {
   "Scone": "Good 4",
   "Terang": "Good 4",
@@ -20,5 +20,5 @@
  },
  "scratchings": 72,
  "dashboard": "toprate_week_v2_2026-12-15.html",
- "fingerprint": "1cd4a72d129d"
+ "fingerprint": "10848dfe813c"
 }
