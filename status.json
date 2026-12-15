@@ -1,25 +1,25 @@
 {
- "started": "2026-12-15T14:04:02",
+ "started": "2026-12-15T17:00:59",
  "dates": [
   "2026-12-15",
   "2026-12-16",
   "2026-12-17"
  ],
- "reason": "Terang Good 4 -> Good 3",
+ "reason": "Terang scratched R8 #15; Kempsey scratched R5 #7",
  "status": "ok",
  "acceptors": 375,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-17",
  "card_source": "toprate",
  "extract": "2026-12-14T21:24:13+00:00",
- "finished": "2026-12-15T14:22:11",
+ "finished": "2026-12-15T17:18:29",
  "going": {
   "Scone": "Good 4",
   "Terang": "Good 3",
   "Townsville": "Good 4",
   "Kempsey": "Soft 6"
  },
- "scratchings": 73,
+ "scratchings": 75,
  "dashboard": "toprate_week_v2_2026-12-15.html",
- "fingerprint": "d162f1342cb3"
+ "fingerprint": "744f58d429ab"
 }
