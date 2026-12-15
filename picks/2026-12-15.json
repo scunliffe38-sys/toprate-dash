@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "saved": "2026-12-15T03:47:36.495Z",
+ "saved": "2026-12-15T03:47:40.501Z",
  "picks": {
   "Terang|5|HEYJESSIE": {
    "on": 1,
@@ -82,6 +82,24 @@
    "sp": 4.2,
    "fair": 8.1,
    "rating": 74.96
+  },
+  "Terang|8|MAYASACE": {
+   "on": 1,
+   "t": 1797306457468,
+   "name": "Maya's Ace",
+   "tab": 4,
+   "sp": 5,
+   "fair": 4.63,
+   "rating": 79.13
+  },
+  "Terang|8|TOMMYESS": {
+   "on": 1,
+   "t": 1797306460116,
+   "name": "Tommyess",
+   "tab": 1,
+   "sp": 11,
+   "fair": 4.64,
+   "rating": 79.09
   }
  }
 }
