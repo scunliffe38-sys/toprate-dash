@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-15",
+ "saved": "2026-12-15T03:47:20.772Z",
+ "picks": {
+  "Terang|5|HEYJESSIE": {
+   "on": 1,
+   "t": 1797306435758,
+   "name": "Hey Jessie",
+   "tab": 7,
+   "sp": 9.5,
+   "fair": 8.87,
+   "rating": 77.53
+  },
+  "Terang|5|HARDLINER": {
+   "on": 1,
+   "t": 1797306436636,
+   "name": "Hard Liner",
+   "tab": 6,
+   "sp": 11,
+   "fair": 8.67,
+   "rating": 77.61
+  },
+  "Terang|5|FRENCHNAVY": {
+   "on": 1,
+   "t": 1797306437436,
+   "name": "French Navy",
+   "tab": 2,
+   "sp": 5,
+   "fair": 6.86,
+   "rating": 78.28
+  },
+  "Terang|5|TWOTOTANGO": {
+   "on": 1,
+   "t": 1797306438251,
+   "name": "Two To Tango",
+   "tab": 8,
+   "sp": 2.5,
+   "fair": 3.17,
+   "rating": 80.51
+  }
+ }
+}
