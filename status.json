@@ -1,24 +1,25 @@
 {
- "started": "2026-12-15T10:00:39",
+ "started": "2026-12-15T11:00:35",
  "dates": [
   "2026-12-15",
   "2026-12-16",
   "2026-12-17"
  ],
- "reason": "Kempsey going Soft 6; Scone going Good 4",
+ "reason": "Townsville going Soft 5",
  "status": "ok",
  "acceptors": 375,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-17",
  "card_source": "toprate",
  "extract": "2026-12-14T21:24:13+00:00",
- "finished": "2026-12-15T10:19:34",
+ "finished": "2026-12-15T11:18:29",
  "going": {
   "Scone": "Good 4",
   "Terang": "Good 4",
+  "Townsville": "Soft 5",
   "Kempsey": "Soft 6"
  },
  "scratchings": 72,
  "dashboard": "toprate_week_v2_2026-12-15.html",
- "fingerprint": "10848dfe813c"
+ "fingerprint": "3a403f6d5241"
 }
