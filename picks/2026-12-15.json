@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "saved": "2026-12-15T03:47:20.772Z",
+ "saved": "2026-12-15T03:47:24.393Z",
  "picks": {
   "Terang|5|HEYJESSIE": {
    "on": 1,
@@ -37,6 +37,15 @@
    "sp": 2.5,
    "fair": 3.17,
    "rating": 80.51
+  },
+  "Terang|6|GIRTBYSEA": {
+   "on": 1,
+   "t": 1797306441344,
+   "name": "Girt By Sea",
+   "tab": 6,
+   "sp": 4.4,
+   "fair": 3.38,
+   "rating": 79.31
   }
  }
 }
