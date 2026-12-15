@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "saved": "2026-12-15T03:47:24.393Z",
+ "saved": "2026-12-15T03:47:31.351Z",
  "picks": {
   "Terang|5|HEYJESSIE": {
    "on": 1,
@@ -46,6 +46,15 @@
    "sp": 4.4,
    "fair": 3.38,
    "rating": 79.31
+  },
+  "Terang|6|SKYDREAM": {
+   "on": 1,
+   "t": 1797306448356,
+   "name": "Skydream",
+   "tab": 10,
+   "sp": 2.75,
+   "fair": 5.92,
+   "rating": 77.7
   }
  }
 }
