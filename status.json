@@ -1,18 +1,18 @@
 {
- "started": "2026-12-16T09:12:02",
+ "started": "2026-12-16T08:26:17",
  "dates": [
   "2026-12-16",
   "2026-12-17",
   "2026-12-18"
  ],
- "reason": "retry: Ipswich scratched R2 #7/9, R3 #1/4/5, R4 #2, R5 #1/3, R6 #3/4, R7 #6/7/8/12/13; Ascot scratched R1 #8, R8 #14; Port Lincoln scratched R2 #13/14/15/16, R4 #13, R5 #13/14/15, ",
+ "reason": "morning harvest",
  "status": "ok",
  "acceptors": 521,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-18",
  "card_source": "toprate",
  "extract": "2026-12-15T21:24:37+00:00",
- "finished": "2026-12-16T09:32:42",
+ "finished": "2026-12-16T10:00:02",
  "going": {
   "Ascot": "Soft 5",
   "Ipswich": "Soft 5",
@@ -22,5 +22,5 @@
  },
  "scratchings": 65,
  "dashboard": "toprate_week_v2_2026-12-16.html",
- "fingerprint": "94305e3cf1f8"
+ "fingerprint": "5781b6ae10f1"
 }
