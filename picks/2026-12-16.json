@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T10:55:44.051Z",
+ "saved": "2026-12-16T10:55:54.729Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -356,6 +356,15 @@
    "sp": 18.2,
    "fair": 33.91,
    "rating": 30
+  },
+  "Happy Valley|2|SPICYSPANGLE": {
+   "on": 1,
+   "t": 1797418551696,
+   "name": "Spicy Spangle",
+   "tab": 4,
+   "sp": 5.95,
+   "fair": 7,
+   "rating": 35.7
   }
  }
 }
