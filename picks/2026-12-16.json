@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T10:57:37.053Z",
+ "saved": "2026-12-16T12:21:42.707Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -491,6 +491,33 @@
    "sp": 10.4,
    "fair": 9.56,
    "rating": 52.4
+  },
+  "Happy Valley|6|FORTUNESTAR": {
+   "on": 1,
+   "t": 1797423697695,
+   "name": "Fortune Star",
+   "tab": 10,
+   "sp": 3.05,
+   "fair": 4.1,
+   "rating": 55.5
+  },
+  "Happy Valley|6|EXCEEDTHELIMIT": {
+   "on": 1,
+   "t": 1797423698988,
+   "name": "Exceed The Limit",
+   "tab": 1,
+   "sp": 10.45,
+   "fair": 7.8,
+   "rating": 53.1
+  },
+  "Happy Valley|6|CLASS": {
+   "on": 1,
+   "t": 1797423700187,
+   "name": "Class",
+   "tab": 6,
+   "sp": 5.75,
+   "fair": 8.21,
+   "rating": 53
   }
  }
 }
