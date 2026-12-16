@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T12:23:55.208Z",
+ "saved": "2026-12-16T12:24:01.691Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -565,13 +565,8 @@
    "rating": 52.6
   },
   "Happy Valley|7|FAITHFULWARRIOR": {
-   "on": 1,
-   "t": 1797423832351,
-   "name": "Faithful Warrior",
-   "tab": 8,
-   "sp": 32.3,
-   "fair": 230.49,
-   "rating": 43
+   "on": 0,
+   "t": 1797423838726
   }
  }
 }
