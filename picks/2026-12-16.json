@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T03:07:38.438Z",
+ "saved": "2026-12-16T03:48:29.521Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -46,6 +46,42 @@
    "sp": 1.36,
    "fair": 2.67,
    "rating": 88.18
+  },
+  "Mornington|4|ROUGHENUFF": {
+   "on": 1,
+   "t": 1797392904374,
+   "name": "Rough Enuff",
+   "tab": 5,
+   "sp": 6,
+   "fair": 4.3,
+   "rating": 85.18
+  },
+  "Mornington|4|SUMOSANDY": {
+   "on": 1,
+   "t": 1797392905237,
+   "name": "Sumo Sandy",
+   "tab": 3,
+   "sp": 3.4,
+   "fair": 4.39,
+   "rating": 85.11
+  },
+  "Mornington|4|COLIZZI": {
+   "on": 1,
+   "t": 1797392905718,
+   "name": "Colizzi",
+   "tab": 4,
+   "sp": 6.5,
+   "fair": 7.98,
+   "rating": 83.13
+  },
+  "Mornington|4|HOOKNSPUR": {
+   "on": 1,
+   "t": 1797392906420,
+   "name": "Hook 'n' Spur",
+   "tab": 7,
+   "sp": 3.5,
+   "fair": 3.99,
+   "rating": 85.43
   }
  }
 }
