@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T10:57:33.229Z",
+ "saved": "2026-12-16T10:57:37.053Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -482,6 +482,15 @@
    "sp": 8.9,
    "fair": 6.89,
    "rating": 53.6
+  },
+  "Happy Valley|5|GIANTLEAP": {
+   "on": 1,
+   "t": 1797418653997,
+   "name": "Giant Leap",
+   "tab": 1,
+   "sp": 10.4,
+   "fair": 9.56,
+   "rating": 52.4
   }
  }
 }
