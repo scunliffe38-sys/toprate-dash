@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T10:56:12.139Z",
+ "saved": "2026-12-16T10:56:34.963Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -383,6 +383,15 @@
    "sp": 7.95,
    "fair": 10.03,
    "rating": 51.5
+  },
+  "Happy Valley|3|NEXTFORTUNE": {
+   "on": 1,
+   "t": 1797418591921,
+   "name": "Next Fortune",
+   "tab": 12,
+   "sp": 7.15,
+   "fair": 6.89,
+   "rating": 52.9
   }
  }
 }
