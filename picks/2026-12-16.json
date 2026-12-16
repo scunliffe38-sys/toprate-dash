@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T12:24:05.329Z",
+ "saved": "2026-12-16T12:24:21.441Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -576,6 +576,24 @@
    "sp": 3.9,
    "fair": 4.83,
    "rating": 57.1
+  },
+  "Happy Valley|8|HAPPYBOSS": {
+   "on": 1,
+   "t": 1797423858568,
+   "name": "Happy Boss",
+   "tab": 2,
+   "sp": 4.2,
+   "fair": 3.83,
+   "rating": 72.4
+  },
+  "Happy Valley|8|AURIO": {
+   "on": 1,
+   "t": 1797423858568,
+   "name": "Aurio",
+   "tab": 3,
+   "sp": 6.55,
+   "fair": 18.23,
+   "rating": 66.7
   }
  }
 }
