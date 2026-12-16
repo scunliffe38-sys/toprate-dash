@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T03:52:04.379Z",
+ "saved": "2026-12-16T06:00:39.906Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -95,6 +95,15 @@
    "sp": 13,
    "fair": 13.69,
    "rating": 65.9
+  },
+  "Mornington|5|MASTERTAJ": {
+   "on": 1,
+   "t": 1797400836540,
+   "name": "Master Taj",
+   "tab": 2,
+   "sp": 1.6,
+   "fair": 2,
+   "rating": 85.32
   }
  }
 }
