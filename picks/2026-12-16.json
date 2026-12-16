@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T12:24:21.441Z",
+ "saved": "2026-12-16T12:24:26.395Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -594,6 +594,15 @@
    "sp": 6.55,
    "fair": 18.23,
    "rating": 66.7
+  },
+  "Happy Valley|8|PRECISIONTIME": {
+   "on": 1,
+   "t": 1797423863516,
+   "name": "Precision Time",
+   "tab": 5,
+   "sp": 6.25,
+   "fair": 8.45,
+   "rating": 69.5
   }
  }
 }
