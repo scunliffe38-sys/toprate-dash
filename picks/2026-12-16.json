@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T12:24:26.395Z",
+ "saved": "2026-12-16T12:24:56.589Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -603,6 +603,51 @@
    "sp": 6.25,
    "fair": 8.45,
    "rating": 69.5
+  },
+  "Happy Valley|9|PEGAS": {
+   "on": 1,
+   "t": 1797423893744,
+   "name": "Pegas",
+   "tab": 7,
+   "sp": 3.05,
+   "fair": 5.2,
+   "rating": 68.7
+  },
+  "Happy Valley|9|REDELEGANCE": {
+   "on": 1,
+   "t": 1797423893744,
+   "name": "Red Elegance",
+   "tab": 1,
+   "sp": 7.7,
+   "fair": 8.15,
+   "rating": 67.1
+  },
+  "Happy Valley|9|CASAOFHONOR": {
+   "on": 1,
+   "t": 1797423893744,
+   "name": "Casa Of Honor",
+   "tab": 4,
+   "sp": 14,
+   "fair": 9.9,
+   "rating": 66.4
+  },
+  "Happy Valley|9|JUMBOBLESSING": {
+   "on": 1,
+   "t": 1797423893744,
+   "name": "Jumbo Blessing",
+   "tab": 2,
+   "sp": 4.85,
+   "fair": 11.03,
+   "rating": 66
+  },
+  "Happy Valley|9|LIGHTNESSOFMUSIC": {
+   "on": 1,
+   "t": 1797423893744,
+   "name": "Lightness Of Music",
+   "tab": 3,
+   "sp": 19.95,
+   "fair": 11.22,
+   "rating": 66
   }
  }
 }
