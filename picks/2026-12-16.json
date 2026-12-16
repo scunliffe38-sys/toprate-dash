@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T07:45:27.188Z",
+ "saved": "2026-12-16T07:45:30.552Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -221,6 +221,15 @@
    "sp": 4.8,
    "fair": 4.93,
    "rating": 85.1
+  },
+  "Ascot|8|SUPERBVINTAGE": {
+   "on": 1,
+   "t": 1797407127442,
+   "name": "Superb Vintage",
+   "tab": 8,
+   "sp": 8.5,
+   "fair": 6.13,
+   "rating": 84.54
   }
  }
 }
