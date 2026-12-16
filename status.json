@@ -1,18 +1,18 @@
 {
- "started": "2026-12-16T08:26:17",
+ "started": "2026-12-16T11:00:56",
  "dates": [
   "2026-12-16",
   "2026-12-17",
   "2026-12-18"
  ],
- "reason": "morning harvest",
+ "reason": "Ipswich scratched R7 #16",
  "status": "ok",
  "acceptors": 521,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-18",
  "card_source": "toprate",
  "extract": "2026-12-15T21:24:37+00:00",
- "finished": "2026-12-16T10:00:02",
+ "finished": "2026-12-16T11:20:13",
  "going": {
   "Ascot": "Soft 5",
   "Ipswich": "Soft 5",
@@ -20,7 +20,7 @@
   "Port Lincoln": "Good 4",
   "Warwick Farm": "Soft 7"
  },
- "scratchings": 65,
+ "scratchings": 66,
  "dashboard": "toprate_week_v2_2026-12-16.html",
- "fingerprint": "5781b6ae10f1"
+ "fingerprint": "349dfcb3b9b4"
 }
