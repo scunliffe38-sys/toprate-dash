@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T06:09:47.026Z",
+ "saved": "2026-12-16T06:10:00.128Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -185,6 +185,15 @@
    "sp": 2.7,
    "fair": 3.67,
    "rating": 85.59
+  },
+  "Mornington|8|SATINDIVA": {
+   "on": 1,
+   "t": 1797401396802,
+   "name": "Satin Diva",
+   "tab": 9,
+   "sp": 5,
+   "fair": 5.08,
+   "rating": 84.54
   }
  }
 }
