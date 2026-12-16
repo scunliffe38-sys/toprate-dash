@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T10:56:40.895Z",
+ "saved": "2026-12-16T10:57:03.901Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -410,6 +410,33 @@
    "sp": 3.5,
    "fair": 7.21,
    "rating": 51.6
+  },
+  "Happy Valley|4|SUGARGOODSON": {
+   "on": 1,
+   "t": 1797418620894,
+   "name": "Sugar Goodson",
+   "tab": 5,
+   "sp": 21.1,
+   "fair": 14.81,
+   "rating": 49
+  },
+  "Happy Valley|4|MASTERTRILLION": {
+   "on": 1,
+   "t": 1797418620894,
+   "name": "Master Trillion",
+   "tab": 7,
+   "sp": 10.05,
+   "fair": 18.59,
+   "rating": 48.1
+  },
+  "Happy Valley|4|BLAZINGMETEOR": {
+   "on": 1,
+   "t": 1797418620895,
+   "name": "Blazing Meteor",
+   "tab": 6,
+   "sp": 33.75,
+   "fair": 31.83,
+   "rating": 46.2
   }
  }
 }
