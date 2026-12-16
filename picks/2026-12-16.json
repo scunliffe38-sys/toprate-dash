@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T03:07:33.138Z",
+ "saved": "2026-12-16T03:07:38.438Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -28,6 +28,24 @@
    "sp": 3.3,
    "fair": 5.35,
    "rating": 74.57
+  },
+  "Mornington|2|PINASETTE": {
+   "on": 1,
+   "t": 1797390453215,
+   "name": "Pinasette",
+   "tab": 2,
+   "sp": 9,
+   "fair": 6.25,
+   "rating": 74.06
+  },
+  "Mornington|3|RUPTURED": {
+   "on": 1,
+   "t": 1797390455357,
+   "name": "Ruptured",
+   "tab": 1,
+   "sp": 1.36,
+   "fair": 2.67,
+   "rating": 88.18
   }
  }
 }
