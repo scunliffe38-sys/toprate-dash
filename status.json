@@ -1,19 +1,26 @@
 {
- "started": "2026-12-17T03:10:29",
+ "started": "2026-12-17T09:13:02",
  "dates": [
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
- "reason": "overnight harvest",
+ "reason": "retry: Seymour going Good 4; Seymour scratched R1 #6/10/12, R3 #5/6/13/14, R4 #1/5/13/15, R5 #11/12/14/16, R6 #3/10/11/12/13/15/16, R7 #4/12/15/16, R8 #1/11/13/14; Gosford going Go",
  "status": "ok",
  "acceptors": 545,
  "rider_share": 1.0,
- "extract_max_date": "2026-12-18",
+ "extract_max_date": "2026-12-19",
  "card_source": "toprate",
- "extract": "2026-12-16T16:08:52+00:00",
- "finished": "2026-12-17T04:10:21",
- "going": {},
- "scratchings": 0,
+ "extract": "2026-12-16T21:25:29+00:00",
+ "finished": "2026-12-17T09:35:22",
+ "going": {
+  "Gosford": "Good 4",
+  "Rockhampton": "Soft 6",
+  "Seymour": "Good 4",
+  "Queanbeyan": "Soft 5",
+  "Warwick": "Good 4"
+ },
+ "scratchings": 122,
  "dashboard": "toprate_week_v2_2026-12-17.html",
- "fingerprint": "a2dfefdef21f"
+ "fingerprint": "fbfbbb120327"
 }
