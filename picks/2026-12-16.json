@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T10:57:18.132Z",
+ "saved": "2026-12-16T10:57:24.768Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -446,6 +446,24 @@
    "sp": 9.6,
    "fair": 8.02,
    "rating": 51.2
+  },
+  "Happy Valley|5|CAPTAINSPRIDE": {
+   "on": 1,
+   "t": 1797418640704,
+   "name": "Captains' Pride",
+   "tab": 4,
+   "sp": 12.2,
+   "fair": 6.83,
+   "rating": 53.7
+  },
+  "Happy Valley|5|GOLDENCHAMP": {
+   "on": 1,
+   "t": 1797418641747,
+   "name": "Golden Champ",
+   "tab": 2,
+   "sp": 6.6,
+   "fair": 7.87,
+   "rating": 53.2
   }
  }
 }
