@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T06:00:52.358Z",
+ "saved": "2026-12-16T06:07:36.253Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -113,6 +113,15 @@
    "sp": 3.8,
    "fair": 5.48,
    "rating": 81.95
+  },
+  "Mornington|5|ANYWAYS": {
+   "on": 1,
+   "t": 1797401252383,
+   "name": "Anyways",
+   "tab": 7,
+   "sp": 5.5,
+   "fair": 6.57,
+   "rating": 81.32
   }
  }
 }
