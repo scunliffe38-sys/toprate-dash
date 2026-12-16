@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T07:45:18.073Z",
+ "saved": "2026-12-16T07:45:27.188Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -203,6 +203,24 @@
    "sp": 1.65,
    "fair": 1.79,
    "rating": 98.78
+  },
+  "Ascot|8|FIERYSPARK": {
+   "on": 1,
+   "t": 1797407122632,
+   "name": "Fiery Spark",
+   "tab": 2,
+   "sp": 2.5,
+   "fair": 2.77,
+   "rating": 86.6
+  },
+  "Ascot|8|MONTETREMEZZO": {
+   "on": 1,
+   "t": 1797407124033,
+   "name": "Monte Tremezzo",
+   "tab": 1,
+   "sp": 4.8,
+   "fair": 4.93,
+   "rating": 85.1
   }
  }
 }
