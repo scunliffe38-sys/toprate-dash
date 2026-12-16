@@ -1,26 +1,27 @@
 {
- "started": "2026-12-16T12:01:27",
+ "started": "2026-12-16T13:17:02",
  "dates": [
   "2026-12-16",
   "2026-12-17",
   "2026-12-18"
  ],
- "reason": "Ascot Soft 5 -> Good 4; Ascot scratched R7 #1, R8 #3",
+ "reason": "Mornington scratched R6 #13",
  "status": "ok",
  "acceptors": 521,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-18",
  "card_source": "toprate",
  "extract": "2026-12-15T21:24:37+00:00",
- "finished": "2026-12-16T12:19:38",
+ "finished": "2026-12-16T13:35:52",
  "going": {
   "Ascot": "Good 4",
   "Ipswich": "Soft 5",
   "Mornington": "Good 4",
   "Port Lincoln": "Good 4",
-  "Warwick Farm": "Soft 7"
+  "Warwick Farm": "Soft 7",
+  "Happy Valley": "Good"
  },
- "scratchings": 68,
+ "scratchings": 69,
  "dashboard": "toprate_week_v2_2026-12-16.html",
- "fingerprint": "a6c3e07f27c5"
+ "fingerprint": "e54690d8ccd7"
 }
