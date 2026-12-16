@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T12:24:56.589Z",
+ "saved": "2026-12-16T12:25:00.612Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -648,6 +648,15 @@
    "sp": 19.95,
    "fair": 11.22,
    "rating": 66
+  },
+  "Happy Valley|9|GEORGIANSIGMA": {
+   "on": 1,
+   "t": 1797423897785,
+   "name": "Georgian Sigma",
+   "tab": 8,
+   "sp": 7.05,
+   "fair": 5.99,
+   "rating": 68.3
   }
  }
 }
