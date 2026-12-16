@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T10:57:24.768Z",
+ "saved": "2026-12-16T10:57:33.229Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -464,6 +464,24 @@
    "sp": 6.6,
    "fair": 7.87,
    "rating": 53.2
+  },
+  "Happy Valley|5|BETTERANDBETTER": {
+   "on": 1,
+   "t": 1797418648323,
+   "name": "Better And Better",
+   "tab": 7,
+   "sp": 3.15,
+   "fair": 6.71,
+   "rating": 53.7
+  },
+  "Happy Valley|5|UNSTOPPAPLE": {
+   "on": 1,
+   "t": 1797418650159,
+   "name": "Unstoppaple",
+   "tab": 3,
+   "sp": 8.9,
+   "fair": 6.89,
+   "rating": 53.6
   }
  }
 }
