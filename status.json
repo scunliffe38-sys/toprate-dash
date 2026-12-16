@@ -1,18 +1,18 @@
 {
- "started": "2026-12-16T15:01:21",
+ "started": "2026-12-16T15:54:15",
  "dates": [
   "2026-12-16",
   "2026-12-17",
   "2026-12-18"
  ],
- "reason": "Warwick Farm Soft 7 -> Soft 6",
+ "reason": "Port Lincoln scratched R7 #8",
  "status": "ok",
  "acceptors": 521,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-18",
  "card_source": "toprate",
  "extract": "2026-12-15T21:24:37+00:00",
- "finished": "2026-12-16T15:20:02",
+ "finished": "2026-12-16T16:13:20",
  "going": {
   "Ascot": "Good 4",
   "Ipswich": "Good 4",
@@ -21,7 +21,7 @@
   "Warwick Farm": "Soft 6",
   "Happy Valley": "Good"
  },
- "scratchings": 69,
+ "scratchings": 71,
  "dashboard": "toprate_week_v2_2026-12-16.html",
- "fingerprint": "96fe42e87266"
+ "fingerprint": "4de503dea107"
 }
