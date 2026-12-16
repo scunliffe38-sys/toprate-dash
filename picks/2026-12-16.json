@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T03:07:23.681Z",
+ "saved": "2026-12-16T03:07:33.138Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -10,6 +10,24 @@
    "sp": 1.5,
    "fair": 1.7,
    "rating": 73.45
+  },
+  "Mornington|2|WINNERDRAGON": {
+   "on": 1,
+   "t": 1797390447580,
+   "name": "Winner Dragon",
+   "tab": 4,
+   "sp": 1.8,
+   "fair": 2.06,
+   "rating": 77.69
+  },
+  "Mornington|2|BETTYLOUWHO": {
+   "on": 1,
+   "t": 1797390449808,
+   "name": "Bettylou Who",
+   "tab": 5,
+   "sp": 3.3,
+   "fair": 5.35,
+   "rating": 74.57
   }
  }
 }
