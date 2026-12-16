@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T03:49:04.849Z",
+ "saved": "2026-12-16T03:49:08.716Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -75,13 +75,8 @@
    "rating": 83.13
   },
   "Mornington|4|HOOKNSPUR": {
-   "on": 1,
-   "t": 1797392906420,
-   "name": "Hook 'n' Spur",
-   "tab": 7,
-   "sp": 3.5,
-   "fair": 3.99,
-   "rating": 85.43
+   "on": 0,
+   "t": 1797392945700
   },
   "Mornington|4|TANGANYIKA": {
    "on": 1,
