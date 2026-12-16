@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T07:45:54.734Z",
+ "saved": "2026-12-16T10:55:44.051Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -311,6 +311,51 @@
    "sp": 7,
    "fair": 13.88,
    "rating": 83.33
+  },
+  "Happy Valley|2|PERIDOT": {
+   "on": 1,
+   "t": 1797418540933,
+   "name": "Peridot",
+   "tab": 7,
+   "sp": 13.35,
+   "fair": 6.66,
+   "rating": 35.9
+  },
+  "Happy Valley|2|GETFRIENDLY": {
+   "on": 1,
+   "t": 1797418540934,
+   "name": "Get Friendly",
+   "tab": 1,
+   "sp": 5.85,
+   "fair": 10.51,
+   "rating": 34.2
+  },
+  "Happy Valley|2|MAJESTICDELIGHT": {
+   "on": 1,
+   "t": 1797418540934,
+   "name": "Majestic Delight",
+   "tab": 5,
+   "sp": 16.75,
+   "fair": 12.8,
+   "rating": 33.5
+  },
+  "Happy Valley|2|CLASSICTRIPLE": {
+   "on": 1,
+   "t": 1797418540934,
+   "name": "Classic Triple",
+   "tab": 2,
+   "sp": 13,
+   "fair": 17.95,
+   "rating": 32.3
+  },
+  "Happy Valley|2|EVERSTAR": {
+   "on": 1,
+   "t": 1797418540934,
+   "name": "Everstar",
+   "tab": 3,
+   "sp": 18.2,
+   "fair": 33.91,
+   "rating": 30
   }
  }
 }
