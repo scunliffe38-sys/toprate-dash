@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T07:45:30.552Z",
+ "saved": "2026-12-16T07:45:39.580Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -230,6 +230,33 @@
    "sp": 8.5,
    "fair": 6.13,
    "rating": 84.54
+  },
+  "Ascot|6|BILLIONAIRESROW": {
+   "on": 1,
+   "t": 1797407132390,
+   "name": "Billionaire's Row",
+   "tab": 4,
+   "sp": 4.6,
+   "fair": 3.62,
+   "rating": 80.84
+  },
+  "Ascot|6|ATLANTISBEACH": {
+   "on": 1,
+   "t": 1797407133833,
+   "name": "Atlantis Beach",
+   "tab": 1,
+   "sp": 8,
+   "fair": 7.52,
+   "rating": 78.92
+  },
+  "Ascot|6|ROCCABYE": {
+   "on": 1,
+   "t": 1797407135543,
+   "name": "Roccabye",
+   "tab": 6,
+   "sp": 14,
+   "fair": 9.47,
+   "rating": 78.38
   }
  }
 }
