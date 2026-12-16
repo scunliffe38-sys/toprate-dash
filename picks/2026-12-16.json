@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T12:21:42.707Z",
+ "saved": "2026-12-16T12:23:31.134Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -518,6 +518,15 @@
    "sp": 5.75,
    "fair": 8.21,
    "rating": 53
+  },
+  "Happy Valley|6|STORMI": {
+   "on": 1,
+   "t": 1797423808115,
+   "name": "Stormi",
+   "tab": 2,
+   "sp": 16.6,
+   "fair": 10.29,
+   "rating": 52.1
   }
  }
 }
