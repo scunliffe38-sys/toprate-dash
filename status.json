@@ -1,18 +1,18 @@
 {
- "started": "2026-12-17T08:27:08",
+ "started": "2026-12-17T10:00:52",
  "dates": [
   "2026-12-17",
   "2026-12-18",
   "2026-12-19"
  ],
- "reason": "morning harvest",
+ "reason": "Warwick scratched R4 #2; Pinjarra Park going Good 4; Pinjarra Park scratched R3 #2/4",
  "status": "ok",
  "acceptors": 545,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-19",
  "card_source": "toprate",
  "extract": "2026-12-16T21:25:29+00:00",
- "finished": "2026-12-17T10:08:42",
+ "finished": "2026-12-17T10:20:37",
  "going": {
   "Gosford": "Good 4",
   "Pinjarra Park": "Good 4",
@@ -23,5 +23,5 @@
  },
  "scratchings": 125,
  "dashboard": "toprate_week_v2_2026-12-17.html",
- "fingerprint": "24422e7173dd"
+ "fingerprint": "c0a86107630d"
 }
