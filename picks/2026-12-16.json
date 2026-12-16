@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T03:49:08.716Z",
+ "saved": "2026-12-16T03:52:04.379Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -86,6 +86,15 @@
    "sp": 4,
    "fair": 10.95,
    "rating": 82.07
+  },
+  "Mornington|1|IRELANDSTEARS": {
+   "on": 1,
+   "t": 1797393121308,
+   "name": "Ireland's Tears",
+   "tab": 1,
+   "sp": 13,
+   "fair": 13.69,
+   "rating": 65.9
   }
  }
 }
