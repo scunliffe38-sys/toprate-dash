@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T06:10:00.128Z",
+ "saved": "2026-12-16T07:45:18.073Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -194,6 +194,15 @@
    "sp": 5,
    "fair": 5.08,
    "rating": 84.54
+  },
+  "Ascot|7|WESTBOUND": {
+   "on": 1,
+   "t": 1797407114156,
+   "name": "Westbound",
+   "tab": 8,
+   "sp": 1.65,
+   "fair": 1.79,
+   "rating": 98.78
   }
  }
 }
