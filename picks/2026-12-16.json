@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T06:07:36.253Z",
+ "saved": "2026-12-16T06:07:44.283Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -122,6 +122,24 @@
    "sp": 5.5,
    "fair": 6.57,
    "rating": 81.32
+  },
+  "Mornington|6|CHILLIES": {
+   "on": 1,
+   "t": 1797401260247,
+   "name": "Chillies",
+   "tab": 10,
+   "sp": 2.15,
+   "fair": 2.21,
+   "rating": 85.72
+  },
+  "Mornington|6|CUSHIONED": {
+   "on": 1,
+   "t": 1797401261097,
+   "name": "Cushioned",
+   "tab": 12,
+   "sp": 4.4,
+   "fair": 4.78,
+   "rating": 83.44
   }
  }
 }
