@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T06:07:55.375Z",
+ "saved": "2026-12-16T06:08:53.879Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -158,6 +158,15 @@
    "sp": 4.4,
    "fair": 4.25,
    "rating": 86.01
+  },
+  "Mornington|7|MONGOLIANGOBI": {
+   "on": 1,
+   "t": 1797401330561,
+   "name": "Mongolian Gobi",
+   "tab": 4,
+   "sp": 4.4,
+   "fair": 7.59,
+   "rating": 84.34
   }
  }
 }
