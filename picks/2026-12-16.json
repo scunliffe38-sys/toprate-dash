@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T06:07:44.283Z",
+ "saved": "2026-12-16T06:07:55.375Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -140,6 +140,24 @@
    "sp": 4.4,
    "fair": 4.78,
    "rating": 83.44
+  },
+  "Mornington|7|DRAGONSCROLL": {
+   "on": 1,
+   "t": 1797401270612,
+   "name": "Dragon Scroll",
+   "tab": 9,
+   "sp": 4.6,
+   "fair": 3.55,
+   "rating": 86.57
+  },
+  "Mornington|7|BLANKFIELD": {
+   "on": 1,
+   "t": 1797401272131,
+   "name": "Blankfield",
+   "tab": 6,
+   "sp": 4.4,
+   "fair": 4.25,
+   "rating": 86.01
   }
  }
 }
