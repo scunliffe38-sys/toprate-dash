@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T10:56:03.806Z",
+ "saved": "2026-12-16T10:56:12.139Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -374,6 +374,15 @@
    "sp": 2.65,
    "fair": 3.37,
    "rating": 55.5
+  },
+  "Happy Valley|3|HONESTWITNESS": {
+   "on": 1,
+   "t": 1797418569105,
+   "name": "Honest Witness",
+   "tab": 1,
+   "sp": 7.95,
+   "fair": 10.03,
+   "rating": 51.5
   }
  }
 }
