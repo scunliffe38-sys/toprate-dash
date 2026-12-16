@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T10:56:34.963Z",
+ "saved": "2026-12-16T10:56:40.895Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -392,6 +392,24 @@
    "sp": 7.15,
    "fair": 6.89,
    "rating": 52.9
+  },
+  "Happy Valley|4|KINGLYDEMEANOR": {
+   "on": 1,
+   "t": 1797418597860,
+   "name": "Kingly Demeanor",
+   "tab": 3,
+   "sp": 9.2,
+   "fair": 6.52,
+   "rating": 51.9
+  },
+  "Happy Valley|4|KYRUSTREASURE": {
+   "on": 1,
+   "t": 1797418600845,
+   "name": "Kyrus Treasure",
+   "tab": 4,
+   "sp": 3.5,
+   "fair": 7.21,
+   "rating": 51.6
   }
  }
 }
