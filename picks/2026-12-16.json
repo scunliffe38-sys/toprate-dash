@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T07:45:39.580Z",
+ "saved": "2026-12-16T07:45:44.710Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -257,6 +257,33 @@
    "sp": 14,
    "fair": 9.47,
    "rating": 78.38
+  },
+  "Ascot|6|SUNDAYMASS": {
+   "on": 1,
+   "t": 1797407140686,
+   "name": "Sunday Mass",
+   "tab": 9,
+   "sp": 8.5,
+   "fair": 15.11,
+   "rating": 77.17
+  },
+  "Ascot|6|BUSTERBIFF": {
+   "on": 1,
+   "t": 1797407141465,
+   "name": "Buster Biff",
+   "tab": 2,
+   "sp": 11,
+   "fair": 13.14,
+   "rating": 77.53
+  },
+  "Ascot|5|SHIMONOSEKI": {
+   "on": 1,
+   "t": 1797407144631,
+   "name": "Shimonoseki",
+   "tab": 4,
+   "sp": 3.8,
+   "fair": 4.16,
+   "rating": 86.34
   }
  }
 }
