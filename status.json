@@ -1,27 +1,19 @@
 {
- "started": "2026-12-16T17:01:14",
+ "started": "2026-12-17T03:10:29",
  "dates": [
-  "2026-12-16",
   "2026-12-17",
   "2026-12-18"
  ],
- "reason": "Warwick Farm Soft 6 -> Soft 5",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 521,
+ "acceptors": 545,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-18",
  "card_source": "toprate",
- "extract": "2026-12-15T21:24:37+00:00",
- "finished": "2026-12-16T17:19:55",
- "going": {
-  "Ascot": "Good 4",
-  "Ipswich": "Good 4",
-  "Mornington": "Good 4",
-  "Port Lincoln": "Good 4",
-  "Warwick Farm": "Soft 5",
-  "Happy Valley": "Good"
- },
- "scratchings": 71,
- "dashboard": "toprate_week_v2_2026-12-16.html",
- "fingerprint": "1f7064325833"
+ "extract": "2026-12-16T16:08:52+00:00",
+ "finished": "2026-12-17T04:10:21",
+ "going": {},
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-17.html",
+ "fingerprint": "a2dfefdef21f"
 }
