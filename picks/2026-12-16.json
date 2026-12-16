@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T03:48:29.521Z",
+ "saved": "2026-12-16T03:49:04.849Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -82,6 +82,15 @@
    "sp": 3.5,
    "fair": 3.99,
    "rating": 85.43
+  },
+  "Mornington|4|TANGANYIKA": {
+   "on": 1,
+   "t": 1797392941788,
+   "name": "Tanganyika",
+   "tab": 1,
+   "sp": 4,
+   "fair": 10.95,
+   "rating": 82.07
   }
  }
 }
