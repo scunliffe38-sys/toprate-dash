@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T06:00:39.906Z",
+ "saved": "2026-12-16T06:00:52.358Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -104,6 +104,15 @@
    "sp": 1.6,
    "fair": 2,
    "rating": 85.32
+  },
+  "Mornington|5|RELINQUISHING": {
+   "on": 1,
+   "t": 1797400848967,
+   "name": "Relinquishing",
+   "tab": 8,
+   "sp": 3.8,
+   "fair": 5.48,
+   "rating": 81.95
   }
  }
 }
