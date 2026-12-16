@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T10:57:03.901Z",
+ "saved": "2026-12-16T10:57:18.132Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -437,6 +437,15 @@
    "sp": 33.75,
    "fair": 31.83,
    "rating": 46.2
+  },
+  "Happy Valley|4|JUMBOSTEPS": {
+   "on": 1,
+   "t": 1797418635112,
+   "name": "Jumbo Steps",
+   "tab": 10,
+   "sp": 9.6,
+   "fair": 8.02,
+   "rating": 51.2
   }
  }
 }
