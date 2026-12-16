@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "saved": "2026-12-16T07:45:50.321Z",
+ "saved": "2026-12-16T07:45:54.734Z",
  "picks": {
   "Mornington|1|STOTTYDOESNTKNOW": {
    "on": 1,
@@ -302,6 +302,15 @@
    "sp": 3.4,
    "fair": 5.24,
    "rating": 85.67
+  },
+  "Ascot|5|SUPERSENTAI": {
+   "on": 1,
+   "t": 1797407151540,
+   "name": "Super Sentai",
+   "tab": 9,
+   "sp": 7,
+   "fair": 13.88,
+   "rating": 83.33
   }
  }
 }
