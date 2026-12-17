@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:06:46.517Z",
+ "saved": "2026-12-17T06:06:52.970Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -126,6 +126,15 @@
    "sp": 7,
    "fair": 6.92,
    "rating": 82.55
+  },
+  "Seymour|6|CIRCUSLIGHTS": {
+   "on": 1,
+   "t": 1797487609922,
+   "name": "Circus Lights",
+   "tab": 7,
+   "sp": 2.9,
+   "fair": 3.06,
+   "rating": 86.78
   }
  }
 }
