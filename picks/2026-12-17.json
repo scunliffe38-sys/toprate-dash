@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:05:47.678Z",
+ "saved": "2026-12-17T06:06:05.655Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -81,6 +81,15 @@
    "sp": 5.5,
    "fair": 6.52,
    "rating": 82.74
+  },
+  "Seymour|5|MONTESQUIEU": {
+   "on": 1,
+   "t": 1797487562632,
+   "name": "Montesquieu",
+   "tab": 1,
+   "sp": 4,
+   "fair": 8.14,
+   "rating": 82.1
   }
  }
 }
