@@ -1,19 +1,19 @@
 {
- "started": "2026-12-18T10:01:07",
+ "started": "2026-12-18T08:27:09",
  "dates": [
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21"
  ],
- "reason": "Yarra Valley scratched R6 #16; Devonport going Synthetic",
+ "reason": "morning harvest",
  "status": "ok",
  "acceptors": 903,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-21",
  "card_source": "toprate",
  "extract": "2026-12-17T21:25:21+00:00",
- "finished": "2026-12-18T10:26:51",
+ "finished": "2026-12-18T10:50:57",
  "going": {
   "Cranbourne": "Good 4",
   "Devonport": "Synthetic",
@@ -26,5 +26,5 @@
  },
  "scratchings": 211,
  "dashboard": "toprate_week_v2_2026-12-18.html",
- "fingerprint": "d3d396bfccf2"
+ "fingerprint": "046e25bf0929"
 }
