@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:07:28.315Z",
+ "saved": "2026-12-17T06:07:44.317Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -180,6 +180,15 @@
    "sp": 5.5,
    "fair": 7.05,
    "rating": 78.64
+  },
+  "Seymour|7|OVERSHADY": {
+   "on": 1,
+   "t": 1797487661252,
+   "name": "Over Shady",
+   "tab": 9,
+   "sp": 10,
+   "fair": 10.99,
+   "rating": 77.34
   }
  }
 }
