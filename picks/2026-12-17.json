@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T04:13:18.473Z",
+ "saved": "2026-12-17T04:13:24.581Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -50,6 +50,15 @@
    "sp": 7.5,
    "fair": 20.45,
    "rating": 78.48
+  },
+  "Seymour|4|SEINFELD": {
+   "on": 1,
+   "t": 1797480801562,
+   "name": "Seinfeld",
+   "tab": 4,
+   "sp": 2.6,
+   "fair": 3.03,
+   "rating": 76.2
   }
  }
 }
