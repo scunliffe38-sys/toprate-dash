@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T04:11:47.285Z",
+ "saved": "2026-12-17T04:12:40.432Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -32,6 +32,15 @@
    "sp": 2.6,
    "fair": 2.08,
    "rating": 85.18
+  },
+  "Seymour|3|ARDROSSI": {
+   "on": 1,
+   "t": 1797480757274,
+   "name": "Ardrossi",
+   "tab": 3,
+   "sp": 4.8,
+   "fair": 9,
+   "rating": 80.96
   }
  }
 }
