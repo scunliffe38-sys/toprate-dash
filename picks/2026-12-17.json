@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T04:13:41.388Z",
+ "saved": "2026-12-17T04:16:02.034Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -16,13 +16,8 @@
    "t": 1797480617124
   },
   "Seymour|1|BIGLAP": {
-   "on": 1,
-   "t": 1797480666853,
-   "name": "Big Lap",
-   "tab": 7,
-   "sp": 3.1,
-   "fair": 8.78,
-   "rating": 78.83
+   "on": 0,
+   "t": 1797480958766
   },
   "Seymour|3|OTTOLENGHI": {
    "on": 1,
