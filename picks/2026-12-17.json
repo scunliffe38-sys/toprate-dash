@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T08:24:24.196Z",
+ "saved": "2026-12-17T08:25:44.431Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -333,6 +333,15 @@
    "sp": null,
    "fair": 6.73,
    "rating": 72.73
+  },
+  "Pinjarra|4|SIPPASPRITZ": {
+   "on": 1,
+   "t": 1797495941121,
+   "name": "Sippa Spritz",
+   "tab": 13,
+   "sp": null,
+   "fair": 14.39,
+   "rating": 70.8
   }
  }
 }
