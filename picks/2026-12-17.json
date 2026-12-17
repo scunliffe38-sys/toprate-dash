@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T08:21:12.855Z",
+ "saved": "2026-12-17T08:21:18.090Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -243,6 +243,15 @@
    "sp": null,
    "fair": 3,
    "rating": 84.92
+  },
+  "Pinjarra|5|AARDVARK": {
+   "on": 1,
+   "t": 1797495674771,
+   "name": "Aardvark",
+   "tab": 1,
+   "sp": null,
+   "fair": 4.9,
+   "rating": 83.46
   }
  }
 }
