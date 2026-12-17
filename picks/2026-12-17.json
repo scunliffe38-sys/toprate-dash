@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T04:12:40.432Z",
+ "saved": "2026-12-17T04:13:18.473Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -41,6 +41,15 @@
    "sp": 4.8,
    "fair": 9,
    "rating": 80.96
+  },
+  "Seymour|3|CARRYTRADE": {
+   "on": 1,
+   "t": 1797480795291,
+   "name": "Carry Trade",
+   "tab": 10,
+   "sp": 7.5,
+   "fair": 20.45,
+   "rating": 78.48
   }
  }
 }
