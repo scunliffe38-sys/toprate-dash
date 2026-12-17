@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T08:22:40.608Z",
+ "saved": "2026-12-17T08:24:20.934Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -315,6 +315,15 @@
    "sp": null,
    "fair": 1.63,
    "rating": 85.95
+  },
+  "Pinjarra|4|DUNERUNNER": {
+   "on": 1,
+   "t": 1797495857862,
+   "name": "Dune Runner",
+   "tab": 4,
+   "sp": null,
+   "fair": 2.43,
+   "rating": 75.36
   }
  }
 }
