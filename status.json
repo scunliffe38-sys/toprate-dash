@@ -1,21 +1,21 @@
 {
- "started": "2026-12-17T18:27:02",
+ "started": "2026-12-17T20:01:05",
  "dates": [
   "2026-12-17",
   "2026-12-18",
   "2026-12-19"
  ],
- "reason": "Seymour Good 4 -> Good 3",
+ "reason": "Pinjarra Park Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 545,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-19",
  "card_source": "toprate",
  "extract": "2026-12-16T21:25:29+00:00",
- "finished": "2026-12-17T18:46:26",
+ "finished": "2026-12-17T20:20:51",
  "going": {
   "Gosford": "Good 4",
-  "Pinjarra Park": "Good 4",
+  "Pinjarra Park": "Good 3",
   "Rockhampton": "Soft 6",
   "Seymour": "Good 3",
   "Queanbeyan": "Good 4",
@@ -23,5 +23,5 @@
  },
  "scratchings": 132,
  "dashboard": "toprate_week_v2_2026-12-17.html",
- "fingerprint": "d46fbce198db"
+ "fingerprint": "65b229dedaa3"
 }
