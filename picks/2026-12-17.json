@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T04:16:05.151Z",
+ "saved": "2026-12-17T06:05:47.678Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -72,6 +72,15 @@
    "sp": 1.6,
    "fair": 1.66,
    "rating": 76.27
+  },
+  "Seymour|5|FULLBOARDSUPPORT": {
+   "on": 1,
+   "t": 1797487544675,
+   "name": "Fullboardsupport",
+   "tab": 6,
+   "sp": 5.5,
+   "fair": 6.52,
+   "rating": 82.74
   }
  }
 }
