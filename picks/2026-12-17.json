@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:06:58.240Z",
+ "saved": "2026-12-17T06:07:20.191Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -144,6 +144,15 @@
    "sp": 4,
    "fair": 5.2,
    "rating": 85.15
+  },
+  "Seymour|6|JUSTJENNI": {
+   "on": 1,
+   "t": 1797487637154,
+   "name": "Just Jenni",
+   "tab": 6,
+   "sp": 5.5,
+   "fair": 6.91,
+   "rating": 84.29
   }
  }
 }
