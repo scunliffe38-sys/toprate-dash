@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T08:21:18.090Z",
+ "saved": "2026-12-17T08:22:16.847Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -252,6 +252,24 @@
    "sp": null,
    "fair": 4.9,
    "rating": 83.46
+  },
+  "Pinjarra|5|SESH": {
+   "on": 1,
+   "t": 1797495732523,
+   "name": "Sesh",
+   "tab": 7,
+   "sp": null,
+   "fair": 11.92,
+   "rating": 80.87
+  },
+  "Pinjarra|5|DEEPESTDESIRE": {
+   "on": 1,
+   "t": 1797495733662,
+   "name": "Deepest Desire",
+   "tab": 6,
+   "sp": null,
+   "fair": 8.57,
+   "rating": 81.88
   }
  }
 }
