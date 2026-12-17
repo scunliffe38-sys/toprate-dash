@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T08:22:16.847Z",
+ "saved": "2026-12-17T08:22:27.570Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -270,6 +270,33 @@
    "sp": null,
    "fair": 8.57,
    "rating": 81.88
+  },
+  "Pinjarra|6|MANHATTANRHYTHM": {
+   "on": 1,
+   "t": 1797495741263,
+   "name": "Manhattan Rhythm",
+   "tab": 6,
+   "sp": null,
+   "fair": 4.56,
+   "rating": 79.86
+  },
+  "Pinjarra|6|KATFIVE": {
+   "on": 1,
+   "t": 1797495742573,
+   "name": "Kat Five",
+   "tab": 5,
+   "sp": null,
+   "fair": 7.46,
+   "rating": 78.4
+  },
+  "Pinjarra|6|FREETOFLY": {
+   "on": 1,
+   "t": 1797495744453,
+   "name": "Free To Fly",
+   "tab": 9,
+   "sp": null,
+   "fair": 6.11,
+   "rating": 78.99
   }
  }
 }
