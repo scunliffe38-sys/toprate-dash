@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:06:35.033Z",
+ "saved": "2026-12-17T06:06:39.878Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -108,6 +108,15 @@
    "sp": 10,
    "fair": 11.67,
    "rating": 81.09
+  },
+  "Seymour|5|FEARLESSMONARCH": {
+   "on": 1,
+   "t": 1797487596855,
+   "name": "Fearless Monarch",
+   "tab": 13,
+   "sp": 8,
+   "fair": 11.05,
+   "rating": 81.23
   }
  }
 }
