@@ -1,27 +1,27 @@
 {
- "started": "2026-12-17T17:45:25",
+ "started": "2026-12-17T18:07:02",
  "dates": [
   "2026-12-17",
   "2026-12-18",
   "2026-12-19"
  ],
- "reason": "Rockhampton scratched R5 #1",
+ "reason": "Warwick scratched R8 #12",
  "status": "ok",
  "acceptors": 545,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-19",
  "card_source": "toprate",
  "extract": "2026-12-16T21:25:29+00:00",
- "finished": "2026-12-17T18:05:53",
+ "finished": "2026-12-17T18:26:37",
  "going": {
   "Gosford": "Good 4",
   "Pinjarra Park": "Good 4",
   "Rockhampton": "Soft 6",
-  "Seymour": "Good 4",
+  "Seymour": "Good 3",
   "Queanbeyan": "Good 4",
   "Warwick": "Good 4"
  },
  "scratchings": 132,
  "dashboard": "toprate_week_v2_2026-12-17.html",
- "fingerprint": "edff8272c778"
+ "fingerprint": "dd9fd2751e2e"
 }
