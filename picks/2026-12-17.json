@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T04:16:02.034Z",
+ "saved": "2026-12-17T04:16:05.151Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -63,6 +63,15 @@
    "sp": 3,
    "fair": 3.65,
    "rating": 75.84
+  },
+  "Seymour|2|AERIALWONDER": {
+   "on": 1,
+   "t": 1797480962104,
+   "name": "Aerial Wonder",
+   "tab": 1,
+   "sp": 1.6,
+   "fair": 1.66,
+   "rating": 76.27
   }
  }
 }
