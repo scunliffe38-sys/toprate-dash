@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:07:48.231Z",
+ "saved": "2026-12-17T06:07:51.569Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -198,6 +198,24 @@
    "sp": 2.6,
    "fair": 3.59,
    "rating": 86.54
+  },
+  "Seymour|8|LAYLA": {
+   "on": 1,
+   "t": 1797487668529,
+   "name": "Layla",
+   "tab": 8,
+   "sp": 2.8,
+   "fair": 3.6,
+   "rating": 86.49
+  },
+  "Seymour|8|WHISKEYJOE": {
+   "on": 1,
+   "t": 1797487671313,
+   "name": "Whiskey Joe",
+   "tab": 5,
+   "sp": 5,
+   "fair": 5.48,
+   "rating": 85.31
   }
  }
 }
