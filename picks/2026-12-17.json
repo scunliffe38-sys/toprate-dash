@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:07:20.191Z",
+ "saved": "2026-12-17T06:07:28.315Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -153,6 +153,33 @@
    "sp": 5.5,
    "fair": 6.91,
    "rating": 84.29
+  },
+  "Seymour|7|EENYMEENY": {
+   "on": 1,
+   "t": 1797487640540,
+   "name": "Eeny Meeny",
+   "tab": 1,
+   "sp": 2.5,
+   "fair": 3.26,
+   "rating": 80.82
+  },
+  "Seymour|7|INVINCIBLELOVER": {
+   "on": 1,
+   "t": 1797487642908,
+   "name": "Invincible Lover",
+   "tab": 8,
+   "sp": 6,
+   "fair": 4.58,
+   "rating": 79.81
+  },
+  "Seymour|7|FLYINGAWASITA": {
+   "on": 1,
+   "t": 1797487645282,
+   "name": "Flying Awasita",
+   "tab": 5,
+   "sp": 5.5,
+   "fair": 7.05,
+   "rating": 78.64
   }
  }
 }
