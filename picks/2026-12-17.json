@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T08:22:27.570Z",
+ "saved": "2026-12-17T08:22:40.608Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -297,6 +297,24 @@
    "sp": null,
    "fair": 6.11,
    "rating": 78.99
+  },
+  "Pinjarra|6|SIRDUSKIN": {
+   "on": 1,
+   "t": 1797495757499,
+   "name": "Sir Duskin",
+   "tab": 2,
+   "sp": null,
+   "fair": 9.88,
+   "rating": 77.59
+  },
+  "Pinjarra|7|ASUMMERFLING": {
+   "on": 1,
+   "t": 1797495760334,
+   "name": "A Summer Fling",
+   "tab": 1,
+   "sp": null,
+   "fair": 1.63,
+   "rating": 85.95
   }
  }
 }
