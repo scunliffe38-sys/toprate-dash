@@ -1,19 +1,29 @@
 {
- "started": "2026-12-18T03:10:14",
+ "started": "2026-12-18T09:13:02",
  "dates": [
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21"
  ],
- "reason": "overnight harvest",
+ "reason": "retry: Kilcoy going Soft 5; Kilcoy scratched R1 #5/7/11, R2 #8/12/13/14/15, R3 #6/13, R4 #1/4/7/8/12/13, R5 #1/6/8/9/13, R6 #3/8/9/11/13, R7 #9/10/13/14/15; Gold Coast going Soft 5",
  "status": "ok",
  "acceptors": 903,
  "rider_share": 1.0,
- "extract_max_date": "2026-12-19",
+ "extract_max_date": "2026-12-21",
  "card_source": "toprate",
- "extract": "2026-12-17T16:08:34+00:00",
- "finished": "2026-12-18T04:10:53",
- "going": {},
- "scratchings": 0,
+ "extract": "2026-12-17T21:25:21+00:00",
+ "finished": "2026-12-18T09:35:52",
+ "going": {
+  "Cranbourne": "Good 4",
+  "Gold Coast": "Soft 5",
+  "Oakbank": "Good 4",
+  "Goulburn": "Good 4",
+  "Kilcoy": "Soft 5",
+  "Lismore": "Soft 5",
+  "Yarra Valley": "Good 4"
+ },
+ "scratchings": 210,
  "dashboard": "toprate_week_v2_2026-12-18.html",
- "fingerprint": "4d4331acc8cd"
+ "fingerprint": "90430c5e8079"
 }
