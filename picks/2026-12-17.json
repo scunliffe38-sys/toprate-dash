@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T04:11:09.969Z",
+ "saved": "2026-12-17T04:11:47.285Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -23,6 +23,15 @@
    "sp": 3.1,
    "fair": 8.78,
    "rating": 78.83
+  },
+  "Seymour|3|OTTOLENGHI": {
+   "on": 1,
+   "t": 1797480703961,
+   "name": "Ottolenghi",
+   "tab": 12,
+   "sp": 2.6,
+   "fair": 2.08,
+   "rating": 85.18
   }
  }
 }
