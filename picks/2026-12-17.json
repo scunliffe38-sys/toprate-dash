@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:08:05.429Z",
+ "saved": "2026-12-17T06:08:19.322Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -225,6 +225,15 @@
    "sp": 13,
    "fair": 10.98,
    "rating": 83.36
+  },
+  "Seymour|8|YUKAINA": {
+   "on": 1,
+   "t": 1797487696296,
+   "name": "Yukaina",
+   "tab": 2,
+   "sp": 8,
+   "fair": 14,
+   "rating": 82.68
   }
  }
 }
