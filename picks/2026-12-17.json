@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:06:52.970Z",
+ "saved": "2026-12-17T06:06:58.240Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -135,6 +135,15 @@
    "sp": 2.9,
    "fair": 3.06,
    "rating": 86.78
+  },
+  "Seymour|6|HEIWANATAMASHI": {
+   "on": 1,
+   "t": 1797487615188,
+   "name": "Heiwana Tamashi",
+   "tab": 1,
+   "sp": 4,
+   "fair": 5.2,
+   "rating": 85.15
   }
  }
 }
