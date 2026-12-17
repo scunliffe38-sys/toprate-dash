@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:08:19.322Z",
+ "saved": "2026-12-17T08:21:12.855Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -234,6 +234,15 @@
    "sp": 8,
    "fair": 14,
    "rating": 82.68
+  },
+  "Pinjarra|5|BRAZENBUTCHER": {
+   "on": 1,
+   "t": 1797495669763,
+   "name": "Brazen Butcher",
+   "tab": 4,
+   "sp": null,
+   "fair": 3,
+   "rating": 84.92
   }
  }
 }
