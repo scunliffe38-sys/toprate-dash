@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:06:05.655Z",
+ "saved": "2026-12-17T06:06:19.358Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -90,6 +90,15 @@
    "sp": 4,
    "fair": 8.14,
    "rating": 82.1
+  },
+  "Seymour|5|SUBSCRIPTION": {
+   "on": 1,
+   "t": 1797487576259,
+   "name": "Subscription",
+   "tab": 7,
+   "sp": 12,
+   "fair": 13.53,
+   "rating": 80.68
   }
  }
 }
