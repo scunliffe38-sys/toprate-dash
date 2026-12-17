@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:06:19.358Z",
+ "saved": "2026-12-17T06:06:35.033Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -99,6 +99,15 @@
    "sp": 12,
    "fair": 13.53,
    "rating": 80.68
+  },
+  "Seymour|5|FRENCHGIFT": {
+   "on": 1,
+   "t": 1797487591934,
+   "name": "French Gift",
+   "tab": 4,
+   "sp": 10,
+   "fair": 11.67,
+   "rating": 81.09
   }
  }
 }
