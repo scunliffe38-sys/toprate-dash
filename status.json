@@ -1,27 +1,19 @@
 {
- "started": "2026-12-17T20:01:05",
+ "started": "2026-12-18T03:10:14",
  "dates": [
-  "2026-12-17",
   "2026-12-18",
   "2026-12-19"
  ],
- "reason": "Pinjarra Park Good 4 -> Good 3",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 545,
+ "acceptors": 903,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-19",
  "card_source": "toprate",
- "extract": "2026-12-16T21:25:29+00:00",
- "finished": "2026-12-17T20:20:51",
- "going": {
-  "Gosford": "Good 4",
-  "Pinjarra Park": "Good 3",
-  "Rockhampton": "Soft 6",
-  "Seymour": "Good 3",
-  "Queanbeyan": "Good 4",
-  "Warwick": "Good 4"
- },
- "scratchings": 132,
- "dashboard": "toprate_week_v2_2026-12-17.html",
- "fingerprint": "65b229dedaa3"
+ "extract": "2026-12-17T16:08:34+00:00",
+ "finished": "2026-12-18T04:10:53",
+ "going": {},
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-18.html",
+ "fingerprint": "4d4331acc8cd"
 }
