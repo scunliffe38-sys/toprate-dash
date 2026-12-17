@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:06:39.878Z",
+ "saved": "2026-12-17T06:06:46.517Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -117,6 +117,15 @@
    "sp": 8,
    "fair": 11.05,
    "rating": 81.23
+  },
+  "Seymour|5|THEREWEREROSES": {
+   "on": 1,
+   "t": 1797487603481,
+   "name": "There Were Roses",
+   "tab": 10,
+   "sp": 7,
+   "fair": 6.92,
+   "rating": 82.55
   }
  }
 }
