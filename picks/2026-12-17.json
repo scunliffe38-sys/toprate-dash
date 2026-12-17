@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T08:24:20.934Z",
+ "saved": "2026-12-17T08:24:24.196Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -324,6 +324,15 @@
    "sp": null,
    "fair": 2.43,
    "rating": 75.36
+  },
+  "Pinjarra|4|AIRTERJUN": {
+   "on": 1,
+   "t": 1797495860976,
+   "name": "Air Terjun",
+   "tab": 10,
+   "sp": null,
+   "fair": 6.73,
+   "rating": 72.73
   }
  }
 }
