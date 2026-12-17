@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T08:25:44.431Z",
+ "saved": "2026-12-17T08:27:26.229Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -342,6 +342,15 @@
    "sp": null,
    "fair": 14.39,
    "rating": 70.8
+  },
+  "Pinjarra|4|BAMBINOCHINO": {
+   "on": 1,
+   "t": 1797496042720,
+   "name": "Bambino Chino",
+   "tab": 8,
+   "sp": null,
+   "fair": 24.45,
+   "rating": 69.45
   }
  }
 }
