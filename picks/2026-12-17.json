@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "saved": "2026-12-17T06:07:51.569Z",
+ "saved": "2026-12-17T06:08:05.429Z",
  "picks": {
   "Seymour|1|MAJESTICSON": {
    "on": 1,
@@ -216,6 +216,15 @@
    "sp": 5,
    "fair": 5.48,
    "rating": 85.31
+  },
+  "Seymour|8|BONUSSEASON": {
+   "on": 1,
+   "t": 1797487682400,
+   "name": "Bonus Season",
+   "tab": 10,
+   "sp": 13,
+   "fair": 10.98,
+   "rating": 83.36
   }
  }
 }
