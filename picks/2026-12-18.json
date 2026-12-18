@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:49:58.081Z",
+ "saved": "2026-12-18T08:51:56.959Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -607,6 +607,51 @@
    "sp": 2.9,
    "fair": 5.08,
    "rating": 80.58
+  },
+  "Cranbourne|7|NAVYHEART": {
+   "on": 1,
+   "t": 1797583908222,
+   "name": "Navy Heart",
+   "tab": 5,
+   "sp": 3.1,
+   "fair": 5.46,
+   "rating": 84.22
+  },
+  "Cranbourne|7|KURAKKA": {
+   "on": 1,
+   "t": 1797583910235,
+   "name": "Kurakka",
+   "tab": 2,
+   "sp": 6.5,
+   "fair": 5.83,
+   "rating": 84.09
+  },
+  "Cranbourne|7|SLANE": {
+   "on": 1,
+   "t": 1797583911352,
+   "name": "Slane",
+   "tab": 1,
+   "sp": 7.5,
+   "fair": 7.43,
+   "rating": 83.37
+  },
+  "Cranbourne|7|IRONLEGACY": {
+   "on": 1,
+   "t": 1797583912678,
+   "name": "Iron Legacy",
+   "tab": 7,
+   "sp": 12,
+   "fair": 8.97,
+   "rating": 82.88
+  },
+  "Cranbourne|7|AVENUES": {
+   "on": 1,
+   "t": 1797583913873,
+   "name": "Avenues",
+   "tab": 3,
+   "sp": 9,
+   "fair": 9.75,
+   "rating": 82.63
   }
  }
 }
