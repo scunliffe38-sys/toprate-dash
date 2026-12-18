@@ -1,19 +1,19 @@
 {
- "started": "2026-12-18T12:02:18",
+ "started": "2026-12-18T13:02:15",
  "dates": [
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21"
  ],
- "reason": "Yarra Valley scratched R1 #3",
+ "reason": "Lismore Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 903,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-21",
  "card_source": "toprate",
  "extract": "2026-12-17T21:25:21+00:00",
- "finished": "2026-12-18T12:23:52",
+ "finished": "2026-12-18T13:23:24",
  "going": {
   "Canterbury": "Good 4",
   "Cranbourne": "Good 4",
@@ -22,10 +22,10 @@
   "Oakbank": "Good 4",
   "Goulburn": "Good 4",
   "Kilcoy": "Soft 5",
-  "Lismore": "Soft 5",
+  "Lismore": "Good 4",
   "Yarra Valley": "Good 4"
  },
  "scratchings": 221,
  "dashboard": "toprate_week_v2_2026-12-18.html",
- "fingerprint": "6f9d2aef0e20"
+ "fingerprint": "827fbf7d3313"
 }
