@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T06:52:17.607Z",
+ "saved": "2026-12-18T06:52:25.510Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -235,6 +235,42 @@
    "sp": 5.5,
    "fair": 5.97,
    "rating": 69.32
+  },
+  "Cranbourne|3|TRANSIENCE": {
+   "on": 1,
+   "t": 1797576737675,
+   "name": "Transience",
+   "tab": 12,
+   "sp": 5,
+   "fair": 6.79,
+   "rating": 68.94
+  },
+  "Cranbourne|3|BLAZINGACE": {
+   "on": 1,
+   "t": 1797576738223,
+   "name": "Blazing Ace",
+   "tab": 10,
+   "sp": 4.4,
+   "fair": 6.67,
+   "rating": 69.02
+  },
+  "Cranbourne|4|FORTROCK": {
+   "on": 1,
+   "t": 1797576740665,
+   "name": "Fort Rock",
+   "tab": 6,
+   "sp": 2.7,
+   "fair": 2.49,
+   "rating": 80.86
+  },
+  "Cranbourne|4|THINKYAHOT": {
+   "on": 1,
+   "t": 1797576742467,
+   "name": "Thinkyahot",
+   "tab": 5,
+   "sp": 3.1,
+   "fair": 4.74,
+   "rating": 78.82
   }
  }
 }
