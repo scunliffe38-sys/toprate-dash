@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-18T23:42:58.798Z",
+ "saved": "2026-12-18T23:43:03.467Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -82,6 +82,15 @@
    "sp": 2.2,
    "fair": 2.85,
    "rating": 91.23
+  },
+  "Sandown|2|LOFTVEGA": {
+   "on": 1,
+   "t": 1797637380695,
+   "name": "Loft Vega",
+   "tab": 11,
+   "sp": 2.8,
+   "fair": 4.44,
+   "rating": 90.14
   }
  }
 }
