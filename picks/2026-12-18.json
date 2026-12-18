@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:52:15.604Z",
+ "saved": "2026-12-18T08:52:20.151Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -706,6 +706,15 @@
    "sp": 4.8,
    "fair": 4.77,
    "rating": 83.24
+  },
+  "Cranbourne|9|INCOHERENT": {
+   "on": 1,
+   "t": 1797583937060,
+   "name": "Incoherent",
+   "tab": 9,
+   "sp": 4.8,
+   "fair": 9.65,
+   "rating": 81.18
   }
  }
 }
