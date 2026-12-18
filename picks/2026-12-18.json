@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:34:35.449Z",
+ "saved": "2026-12-18T08:34:40.945Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -496,6 +496,15 @@
    "sp": 2.45,
    "fair": 6.15,
    "rating": 90.76
+  },
+  "Gold Coast|6|HOMESIREN": {
+   "on": 1,
+   "t": 1797582877758,
+   "name": "Home Siren",
+   "tab": 10,
+   "sp": 13,
+   "fair": 6.85,
+   "rating": 90.44
   }
  }
 }
