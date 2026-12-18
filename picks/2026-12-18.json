@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:45:13.197Z",
+ "saved": "2026-12-18T08:48:26.659Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -466,13 +466,8 @@
    "rating": 77.2
   },
   "Gold Coast|6|PRIORYPARK": {
-   "on": 1,
-   "t": 1797582870719,
-   "name": "Priory Park",
-   "tab": 3,
-   "sp": 6.5,
-   "fair": 4.94,
-   "rating": 91.35
+   "on": 0,
+   "t": 1797583703281
   },
   "Gold Coast|6|HALFPIPE": {
    "on": 1,
