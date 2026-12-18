@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T01:51:30.552Z",
+ "saved": "2026-12-18T01:51:40.496Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -19,6 +19,15 @@
    "sp": null,
    "fair": 3.21,
    "rating": 77.15
+  },
+  "Yarra Glen|3|SOURCEOFDELIGHT": {
+   "on": 1,
+   "t": 1797558697423,
+   "name": "Source Of Delight",
+   "tab": 5,
+   "sp": null,
+   "fair": 2.21,
+   "rating": 75.89
   }
  }
 }
