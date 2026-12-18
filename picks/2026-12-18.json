@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:52:06.850Z",
+ "saved": "2026-12-18T08:52:09.959Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -688,6 +688,15 @@
    "sp": 5,
    "fair": 5.89,
    "rating": 82.7
+  },
+  "Cranbourne|9|ASTIQUER": {
+   "on": 1,
+   "t": 1797583929836,
+   "name": "Astiquer",
+   "tab": 8,
+   "sp": 2.65,
+   "fair": 3.05,
+   "rating": 84.67
   }
  }
 }
