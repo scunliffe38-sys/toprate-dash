@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-18T23:44:25.829Z",
+ "saved": "2026-12-18T23:44:38.733Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -190,6 +190,24 @@
    "sp": 6,
    "fair": 4.92,
    "rating": 93.98
+  },
+  "Randwick|6|DONATELLO": {
+   "on": 1,
+   "t": 1797637473976,
+   "name": "Donatello",
+   "tab": 1,
+   "sp": 5,
+   "fair": 4.63,
+   "rating": 92.16
+  },
+  "Randwick|6|LAMORRA": {
+   "on": 1,
+   "t": 1797637475600,
+   "name": "La Morra",
+   "tab": 4,
+   "sp": 4.8,
+   "fair": 5.12,
+   "rating": 91.86
   }
  }
 }
