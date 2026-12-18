@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-18T23:44:42.500Z",
+ "saved": "2026-12-18T23:44:44.999Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -217,6 +217,15 @@
    "sp": 3.7,
    "fair": 5.29,
    "rating": 91.78
+  },
+  "Randwick|6|CABBUCIO": {
+   "on": 1,
+   "t": 1797637482622,
+   "name": "Cabbucio",
+   "tab": 11,
+   "sp": 5.5,
+   "fair": 7.35,
+   "rating": 90.92
   }
  }
 }
