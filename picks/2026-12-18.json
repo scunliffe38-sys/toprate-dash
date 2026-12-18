@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T07:14:44.732Z",
+ "saved": "2026-12-18T07:14:47.925Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -433,6 +433,15 @@
    "sp": 9.5,
    "fair": 7.06,
    "rating": 82.76
+  },
+  "Gold Coast|4|DUROVA": {
+   "on": 1,
+   "t": 1797578084893,
+   "name": "Durova",
+   "tab": 1,
+   "sp": 11,
+   "fair": 8.04,
+   "rating": 82.4
   }
  }
 }
