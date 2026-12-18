@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:34:40.945Z",
+ "saved": "2026-12-18T08:34:53.680Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -505,6 +505,24 @@
    "sp": 13,
    "fair": 6.85,
    "rating": 90.44
+  },
+  "Gold Coast|6|LADYCATALINA": {
+   "on": 1,
+   "t": 1797582890456,
+   "name": "Lady Catalina",
+   "tab": 1,
+   "sp": 9,
+   "fair": 10.21,
+   "rating": 89.31
+  },
+  "Gold Coast|7|KOKATAHI": {
+   "on": 1,
+   "t": 1797582893523,
+   "name": "Kokatahi",
+   "tab": 9,
+   "sp": 4,
+   "fair": 5.31,
+   "rating": 91.79
   }
  }
 }
