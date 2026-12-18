@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-18T23:44:06.024Z",
+ "saved": "2026-12-18T23:44:09.718Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -118,6 +118,15 @@
    "sp": 7.5,
    "fair": 6.35,
    "rating": 86.66
+  },
+  "Randwick|3|WILDCOURAGE": {
+   "on": 1,
+   "t": 1797637446389,
+   "name": "Wild Courage",
+   "tab": 5,
+   "sp": 5.5,
+   "fair": 6.48,
+   "rating": 86.6
   }
  }
 }
