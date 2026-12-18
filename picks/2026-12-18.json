@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T06:52:08.672Z",
+ "saved": "2026-12-18T06:52:17.607Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -208,6 +208,33 @@
    "sp": 2.5,
    "fair": 2.65,
    "rating": 78.17
+  },
+  "Cranbourne|2|IDMISTON": {
+   "on": 1,
+   "t": 1797576730514,
+   "name": "Idmiston",
+   "tab": 6,
+   "sp": 3.6,
+   "fair": 2.94,
+   "rating": 77.79
+  },
+  "Cranbourne|3|FEARTHEIMPACT": {
+   "on": 1,
+   "t": 1797576732498,
+   "name": "Fear The Impact",
+   "tab": 1,
+   "sp": 1.95,
+   "fair": 2.81,
+   "rating": 71.62
+  },
+  "Cranbourne|3|DISSIDENTWOODS": {
+   "on": 1,
+   "t": 1797576734532,
+   "name": "Dissident Woods",
+   "tab": 5,
+   "sp": 5.5,
+   "fair": 5.97,
+   "rating": 69.32
   }
  }
 }
