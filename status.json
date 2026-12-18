@@ -1,31 +1,31 @@
 {
- "started": "2026-12-18T18:07:02",
+ "started": "2026-12-18T18:30:29",
  "dates": [
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21"
  ],
- "reason": "Cranbourne Good 4 -> Good 3",
+ "reason": "Gold Coast scratched R1 #1; Cranbourne scratched R2 #1/4",
  "status": "ok",
  "acceptors": 903,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-21",
  "card_source": "toprate",
  "extract": "2026-12-17T21:25:21+00:00",
- "finished": "2026-12-18T18:27:06",
+ "finished": "2026-12-18T18:50:53",
  "going": {
   "Canterbury": "Good 4",
   "Cranbourne": "Good 3",
   "Devonport": "Synthetic",
   "Gold Coast": "Soft 5",
-  "Oakbank": "Good 4",
+  "Oakbank": "Good 3",
   "Goulburn": "Good 4",
   "Kilcoy": "Soft 5",
   "Lismore": "Good 4",
   "Yarra Valley": "Good 4"
  },
- "scratchings": 228,
+ "scratchings": 231,
  "dashboard": "toprate_week_v2_2026-12-18.html",
- "fingerprint": "8df4ac5b13a9"
+ "fingerprint": "3f8d65c5d3fa"
 }
