@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:34:27.670Z",
+ "saved": "2026-12-18T08:34:35.449Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -469,6 +469,33 @@
    "sp": 4.2,
    "fair": 4.94,
    "rating": 77.2
+  },
+  "Gold Coast|6|PRIORYPARK": {
+   "on": 1,
+   "t": 1797582870719,
+   "name": "Priory Park",
+   "tab": 3,
+   "sp": 6.5,
+   "fair": 4.94,
+   "rating": 91.35
+  },
+  "Gold Coast|6|HALFPIPE": {
+   "on": 1,
+   "t": 1797582872274,
+   "name": "Half Pipe",
+   "tab": 2,
+   "sp": 3.2,
+   "fair": 5.62,
+   "rating": 90.98
+  },
+  "Gold Coast|6|REVOLINA": {
+   "on": 1,
+   "t": 1797582875375,
+   "name": "Revolina",
+   "tab": 7,
+   "sp": 2.45,
+   "fair": 6.15,
+   "rating": 90.76
   }
  }
 }
