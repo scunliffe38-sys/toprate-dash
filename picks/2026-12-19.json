@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-18T23:42:05.682Z",
+ "saved": "2026-12-18T23:42:10.554Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -10,6 +10,24 @@
    "sp": 3.2,
    "fair": 3.38,
    "rating": 90.19
+  },
+  "Sandown|6|CARRIEDO": {
+   "on": 1,
+   "t": 1797637325971,
+   "name": "Carriedo",
+   "tab": 4,
+   "sp": 3.1,
+   "fair": 2.8,
+   "rating": 93.72
+  },
+  "Sandown|6|OURJUSTIFY": {
+   "on": 1,
+   "t": 1797637327111,
+   "name": "Our Justify",
+   "tab": 5,
+   "sp": 5,
+   "fair": 6.42,
+   "rating": 91.46
   }
  }
 }
