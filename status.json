@@ -1,27 +1,32 @@
 {
- "started": "2026-12-19T03:10:30",
+ "started": "2026-12-19T09:12:02",
  "dates": [
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
- "reason": "overnight harvest",
+ "reason": "retry: Moree going Good 4; Moree scratched R1 #6, R2 #2/5, R4 #6, R6 #3; Chinchilla scratched R1 #5/6/8/13/14, R2 #6/7/8/9, R4 #3/10, R5 #1/4/8, R6 #3/7/8/9/13; Narrogin scratched ",
  "status": "ok",
  "acceptors": 1408,
  "rider_share": 1.0,
- "extract_max_date": "2026-12-21",
+ "extract_max_date": "2026-12-22",
  "card_source": "toprate",
- "extract": "2026-12-18T16:08:39+00:00",
- "finished": "2026-12-19T04:31:46",
+ "extract": "2026-12-18T21:24:43+00:00",
+ "finished": "2026-12-19T09:35:48",
  "going": {
   "Ascot": "Soft 5",
   "Eagle Farm": "Soft 5",
   "Murray Bridge": "Good 4",
   "Narrogin": "Good 3",
-  "Randwick": "Good 4",
-  "Sandown": "Good 4"
+  "Randwick": "Soft 6",
+  "Sandown": "Good 4",
+  "Colac": "Good 4",
+  "Dubbo": "Soft 7",
+  "Moree": "Good 4",
+  "Wyong": "Soft 5"
  },
- "scratchings": 0,
+ "scratchings": 216,
  "dashboard": "toprate_week_v2_2026-12-19.html",
- "fingerprint": "614bf115d98a"
+ "fingerprint": "7feaaf7000dc"
 }
