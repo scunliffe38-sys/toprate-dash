@@ -1,19 +1,19 @@
 {
- "started": "2026-12-18T19:13:02",
+ "started": "2026-12-18T22:15:20",
  "dates": [
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21"
  ],
- "reason": "Cranbourne scratched R7 #6",
+ "reason": "Gold Coast scratched R8 #5",
  "status": "ok",
  "acceptors": 903,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-21",
  "card_source": "toprate",
  "extract": "2026-12-17T21:25:21+00:00",
- "finished": "2026-12-18T19:33:12",
+ "finished": "2026-12-18T22:35:29",
  "going": {
   "Canterbury": "Good 4",
   "Cranbourne": "Good 3",
@@ -25,7 +25,7 @@
   "Lismore": "Good 4",
   "Yarra Valley": "Good 4"
  },
- "scratchings": 232,
+ "scratchings": 233,
  "dashboard": "toprate_week_v2_2026-12-18.html",
- "fingerprint": "cf6a5e59cc47"
+ "fingerprint": "14e974dbf395"
 }
