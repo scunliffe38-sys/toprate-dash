@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T01:54:38.897Z",
+ "saved": "2026-12-18T01:56:06.883Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -46,6 +46,24 @@
    "sp": null,
    "fair": 47.87,
    "rating": 68.12
+  },
+  "Yarra Glen|5|OURPIERRO": {
+   "on": 1,
+   "t": 1797558961947,
+   "name": "Our Pierro",
+   "tab": 2,
+   "sp": null,
+   "fair": 1.78,
+   "rating": 81.74
+  },
+  "Yarra Glen|5|OURSMOKESHOW": {
+   "on": 1,
+   "t": 1797558963568,
+   "name": "Our Smokeshow",
+   "tab": 4,
+   "sp": null,
+   "fair": 9.02,
+   "rating": 77.4
   }
  }
 }
