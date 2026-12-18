@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-18T23:42:55.152Z",
+ "saved": "2026-12-18T23:42:58.798Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -64,6 +64,24 @@
    "sp": 2.7,
    "fair": 2.83,
    "rating": 95.62
+  },
+  "Sandown|3|NOFUSS": {
+   "on": 1,
+   "t": 1797637376259,
+   "name": "No Fuss",
+   "tab": 7,
+   "sp": 3.2,
+   "fair": 6.48,
+   "rating": 93.51
+  },
+  "Sandown|2|GAZERATI": {
+   "on": 1,
+   "t": 1797637378592,
+   "name": "Gazerati",
+   "tab": 8,
+   "sp": 2.2,
+   "fair": 2.85,
+   "rating": 91.23
   }
  }
 }
