@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:35:02.791Z",
+ "saved": "2026-12-18T08:35:11.905Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -541,6 +541,15 @@
    "sp": 6,
    "fair": 5.82,
    "rating": 91.54
+  },
+  "Gold Coast|8|SWINGSTATE": {
+   "on": 1,
+   "t": 1797582908609,
+   "name": "Swing State",
+   "tab": 5,
+   "sp": 4.4,
+   "fair": 2.69,
+   "rating": 88.09
   }
  }
 }
