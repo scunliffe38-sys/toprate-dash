@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T07:14:35.351Z",
+ "saved": "2026-12-18T07:14:40.375Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -406,6 +406,15 @@
    "sp": 5,
    "fair": 5.35,
    "rating": 92.27
+  },
+  "Gold Coast|4|FROSTNIP": {
+   "on": 1,
+   "t": 1797578077272,
+   "name": "Frostnip",
+   "tab": 8,
+   "sp": 3.7,
+   "fair": 3.65,
+   "rating": 84.55
   }
  }
 }
