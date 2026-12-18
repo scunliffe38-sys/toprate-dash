@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T07:14:08.516Z",
+ "saved": "2026-12-18T07:14:11.186Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -325,6 +325,15 @@
    "sp": 5.5,
    "fair": 5.12,
    "rating": 74.84
+  },
+  "Gold Coast|1|AFTERAWHILE": {
+   "on": 1,
+   "t": 1797578051131,
+   "name": "After A While",
+   "tab": 3,
+   "sp": 4.6,
+   "fair": 7.15,
+   "rating": 74.1
   }
  }
 }
