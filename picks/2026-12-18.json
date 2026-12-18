@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-18",
+ "saved": "2026-12-18T01:51:30.552Z",
+ "picks": {
+  "Yarra Glen|2|MARBLES": {
+   "on": 1,
+   "t": 1797558686970,
+   "name": "Marbles",
+   "tab": 10,
+   "sp": null,
+   "fair": 3,
+   "rating": 77.39
+  },
+  "Yarra Glen|2|DIVINEBELLINI": {
+   "on": 1,
+   "t": 1797558688035,
+   "name": "Divine Bellini",
+   "tab": 2,
+   "sp": null,
+   "fair": 3.21,
+   "rating": 77.15
+  }
+ }
+}
