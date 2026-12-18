@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:51:56.959Z",
+ "saved": "2026-12-18T08:52:00.544Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -652,6 +652,15 @@
    "sp": 9,
    "fair": 9.75,
    "rating": 82.63
+  },
+  "Cranbourne|7|MAPUTO": {
+   "on": 1,
+   "t": 1797583917393,
+   "name": "Maputo",
+   "tab": 8,
+   "sp": 5,
+   "fair": 12.01,
+   "rating": 82.07
   }
  }
 }
