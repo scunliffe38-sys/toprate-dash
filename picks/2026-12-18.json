@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T07:14:25.425Z",
+ "saved": "2026-12-18T07:14:35.351Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -379,6 +379,33 @@
    "sp": 11,
    "fair": 7.42,
    "rating": 81.6
+  },
+  "Gold Coast|3|SHAKO": {
+   "on": 1,
+   "t": 1797578068722,
+   "name": "Shako",
+   "tab": 10,
+   "sp": 4.6,
+   "fair": 4.59,
+   "rating": 92.72
+  },
+  "Gold Coast|3|BLAZINGHARRY": {
+   "on": 1,
+   "t": 1797578070854,
+   "name": "Blazing Harry",
+   "tab": 3,
+   "sp": 3.9,
+   "fair": 5.22,
+   "rating": 92.35
+  },
+  "Gold Coast|3|POCKETFULL": {
+   "on": 1,
+   "t": 1797578072243,
+   "name": "Pocket Full",
+   "tab": 9,
+   "sp": 5,
+   "fair": 5.35,
+   "rating": 92.27
   }
  }
 }
