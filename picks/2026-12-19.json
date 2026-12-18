@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-18T23:43:03.467Z",
+ "saved": "2026-12-18T23:44:06.024Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -91,6 +91,33 @@
    "sp": 2.8,
    "fair": 4.44,
    "rating": 90.14
+  },
+  "Randwick|3|WARBANNER": {
+   "on": 1,
+   "t": 1797637440876,
+   "name": "War Banner",
+   "tab": 7,
+   "sp": 2.05,
+   "fair": 3.28,
+   "rating": 88.76
+  },
+  "Randwick|3|EXTREMELYCHIC": {
+   "on": 1,
+   "t": 1797637442838,
+   "name": "Extremely Chic",
+   "tab": 6,
+   "sp": 3.6,
+   "fair": 3.57,
+   "rating": 88.46
+  },
+  "Randwick|3|BREAKOUT": {
+   "on": 1,
+   "t": 1797637445448,
+   "name": "Breakout",
+   "tab": 4,
+   "sp": 7.5,
+   "fair": 6.35,
+   "rating": 86.66
   }
  }
 }
