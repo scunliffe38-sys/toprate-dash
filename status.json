@@ -1,31 +1,27 @@
 {
- "started": "2026-12-18T22:15:20",
+ "started": "2026-12-19T03:10:30",
  "dates": [
-  "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21"
  ],
- "reason": "Gold Coast scratched R8 #5",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 903,
+ "acceptors": 1408,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-21",
  "card_source": "toprate",
- "extract": "2026-12-17T21:25:21+00:00",
- "finished": "2026-12-18T22:35:29",
+ "extract": "2026-12-18T16:08:39+00:00",
+ "finished": "2026-12-19T04:31:46",
  "going": {
-  "Canterbury": "Good 4",
-  "Cranbourne": "Good 3",
-  "Devonport": "Synthetic",
-  "Gold Coast": "Soft 5",
-  "Oakbank": "Good 3",
-  "Goulburn": "Good 4",
-  "Kilcoy": "Soft 5",
-  "Lismore": "Good 4",
-  "Yarra Valley": "Good 4"
+  "Ascot": "Soft 5",
+  "Eagle Farm": "Soft 5",
+  "Murray Bridge": "Good 4",
+  "Narrogin": "Good 3",
+  "Randwick": "Good 4",
+  "Sandown": "Good 4"
  },
- "scratchings": 233,
- "dashboard": "toprate_week_v2_2026-12-18.html",
- "fingerprint": "14e974dbf395"
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-19.html",
+ "fingerprint": "614bf115d98a"
 }
