@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T04:11:04.136Z",
+ "saved": "2026-12-18T04:11:31.000Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -136,6 +136,15 @@
    "sp": null,
    "fair": 2.74,
    "rating": 81.01
+  },
+  "Yarra Glen|7|SWEATERGIRL": {
+   "on": 1,
+   "t": 1797567087924,
+   "name": "Sweater Girl",
+   "tab": 11,
+   "sp": null,
+   "fair": 8.9,
+   "rating": 77.82
   }
  }
 }
