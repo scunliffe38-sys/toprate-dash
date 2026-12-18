@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T07:14:18.728Z",
+ "saved": "2026-12-18T07:14:25.425Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -361,6 +361,24 @@
    "sp": 1.6,
    "fair": 3.21,
    "rating": 83.84
+  },
+  "Gold Coast|2|BLACKSMITH": {
+   "on": 1,
+   "t": 1797578061017,
+   "name": "Blacksmith",
+   "tab": 4,
+   "sp": 10,
+   "fair": 6.05,
+   "rating": 82.2
+  },
+  "Gold Coast|2|DUKEOFALBEMARLE": {
+   "on": 1,
+   "t": 1797578062241,
+   "name": "Duke Of Albemarle",
+   "tab": 5,
+   "sp": 11,
+   "fair": 7.42,
+   "rating": 81.6
   }
  }
 }
