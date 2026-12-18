@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:52:00.544Z",
+ "saved": "2026-12-18T08:52:06.850Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -661,6 +661,33 @@
    "sp": 5,
    "fair": 12.01,
    "rating": 82.07
+  },
+  "Cranbourne|8|ALLWONGROAD": {
+   "on": 1,
+   "t": 1797583922142,
+   "name": "All Wong Road",
+   "tab": 10,
+   "sp": 2.1,
+   "fair": 3.39,
+   "rating": 84.52
+  },
+  "Cranbourne|8|CANTBEREEL": {
+   "on": 1,
+   "t": 1797583923622,
+   "name": "Can't Be Reel",
+   "tab": 2,
+   "sp": 3.4,
+   "fair": 3.98,
+   "rating": 83.95
+  },
+  "Cranbourne|8|DEADLYFORCE": {
+   "on": 1,
+   "t": 1797583926697,
+   "name": "Deadly Force",
+   "tab": 3,
+   "sp": 5,
+   "fair": 5.89,
+   "rating": 82.7
   }
  }
 }
