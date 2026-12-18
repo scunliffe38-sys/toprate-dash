@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T07:14:47.925Z",
+ "saved": "2026-12-18T08:34:18.964Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -442,6 +442,15 @@
    "sp": 11,
    "fair": 8.04,
    "rating": 82.4
+  },
+  "Gold Coast|5|INZAIRE": {
+   "on": 1,
+   "t": 1797582855623,
+   "name": "Inzaire",
+   "tab": 2,
+   "sp": 3,
+   "fair": 3.87,
+   "rating": 77.89
   }
  }
 }
