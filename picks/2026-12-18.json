@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T07:14:40.375Z",
+ "saved": "2026-12-18T07:14:44.732Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -415,6 +415,24 @@
    "sp": 3.7,
    "fair": 3.65,
    "rating": 84.55
+  },
+  "Gold Coast|4|STEFFIELECTRICA": {
+   "on": 1,
+   "t": 1797578080623,
+   "name": "Steffi Electrica",
+   "tab": 12,
+   "sp": 4.4,
+   "fair": 5.92,
+   "rating": 83.22
+  },
+  "Gold Coast|4|LUVAFLUTTA": {
+   "on": 1,
+   "t": 1797578081483,
+   "name": "Luva Flutta",
+   "tab": 9,
+   "sp": 9.5,
+   "fair": 7.06,
+   "rating": 82.76
   }
  }
 }
