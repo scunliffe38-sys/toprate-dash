@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-18T23:44:38.733Z",
+ "saved": "2026-12-18T23:44:42.500Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -208,6 +208,15 @@
    "sp": 4.8,
    "fair": 5.12,
    "rating": 91.86
+  },
+  "Randwick|6|HALLOWEDHALLS": {
+   "on": 1,
+   "t": 1797637479399,
+   "name": "Hallowed Halls",
+   "tab": 3,
+   "sp": 3.7,
+   "fair": 5.29,
+   "rating": 91.78
   }
  }
 }
