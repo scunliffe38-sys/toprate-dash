@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:34:58.486Z",
+ "saved": "2026-12-18T08:35:02.791Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -532,6 +532,15 @@
    "sp": 3.4,
    "fair": 5.53,
    "rating": 91.68
+  },
+  "Gold Coast|7|ASTERNEFFORT": {
+   "on": 1,
+   "t": 1797582899546,
+   "name": "Astern Effort",
+   "tab": 11,
+   "sp": 6,
+   "fair": 5.82,
+   "rating": 91.54
   }
  }
 }
