@@ -1,19 +1,19 @@
 {
- "started": "2026-12-19T10:01:36",
+ "started": "2026-12-19T08:26:29",
  "dates": [
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
   "2026-12-22"
  ],
- "reason": "Chinchilla going Good 3; Pioneer Park going Good; Pioneer Park scratched R1 #2/10; Eagle Farm Soft 5 -> Good 4; Eagle Farm scratched R1 #3/9, R2 #15, R3 #13, R4 #14, R5 #5, R6 #6, ",
+ "reason": "morning harvest",
  "status": "ok",
  "acceptors": 1408,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-22",
  "card_source": "toprate",
  "extract": "2026-12-18T21:24:43+00:00",
- "finished": "2026-12-19T10:25:03",
+ "finished": "2026-12-19T10:29:25",
  "going": {
   "Ascot": "Soft 5",
   "Eagle Farm": "Good 4",
@@ -32,5 +32,5 @@
  },
  "scratchings": 246,
  "dashboard": "toprate_week_v2_2026-12-19.html",
- "fingerprint": "1a8ed4b56098"
+ "fingerprint": "90f0977a8010"
 }
