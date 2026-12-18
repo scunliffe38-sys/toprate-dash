@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:48:41.893Z",
+ "saved": "2026-12-18T08:48:48.143Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -571,6 +571,15 @@
    "sp": 26,
    "fair": 39.71,
    "rating": 71.31
+  },
+  "Gold Coast|7|WORTHYENUFF": {
+   "on": 1,
+   "t": 1797583725034,
+   "name": "Worthy Enuff",
+   "tab": 6,
+   "sp": 8,
+   "fair": 6.29,
+   "rating": 91.34
   }
  }
 }
