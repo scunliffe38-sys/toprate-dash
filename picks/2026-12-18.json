@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T04:10:25.669Z",
+ "saved": "2026-12-18T04:10:38.957Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -118,6 +118,15 @@
    "sp": null,
    "fair": 13.88,
    "rating": 76.65
+  },
+  "Yarra Glen|6|THEBANTAM": {
+   "on": 1,
+   "t": 1797567035918,
+   "name": "The Bantam",
+   "tab": 13,
+   "sp": null,
+   "fair": 15.04,
+   "rating": 76.41
   }
  }
 }
