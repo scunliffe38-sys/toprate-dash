@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T07:14:11.186Z",
+ "saved": "2026-12-18T07:14:18.728Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -334,6 +334,33 @@
    "sp": 4.6,
    "fair": 7.15,
    "rating": 74.1
+  },
+  "Gold Coast|1|GOSSAMERGLOW": {
+   "on": 1,
+   "t": 1797578054813,
+   "name": "Gossamer Glow",
+   "tab": 17,
+   "sp": 8.5,
+   "fair": 8.57,
+   "rating": 73.53
+  },
+  "Gold Coast|1|TEXAS": {
+   "on": 1,
+   "t": 1797578055365,
+   "name": "Texas",
+   "tab": 15,
+   "sp": 7.5,
+   "fair": 9.07,
+   "rating": 73.36
+  },
+  "Gold Coast|2|ARTISTICVENTURE": {
+   "on": 1,
+   "t": 1797578058667,
+   "name": "Artistic Venture",
+   "tab": 6,
+   "sp": 1.6,
+   "fair": 3.21,
+   "rating": 83.84
   }
  }
 }
