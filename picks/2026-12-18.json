@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:48:48.143Z",
+ "saved": "2026-12-18T08:49:01.654Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -580,6 +580,15 @@
    "sp": 8,
    "fair": 6.29,
    "rating": 91.34
+  },
+  "Gold Coast|8|ANGELFEET": {
+   "on": 1,
+   "t": 1797583738566,
+   "name": "Angel Feet",
+   "tab": 6,
+   "sp": 5.5,
+   "fair": 10.8,
+   "rating": 84.22
   }
  }
 }
