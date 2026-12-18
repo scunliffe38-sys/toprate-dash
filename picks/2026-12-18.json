@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:52:09.959Z",
+ "saved": "2026-12-18T08:52:15.604Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -697,6 +697,15 @@
    "sp": 2.65,
    "fair": 3.05,
    "rating": 84.67
+  },
+  "Cranbourne|9|CLAYMOREMINE": {
+   "on": 1,
+   "t": 1797583932315,
+   "name": "Claymore Mine",
+   "tab": 3,
+   "sp": 4.8,
+   "fair": 4.77,
+   "rating": 83.24
   }
  }
 }
