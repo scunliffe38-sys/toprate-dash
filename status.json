@@ -1,19 +1,19 @@
 {
- "started": "2026-12-18T17:45:31",
+ "started": "2026-12-18T18:07:02",
  "dates": [
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21"
  ],
- "reason": "Kilcoy Good 4 -> Soft 5",
+ "reason": "Cranbourne Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 903,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-21",
  "card_source": "toprate",
  "extract": "2026-12-17T21:25:21+00:00",
- "finished": "2026-12-18T18:05:44",
+ "finished": "2026-12-18T18:27:06",
  "going": {
   "Canterbury": "Good 4",
   "Cranbourne": "Good 3",
@@ -27,5 +27,5 @@
  },
  "scratchings": 228,
  "dashboard": "toprate_week_v2_2026-12-18.html",
- "fingerprint": "797015932d71"
+ "fingerprint": "8df4ac5b13a9"
 }
