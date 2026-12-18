@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T06:52:53.319Z",
+ "saved": "2026-12-18T07:14:08.516Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -307,6 +307,24 @@
    "sp": 4.6,
    "fair": 9.04,
    "rating": 75.18
+  },
+  "Gold Coast|1|VENGEFULLASS": {
+   "on": 1,
+   "t": 1797578045457,
+   "name": "Vengeful Lass",
+   "tab": 7,
+   "sp": 2.9,
+   "fair": 3.51,
+   "rating": 76.03
+  },
+  "Gold Coast|1|ARCTICBRIGHT": {
+   "on": 1,
+   "t": 1797578048031,
+   "name": "Arctic Bright",
+   "tab": 13,
+   "sp": 5.5,
+   "fair": 5.12,
+   "rating": 74.84
   }
  }
 }
