@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:45:06.754Z",
+ "saved": "2026-12-18T08:45:13.197Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -563,6 +563,24 @@
    "sp": 3.9,
    "fair": 7.77,
    "rating": 85.14
+  },
+  "Gold Coast|5|BETTERTHANBARTY": {
+   "on": 1,
+   "t": 1797583509933,
+   "name": "Better Than Barty",
+   "tab": 5,
+   "sp": 12,
+   "fair": 14.59,
+   "rating": 74.14
+  },
+  "Gold Coast|5|LAREBELLE": {
+   "on": 1,
+   "t": 1797583512735,
+   "name": "La Rebelle",
+   "tab": 8,
+   "sp": 26,
+   "fair": 39.71,
+   "rating": 71.31
   }
  }
 }
