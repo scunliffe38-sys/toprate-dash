@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:34:18.964Z",
+ "saved": "2026-12-18T08:34:27.670Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -451,6 +451,24 @@
    "sp": 3,
    "fair": 3.87,
    "rating": 77.89
+  },
+  "Gold Coast|5|ONCESMITTEN": {
+   "on": 1,
+   "t": 1797582862788,
+   "name": "Once Smitten",
+   "tab": 3,
+   "sp": 3.6,
+   "fair": 4.02,
+   "rating": 77.78
+  },
+  "Gold Coast|5|COOLDOODIE": {
+   "on": 1,
+   "t": 1797582864390,
+   "name": "Cool Doodie",
+   "tab": 1,
+   "sp": 4.2,
+   "fair": 4.94,
+   "rating": 77.2
   }
  }
 }
