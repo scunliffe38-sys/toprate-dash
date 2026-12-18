@@ -1,19 +1,19 @@
 {
- "started": "2026-12-18T13:55:19",
+ "started": "2026-12-18T14:17:02",
  "dates": [
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21"
  ],
- "reason": "Devonport scratched R2 #6",
+ "reason": "Kilcoy Soft 5 -> Good 4; Lismore scratched R7 #12; Goulburn scratched R3 #2",
  "status": "ok",
  "acceptors": 903,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-21",
  "card_source": "toprate",
  "extract": "2026-12-17T21:25:21+00:00",
- "finished": "2026-12-18T14:16:16",
+ "finished": "2026-12-18T14:38:20",
  "going": {
   "Canterbury": "Good 4",
   "Cranbourne": "Good 4",
@@ -27,5 +27,5 @@
  },
  "scratchings": 224,
  "dashboard": "toprate_week_v2_2026-12-18.html",
- "fingerprint": "af707e5b2f00"
+ "fingerprint": "5e9a61d616c2"
 }
