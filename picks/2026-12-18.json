@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T06:52:25.510Z",
+ "saved": "2026-12-18T06:52:32.998Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -271,6 +271,15 @@
    "sp": 3.1,
    "fair": 4.74,
    "rating": 78.82
+  },
+  "Cranbourne|4|GALLANTRY": {
+   "on": 1,
+   "t": 1797576749910,
+   "name": "Gallantry",
+   "tab": 7,
+   "sp": 4,
+   "fair": 5.57,
+   "rating": 78.39
   }
  }
 }
