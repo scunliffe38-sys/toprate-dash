@@ -1,19 +1,19 @@
 {
- "started": "2026-12-18T16:29:18",
+ "started": "2026-12-18T16:51:02",
  "dates": [
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21"
  ],
- "reason": "Oakbank scratched R3 #13",
+ "reason": "Goulburn scratched R6 #13",
  "status": "ok",
  "acceptors": 903,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-21",
  "card_source": "toprate",
  "extract": "2026-12-17T21:25:21+00:00",
- "finished": "2026-12-18T16:49:45",
+ "finished": "2026-12-18T17:11:36",
  "going": {
   "Canterbury": "Good 4",
   "Cranbourne": "Good 4",
@@ -27,5 +27,5 @@
  },
  "scratchings": 228,
  "dashboard": "toprate_week_v2_2026-12-18.html",
- "fingerprint": "3d503978998b"
+ "fingerprint": "6a3bb59c4180"
 }
