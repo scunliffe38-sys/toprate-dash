@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T08:34:53.680Z",
+ "saved": "2026-12-18T08:34:58.486Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -523,6 +523,15 @@
    "sp": 4,
    "fair": 5.31,
    "rating": 91.79
+  },
+  "Gold Coast|7|METAPHORICALLY": {
+   "on": 1,
+   "t": 1797582895154,
+   "name": "Metaphorically",
+   "tab": 1,
+   "sp": 3.4,
+   "fair": 5.53,
+   "rating": 91.68
   }
  }
 }
