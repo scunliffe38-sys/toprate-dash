@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "saved": "2026-12-18T06:52:32.998Z",
+ "saved": "2026-12-18T06:52:38.469Z",
  "picks": {
   "Yarra Glen|2|MARBLES": {
    "on": 1,
@@ -280,6 +280,24 @@
    "sp": 4,
    "fair": 5.57,
    "rating": 78.39
+  },
+  "Cranbourne|5|IRONTYCOON": {
+   "on": 1,
+   "t": 1797576753762,
+   "name": "Iron Tycoon",
+   "tab": 5,
+   "sp": 2.15,
+   "fair": 2.73,
+   "rating": 79.02
+  },
+  "Cranbourne|5|EXCELAMIDAS": {
+   "on": 1,
+   "t": 1797576755190,
+   "name": "Excelamidas",
+   "tab": 4,
+   "sp": 5,
+   "fair": 4.38,
+   "rating": 77.48
   }
  }
 }
