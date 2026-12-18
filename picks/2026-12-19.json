@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-18T23:44:09.718Z",
+ "saved": "2026-12-18T23:44:19.316Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -127,6 +127,42 @@
    "sp": 5.5,
    "fair": 6.48,
    "rating": 86.6
+  },
+  "Randwick|4|HEARDOFHIM": {
+   "on": 1,
+   "t": 1797637451780,
+   "name": "Heard Of Him",
+   "tab": 8,
+   "sp": 3.1,
+   "fair": 3.76,
+   "rating": 89.55
+  },
+  "Randwick|4|CONGRESSMAN": {
+   "on": 1,
+   "t": 1797637452871,
+   "name": "Congressman",
+   "tab": 2,
+   "sp": 5,
+   "fair": 4.5,
+   "rating": 89.05
+  },
+  "Randwick|4|ROSEWATER": {
+   "on": 1,
+   "t": 1797637454854,
+   "name": "Rose Water",
+   "tab": 9,
+   "sp": 16,
+   "fair": 7.68,
+   "rating": 87.59
+  },
+  "Randwick|4|PERFECTPICTURE": {
+   "on": 1,
+   "t": 1797637456055,
+   "name": "Perfect Picture",
+   "tab": 1,
+   "sp": 11,
+   "fair": 7.91,
+   "rating": 87.52
   }
  }
 }
