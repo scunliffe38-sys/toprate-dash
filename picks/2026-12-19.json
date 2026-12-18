@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-18T23:44:19.316Z",
+ "saved": "2026-12-18T23:44:25.829Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -163,6 +163,33 @@
    "sp": 11,
    "fair": 7.91,
    "rating": 87.52
+  },
+  "Randwick|5|METALLICCAT": {
+   "on": 1,
+   "t": 1797637459822,
+   "name": "Metallic Cat",
+   "tab": 3,
+   "sp": 4.4,
+   "fair": 4.16,
+   "rating": 94.43
+  },
+  "Randwick|5|CARDAMOM": {
+   "on": 1,
+   "t": 1797637460932,
+   "name": "Cardamom",
+   "tab": 8,
+   "sp": 3.4,
+   "fair": 4.2,
+   "rating": 94.4
+  },
+  "Randwick|5|BENEATHTHEROCK": {
+   "on": 1,
+   "t": 1797637462721,
+   "name": "Beneath The Rock",
+   "tab": 5,
+   "sp": 6,
+   "fair": 4.92,
+   "rating": 93.98
   }
  }
 }
