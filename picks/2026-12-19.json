@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-18T23:42:10.554Z",
+ "saved": "2026-12-18T23:42:55.152Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -28,6 +28,42 @@
    "sp": 5,
    "fair": 6.42,
    "rating": 91.46
+  },
+  "Sandown|6|REGALTYCOON": {
+   "on": 1,
+   "t": 1797637361800,
+   "name": "Regal Tycoon",
+   "tab": 2,
+   "sp": 12,
+   "fair": 11.81,
+   "rating": 89.79
+  },
+  "Sandown|4|DARNSPICY": {
+   "on": 1,
+   "t": 1797637365463,
+   "name": "Darn Spicy",
+   "tab": 4,
+   "sp": 1.34,
+   "fair": 1.8,
+   "rating": 99.01
+  },
+  "Sandown|4|SILKNDEAL": {
+   "on": 1,
+   "t": 1797637368265,
+   "name": "Silk'n'deal",
+   "tab": 8,
+   "sp": 8.5,
+   "fair": 7.18,
+   "rating": 94.64
+  },
+  "Sandown|3|SOMEWHERE": {
+   "on": 1,
+   "t": 1797637372813,
+   "name": "Somewhere",
+   "tab": 6,
+   "sp": 2.7,
+   "fair": 2.83,
+   "rating": 95.62
   }
  }
 }
