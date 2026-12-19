@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-19T04:24:47.783Z",
+ "saved": "2026-12-19T04:24:55.329Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -343,6 +343,15 @@
    "sp": 3.4,
    "fair": 2.58,
    "rating": 94.8
+  },
+  "Sandown|10|YESYOSHI": {
+   "on": 1,
+   "t": 1797654292160,
+   "name": "Yes Yoshi",
+   "tab": 14,
+   "sp": 3.5,
+   "fair": 5.32,
+   "rating": 92.98
   }
  }
 }
