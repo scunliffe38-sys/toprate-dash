@@ -1,21 +1,21 @@
 {
- "started": "2026-12-19T16:24:02",
+ "started": "2026-12-19T16:47:02",
  "dates": [
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
   "2026-12-22"
  ],
- "reason": "Randwick scratched R7 #1",
+ "reason": "Colac Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 1408,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-22",
  "card_source": "toprate",
  "extract": "2026-12-18T21:24:43+00:00",
- "finished": "2026-12-19T16:46:37",
+ "finished": "2026-12-19T17:09:55",
  "going": {
-  "Ascot": "Soft 5",
+  "Ascot": "Good 4",
   "Eagle Farm": "Good 4",
   "Murray Bridge": "Good 4",
   "Narrogin": "Good 3",
@@ -32,5 +32,5 @@
  },
  "scratchings": 266,
  "dashboard": "toprate_week_v2_2026-12-19.html",
- "fingerprint": "eb6c09dd81b2"
+ "fingerprint": "303367cfb76c"
 }
