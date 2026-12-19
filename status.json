@@ -1,18 +1,18 @@
 {
- "started": "2026-12-20T09:13:02",
+ "started": "2026-12-20T08:27:46",
  "dates": [
   "2026-12-20",
   "2026-12-21",
   "2026-12-22"
  ],
- "reason": "retry: Moruya going Soft 5; Moruya scratched R2 #3, R4 #10, R5 #11, R7 #10, R8 #1/4/8/11/13/14; Cairns going Soft 5; Cairns scratched R3 #2/5, R4 #1, R6 #3, R7 #4/7; Mt Gambier goi",
+ "reason": "morning harvest",
  "status": "ok",
  "acceptors": 627,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-22",
  "card_source": "toprate",
  "extract": "2026-12-19T21:26:05+00:00",
- "finished": "2026-12-20T09:37:14",
+ "finished": "2026-12-20T09:53:24",
  "going": {
   "Cairns": "Soft 5",
   "Moe": "Good 4",
@@ -24,5 +24,5 @@
  },
  "scratchings": 94,
  "dashboard": "toprate_week_v2_2026-12-20.html",
- "fingerprint": "12b786886210"
+ "fingerprint": "6969f42bd185"
 }
