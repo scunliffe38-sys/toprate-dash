@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-19T04:26:22.021Z",
+ "saved": "2026-12-19T04:26:29.582Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -469,6 +469,24 @@
    "sp": 2.6,
    "fair": 2.93,
    "rating": 95.09
+  },
+  "Randwick|10|HELLOCAPTAIN": {
+   "on": 1,
+   "t": 1797654385657,
+   "name": "Hello Captain",
+   "tab": 4,
+   "sp": 3.9,
+   "fair": 5.39,
+   "rating": 93.36
+  },
+  "Randwick|10|HEZDARNHOTTOO": {
+   "on": 1,
+   "t": 1797654386511,
+   "name": "Hezdarnhottoo",
+   "tab": 1,
+   "sp": 5,
+   "fair": 6,
+   "rating": 93.01
   }
  }
 }
