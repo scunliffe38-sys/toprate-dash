@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-19T04:24:12.576Z",
+ "saved": "2026-12-19T04:24:17.865Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -262,6 +262,15 @@
    "sp": 17,
    "fair": 12.88,
    "rating": 91.4
+  },
+  "Sandown|8|ASTON": {
+   "on": 1,
+   "t": 1797654254701,
+   "name": "Aston",
+   "tab": 7,
+   "sp": 7,
+   "fair": 4.06,
+   "rating": 88.78
   }
  }
 }
