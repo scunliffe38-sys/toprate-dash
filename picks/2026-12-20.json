@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-19T22:13:03.707Z",
+ "saved": "2026-12-19T22:13:12.028Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -208,6 +208,24 @@
    "sp": 2.8,
    "fair": 2.04,
    "rating": 71.55
+  },
+  "Horsham|3|HARDHITTER": {
+   "on": 1,
+   "t": 1797718387180,
+   "name": "Hard Hitter",
+   "tab": 1,
+   "sp": 2.3,
+   "fair": 4.92,
+   "rating": 68.98
+  },
+  "Horsham|3|MYSTERIOUSMASTER": {
+   "on": 1,
+   "t": 1797718388762,
+   "name": "Mysterious Master",
+   "tab": 4,
+   "sp": 4.6,
+   "fair": 9.3,
+   "rating": 67.24
   }
  }
 }
