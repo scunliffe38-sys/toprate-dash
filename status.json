@@ -1,19 +1,19 @@
 {
- "started": "2026-12-19T14:29:02",
+ "started": "2026-12-19T15:01:47",
  "dates": [
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
   "2026-12-22"
  ],
- "reason": "Murray Bridge scratched R2 #4",
+ "reason": "Dubbo Soft 7 -> Soft 6; Murray Bridge scratched R3 #9",
  "status": "ok",
  "acceptors": 1408,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-22",
  "card_source": "toprate",
  "extract": "2026-12-18T21:24:43+00:00",
- "finished": "2026-12-19T14:50:19",
+ "finished": "2026-12-19T15:23:50",
  "going": {
   "Ascot": "Soft 5",
   "Eagle Farm": "Soft 5",
@@ -24,13 +24,13 @@
   "Pioneer Park": "Good",
   "Chinchilla": "Good 3",
   "Colac": "Good 4",
-  "Dubbo": "Soft 7",
+  "Dubbo": "Soft 6",
   "Moree": "Good 4",
   "Sunshine Coast": "Soft 6",
   "Toowoomba": "Good 4",
   "Wyong": "Soft 5"
  },
- "scratchings": 263,
+ "scratchings": 264,
  "dashboard": "toprate_week_v2_2026-12-19.html",
- "fingerprint": "640df650e5c4"
+ "fingerprint": "871d49bad51a"
 }
