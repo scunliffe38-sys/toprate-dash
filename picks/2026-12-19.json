@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-19T04:24:43.377Z",
+ "saved": "2026-12-19T04:24:47.783Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -334,6 +334,15 @@
    "sp": 6,
    "fair": 8.92,
    "rating": 93.48
+  },
+  "Sandown|10|ESMAHLI": {
+   "on": 1,
+   "t": 1797654284748,
+   "name": "Esmahli",
+   "tab": 1,
+   "sp": 3.4,
+   "fair": 2.58,
+   "rating": 94.8
   }
  }
 }
