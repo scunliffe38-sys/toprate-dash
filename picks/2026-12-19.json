@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-19T04:26:04.424Z",
+ "saved": "2026-12-19T04:26:10.016Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -415,6 +415,33 @@
    "sp": 7,
    "fair": 4.86,
    "rating": 91.32
+  },
+  "Randwick|8|COMPENSATION": {
+   "on": 1,
+   "t": 1797654365219,
+   "name": "Compensation",
+   "tab": 4,
+   "sp": 4.4,
+   "fair": 2.49,
+   "rating": 99.24
+  },
+  "Randwick|8|BENEVAC": {
+   "on": 1,
+   "t": 1797654366847,
+   "name": "Benevac",
+   "tab": 11,
+   "sp": 2.15,
+   "fair": 2.89,
+   "rating": 98.78
+  },
+  "Randwick|9|MANOFWORTH": {
+   "on": 1,
+   "t": 1797654369864,
+   "name": "Man Of Worth",
+   "tab": 7,
+   "sp": 4,
+   "fair": 3.34,
+   "rating": 101.15
   }
  }
 }
