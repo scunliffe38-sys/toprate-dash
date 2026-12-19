@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-19T22:09:29.615Z",
+ "saved": "2026-12-19T22:09:50.110Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -73,6 +73,69 @@
    "sp": 4.4,
    "fair": 4.49,
    "rating": 73.01
+  },
+  "Moe|3|SCENTRIQUE": {
+   "on": 1,
+   "t": 1797718177122,
+   "name": "Scentrique",
+   "tab": 11,
+   "sp": 4.8,
+   "fair": 4.16,
+   "rating": 73.81
+  },
+  "Moe|3|SOUNDWAVE": {
+   "on": 1,
+   "t": 1797718178316,
+   "name": "Soundwave",
+   "tab": 8,
+   "sp": 3.9,
+   "fair": 5.31,
+   "rating": 73.09
+  },
+  "Moe|3|STONEAGEROMEO": {
+   "on": 1,
+   "t": 1797718180270,
+   "name": "Stoneage Romeo",
+   "tab": 9,
+   "sp": 3.4,
+   "fair": 5.74,
+   "rating": 72.87
+  },
+  "Moe|3|GREYFLYER": {
+   "on": 1,
+   "t": 1797718181542,
+   "name": "Grey Flyer",
+   "tab": 5,
+   "sp": 7.5,
+   "fair": 6.04,
+   "rating": 72.77
+  },
+  "Moe|3|SWEETCHAMPAGNE": {
+   "on": 1,
+   "t": 1797718183276,
+   "name": "Sweet Champagne",
+   "tab": 12,
+   "sp": 9,
+   "fair": 8.77,
+   "rating": 71.68
+  },
+  "Moe|4|PROFUMO": {
+   "on": 1,
+   "t": 1797718185583,
+   "name": "Profumo",
+   "tab": 4,
+   "sp": 2.65,
+   "fair": 2.45,
+   "rating": 85.18
+  },
+  "Moe|4|DOCSNIPPER": {
+   "on": 1,
+   "t": 1797718187027,
+   "name": "Doc's Nipper",
+   "tab": 2,
+   "sp": 2.9,
+   "fair": 3.54,
+   "rating": 83.92
   }
  }
 }
