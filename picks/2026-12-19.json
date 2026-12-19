@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-19T04:24:55.329Z",
+ "saved": "2026-12-19T04:25:10.500Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -352,6 +352,15 @@
    "sp": 3.5,
    "fair": 5.32,
    "rating": 92.98
+  },
+  "Sandown|10|SUSSEXDUCHESS": {
+   "on": 1,
+   "t": 1797654307353,
+   "name": "Sussex Duchess",
+   "tab": 15,
+   "sp": 21,
+   "fair": 30.76,
+   "rating": 88.52
   }
  }
 }
