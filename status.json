@@ -1,19 +1,19 @@
 {
- "started": "2026-12-19T13:45:33",
+ "started": "2026-12-19T14:07:02",
  "dates": [
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
   "2026-12-22"
  ],
- "reason": "Randwick scratched R4 #1",
+ "reason": "Colac scratched R7 #8; Randwick scratched R9 #12; Sandown Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 1408,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-22",
  "card_source": "toprate",
  "extract": "2026-12-18T21:24:43+00:00",
- "finished": "2026-12-19T14:06:43",
+ "finished": "2026-12-19T14:28:38",
  "going": {
   "Ascot": "Soft 5",
   "Eagle Farm": "Soft 5",
@@ -30,7 +30,7 @@
   "Toowoomba": "Good 4",
   "Wyong": "Soft 5"
  },
- "scratchings": 262,
+ "scratchings": 263,
  "dashboard": "toprate_week_v2_2026-12-19.html",
- "fingerprint": "a9b5e4bf9c05"
+ "fingerprint": "741095e842d3"
 }
