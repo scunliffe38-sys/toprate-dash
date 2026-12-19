@@ -1,22 +1,22 @@
 {
- "started": "2026-12-19T15:30:34",
+ "started": "2026-12-19T16:01:33",
  "dates": [
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
   "2026-12-22"
  ],
- "reason": "Moree scratched R3 #2",
+ "reason": "Eagle Farm Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 1408,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-22",
  "card_source": "toprate",
  "extract": "2026-12-18T21:24:43+00:00",
- "finished": "2026-12-19T15:52:33",
+ "finished": "2026-12-19T16:23:39",
  "going": {
   "Ascot": "Soft 5",
-  "Eagle Farm": "Soft 5",
+  "Eagle Farm": "Good 4",
   "Murray Bridge": "Good 4",
   "Narrogin": "Good 3",
   "Randwick": "Soft 6",
@@ -30,7 +30,7 @@
   "Toowoomba": "Good 4",
   "Wyong": "Soft 5"
  },
- "scratchings": 265,
+ "scratchings": 266,
  "dashboard": "toprate_week_v2_2026-12-19.html",
- "fingerprint": "0d19a5a2921a"
+ "fingerprint": "1959ee3dcefd"
 }
