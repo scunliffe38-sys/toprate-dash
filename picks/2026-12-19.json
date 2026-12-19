@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-19T04:24:17.865Z",
+ "saved": "2026-12-19T04:24:26.214Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -271,6 +271,42 @@
    "sp": 7,
    "fair": 4.06,
    "rating": 88.78
+  },
+  "Sandown|8|JIMMYRECARD": {
+   "on": 1,
+   "t": 1797654259227,
+   "name": "Jimmy Recard",
+   "tab": 1,
+   "sp": 3.1,
+   "fair": 5.87,
+   "rating": 87.73
+  },
+  "Sandown|8|CATWALKICON": {
+   "on": 1,
+   "t": 1797654260534,
+   "name": "Catwalk Icon",
+   "tab": 4,
+   "sp": 12,
+   "fair": 6.32,
+   "rating": 87.52
+  },
+  "Sandown|8|TORNADOVALLEY": {
+   "on": 1,
+   "t": 1797654263051,
+   "name": "Tornado Valley",
+   "tab": 6,
+   "sp": 2.6,
+   "fair": 8.08,
+   "rating": 86.84
+  },
+  "Sandown|9|KINGTUT": {
+   "on": 1,
+   "t": 1797654266175,
+   "name": "King Tut",
+   "tab": 6,
+   "sp": 4.6,
+   "fair": 4.15,
+   "rating": 95.61
   }
  }
 }
