@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-19T22:12:55.862Z",
+ "saved": "2026-12-19T22:12:59.711Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -172,6 +172,24 @@
    "sp": 9.5,
    "fair": 9.04,
    "rating": 73.7
+  },
+  "Horsham|2|THECELLIST": {
+   "on": 1,
+   "t": 1797718376516,
+   "name": "The Cellist",
+   "tab": 3,
+   "sp": 2.6,
+   "fair": 2.63,
+   "rating": 77.8
+  },
+  "Horsham|2|BOGGYCREEKBOYS": {
+   "on": 1,
+   "t": 1797718379131,
+   "name": "Boggy Creek Boys",
+   "tab": 1,
+   "sp": 5,
+   "fair": 5.21,
+   "rating": 75.77
   }
  }
 }
