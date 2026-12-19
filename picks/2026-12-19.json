@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-19T04:25:17.248Z",
+ "saved": "2026-12-19T04:26:04.424Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -379,6 +379,42 @@
    "sp": 23,
    "fair": 31.23,
    "rating": 88.49
+  },
+  "Randwick|7|SURNOVACENTAURI": {
+   "on": 1,
+   "t": 1797654357902,
+   "name": "Sur Nova Centauri",
+   "tab": 9,
+   "sp": 5,
+   "fair": 5.93,
+   "rating": 90.74
+  },
+  "Randwick|7|STEALTHFIRE": {
+   "on": 1,
+   "t": 1797654359731,
+   "name": "Stealthfire",
+   "tab": 7,
+   "sp": 4.2,
+   "fair": 5.19,
+   "rating": 91.11
+  },
+  "Randwick|7|HUSHHUSH": {
+   "on": 1,
+   "t": 1797654360543,
+   "name": "Hush Hush",
+   "tab": 3,
+   "sp": 3.4,
+   "fair": 4.87,
+   "rating": 91.28
+  },
+  "Randwick|7|BIGTIGER": {
+   "on": 1,
+   "t": 1797654361143,
+   "name": "Big Tiger",
+   "tab": 8,
+   "sp": 7,
+   "fair": 4.86,
+   "rating": 91.32
   }
  }
 }
