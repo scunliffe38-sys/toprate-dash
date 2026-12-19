@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-19T22:09:20.983Z",
+ "saved": "2026-12-19T22:09:29.615Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -55,6 +55,24 @@
    "sp": 4,
    "fair": 6.46,
    "rating": 70.65
+  },
+  "Moe|2|EXCEEDSONIC": {
+   "on": 1,
+   "t": 1797718164304,
+   "name": "Exceed Sonic",
+   "tab": 4,
+   "sp": 2.05,
+   "fair": 2.02,
+   "rating": 75.34
+  },
+  "Moe|2|DEEKAYSGIFT": {
+   "on": 1,
+   "t": 1797718166186,
+   "name": "Deekaysgift",
+   "tab": 2,
+   "sp": 4.4,
+   "fair": 4.49,
+   "rating": 73.01
   }
  }
 }
