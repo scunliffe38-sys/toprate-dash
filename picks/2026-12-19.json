@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-19T04:26:10.016Z",
+ "saved": "2026-12-19T04:26:14.980Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -442,6 +442,15 @@
    "sp": 4,
    "fair": 3.34,
    "rating": 101.15
+  },
+  "Randwick|9|GLORIOUSMOMENTS": {
+   "on": 1,
+   "t": 1797654371857,
+   "name": "Glorious Moments",
+   "tab": 9,
+   "sp": 3.5,
+   "fair": 4.95,
+   "rating": 100.19
   }
  }
 }
