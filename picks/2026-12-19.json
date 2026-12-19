@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-19T04:25:10.500Z",
+ "saved": "2026-12-19T04:25:17.248Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -361,6 +361,24 @@
    "sp": 21,
    "fair": 30.76,
    "rating": 88.52
+  },
+  "Sandown|10|HIGHLANDHARLEY": {
+   "on": 1,
+   "t": 1797654313111,
+   "name": "Highland Harley",
+   "tab": 9,
+   "sp": 18,
+   "fair": 35.2,
+   "rating": 88.2
+  },
+  "Sandown|10|DANTOOINE": {
+   "on": 1,
+   "t": 1797654314091,
+   "name": "Dantooine",
+   "tab": 12,
+   "sp": 23,
+   "fair": 31.23,
+   "rating": 88.49
   }
  }
 }
