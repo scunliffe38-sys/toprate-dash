@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-19T22:09:15.992Z",
+ "saved": "2026-12-19T22:09:20.983Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -46,6 +46,15 @@
    "sp": 6,
    "fair": 11.22,
    "rating": 69.19
+  },
+  "Moe|1|BRIGHTHILL": {
+   "on": 1,
+   "t": 1797718157811,
+   "name": "Brighthill",
+   "tab": 1,
+   "sp": 4,
+   "fair": 6.46,
+   "rating": 70.65
   }
  }
 }
