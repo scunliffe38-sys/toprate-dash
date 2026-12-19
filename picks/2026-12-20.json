@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-20",
+ "saved": "2026-12-19T22:09:15.992Z",
+ "picks": {
+  "Moe|1|JAKBENIMBLE": {
+   "on": 1,
+   "t": 1797718148191,
+   "name": "Jakbe Nimble",
+   "tab": 5,
+   "sp": 10,
+   "fair": 16.69,
+   "rating": 68.09
+  },
+  "Moe|1|FULHAMFOX": {
+   "on": 1,
+   "t": 1797718149286,
+   "name": "Fulham Fox",
+   "tab": 12,
+   "sp": 4.6,
+   "fair": 13.69,
+   "rating": 68.61
+  },
+  "Moe|1|CHIQUITIPAPA": {
+   "on": 1,
+   "t": 1797718150103,
+   "name": "Chiquitipapa",
+   "tab": 2,
+   "sp": 19,
+   "fair": 12.87,
+   "rating": 68.82
+  },
+  "Moe|1|ODAMAE": {
+   "on": 1,
+   "t": 1797718151795,
+   "name": "Oda Mae",
+   "tab": 14,
+   "sp": 31,
+   "fair": 12.59,
+   "rating": 68.86
+  },
+  "Moe|1|FULLZOOM": {
+   "on": 1,
+   "t": 1797718153471,
+   "name": "Full Zoom",
+   "tab": 4,
+   "sp": 6,
+   "fair": 11.22,
+   "rating": 69.19
+  }
+ }
+}
