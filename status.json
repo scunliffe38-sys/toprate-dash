@@ -1,18 +1,18 @@
 {
- "started": "2026-12-20T08:27:46",
+ "started": "2026-12-20T10:01:16",
  "dates": [
   "2026-12-20",
   "2026-12-21",
   "2026-12-22"
  ],
- "reason": "morning harvest",
+ "reason": "Cairns scratched R7 #12; Mt Gambier scratched R2 #8",
  "status": "ok",
  "acceptors": 627,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-22",
  "card_source": "toprate",
  "extract": "2026-12-19T21:26:05+00:00",
- "finished": "2026-12-20T09:53:24",
+ "finished": "2026-12-20T10:22:10",
  "going": {
   "Cairns": "Soft 5",
   "Moe": "Good 4",
@@ -22,7 +22,7 @@
   "Sha Tin": "Good",
   "Taree": "Soft 7"
  },
- "scratchings": 94,
+ "scratchings": 96,
  "dashboard": "toprate_week_v2_2026-12-20.html",
- "fingerprint": "6969f42bd185"
+ "fingerprint": "47c0b51b4511"
 }
