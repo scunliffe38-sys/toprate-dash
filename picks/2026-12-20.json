@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-19T22:09:50.110Z",
+ "saved": "2026-12-19T22:12:48.990Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -136,6 +136,24 @@
    "sp": 2.9,
    "fair": 3.54,
    "rating": 83.92
+  },
+  "Horsham|1|THEPALLETMAN": {
+   "on": 1,
+   "t": 1797718365806,
+   "name": "The Pallet Man",
+   "tab": 4,
+   "sp": 1.8,
+   "fair": 2.63,
+   "rating": 77.22
+  },
+  "Horsham|1|MOAB": {
+   "on": 1,
+   "t": 1797718368864,
+   "name": "Moab",
+   "tab": 11,
+   "sp": 3.6,
+   "fair": 4.4,
+   "rating": 75.75
   }
  }
 }
