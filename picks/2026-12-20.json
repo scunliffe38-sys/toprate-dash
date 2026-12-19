@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-19T22:12:52.021Z",
+ "saved": "2026-12-19T22:12:55.862Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -163,6 +163,15 @@
    "sp": 4.4,
    "fair": 5.63,
    "rating": 74.99
+  },
+  "Horsham|1|VIVIDLEGEND": {
+   "on": 1,
+   "t": 1797718372722,
+   "name": "Vivid Legend",
+   "tab": 5,
+   "sp": 9.5,
+   "fair": 9.04,
+   "rating": 73.7
   }
  }
 }
