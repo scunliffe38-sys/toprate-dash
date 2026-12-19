@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-19T22:12:59.711Z",
+ "saved": "2026-12-19T22:13:03.707Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -190,6 +190,24 @@
    "sp": 5,
    "fair": 5.21,
    "rating": 75.77
+  },
+  "Horsham|2|KINGALLA": {
+   "on": 1,
+   "t": 1797718380581,
+   "name": "King Alla",
+   "tab": 8,
+   "sp": 3,
+   "fair": 6.71,
+   "rating": 74.96
+  },
+  "Horsham|3|SIDIBOUSAID": {
+   "on": 1,
+   "t": 1797718383591,
+   "name": "Sidi Bou Said",
+   "tab": 13,
+   "sp": 2.8,
+   "fair": 2.04,
+   "rating": 71.55
   }
  }
 }
