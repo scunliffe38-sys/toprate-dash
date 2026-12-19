@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-19T22:13:12.028Z",
+ "saved": "2026-12-19T22:13:18.274Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -226,6 +226,15 @@
    "sp": 4.6,
    "fair": 9.3,
    "rating": 67.24
+  },
+  "Horsham|4|SILVERTSAR": {
+   "on": 1,
+   "t": 1797718394934,
+   "name": "Silver Tsar",
+   "tab": 7,
+   "sp": 2.6,
+   "fair": 3.53,
+   "rating": 72.42
   }
  }
 }
