@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-19T04:26:14.980Z",
+ "saved": "2026-12-19T04:26:22.021Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -451,6 +451,24 @@
    "sp": 3.5,
    "fair": 4.95,
    "rating": 100.19
+  },
+  "Randwick|9|ESTREMO": {
+   "on": 1,
+   "t": 1797654378701,
+   "name": "Estremo",
+   "tab": 4,
+   "sp": 5.5,
+   "fair": 9.39,
+   "rating": 98.6
+  },
+  "Randwick|10|NITRO": {
+   "on": 1,
+   "t": 1797654381846,
+   "name": "Nitro",
+   "tab": 5,
+   "sp": 2.6,
+   "fair": 2.93,
+   "rating": 95.09
   }
  }
 }
