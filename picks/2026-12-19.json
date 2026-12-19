@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "saved": "2026-12-19T04:24:05.136Z",
+ "saved": "2026-12-19T04:24:12.576Z",
  "picks": {
   "Sandown|5|GIVEITAYEAR": {
    "on": 1,
@@ -244,6 +244,24 @@
    "sp": 4.4,
    "fair": 10.5,
    "rating": 91.96
+  },
+  "Sandown|7|BEHAVIOUR": {
+   "on": 1,
+   "t": 1797654247546,
+   "name": "Behaviour",
+   "tab": 5,
+   "sp": 6,
+   "fair": 12.14,
+   "rating": 91.55
+  },
+  "Sandown|7|SAMANGU": {
+   "on": 1,
+   "t": 1797654249464,
+   "name": "Samangu",
+   "tab": 3,
+   "sp": 17,
+   "fair": 12.88,
+   "rating": 91.4
   }
  }
 }
