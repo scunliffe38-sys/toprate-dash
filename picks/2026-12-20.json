@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T06:13:03.530Z",
+ "saved": "2026-12-20T06:13:14.260Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -824,6 +824,15 @@
    "sp": 5.55,
    "fair": 8.08,
    "rating": 91.5
+  },
+  "Sha Tin|10|SONPAKFU": {
+   "on": 1,
+   "t": 1797747191120,
+   "name": "Son Pak Fu",
+   "tab": 9,
+   "sp": 6.8,
+   "fair": 9.63,
+   "rating": 90.9
   }
  }
 }
