@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T06:12:33.884Z",
+ "saved": "2026-12-20T06:12:43.062Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -761,6 +761,42 @@
    "sp": 10.15,
    "fair": 7.03,
    "rating": 70
+  },
+  "Sha Tin|9|HONGKONGSPIRIT": {
+   "on": 1,
+   "t": 1797747154809,
+   "name": "Hong Kong Spirit",
+   "tab": 5,
+   "sp": 4.3,
+   "fair": 7.81,
+   "rating": 69.7
+  },
+  "Sha Tin|9|MEGACAPTAIN": {
+   "on": 1,
+   "t": 1797747156362,
+   "name": "Mega Captain",
+   "tab": 6,
+   "sp": 16.9,
+   "fair": 10.05,
+   "rating": 68.7
+  },
+  "Sha Tin|10|MEGASTARHEART": {
+   "on": 1,
+   "t": 1797747158637,
+   "name": "Megastar Heart",
+   "tab": 7,
+   "sp": 3.05,
+   "fair": 4.95,
+   "rating": 93.3
+  },
+  "Sha Tin|10|BUSTLINGCITY": {
+   "on": 1,
+   "t": 1797747159771,
+   "name": "Bustling City",
+   "tab": 2,
+   "sp": 10.85,
+   "fair": 5.55,
+   "rating": 92.9
   }
  }
 }
