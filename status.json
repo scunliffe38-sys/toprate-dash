@@ -1,29 +1,29 @@
 {
- "started": "2026-12-20T12:01:14",
+ "started": "2026-12-20T14:01:12",
  "dates": [
   "2026-12-20",
   "2026-12-21",
   "2026-12-22"
  ],
- "reason": "Moruya Soft 5 -> Good 4; Bunbury going Good 4; Bunbury scratched R1 #1/6, R6 #8, R7 #10",
+ "reason": "Taree scratched R1 #3/8; Horsham Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 627,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-22",
  "card_source": "toprate",
  "extract": "2026-12-19T21:26:05+00:00",
- "finished": "2026-12-20T12:21:43",
+ "finished": "2026-12-20T14:21:25",
  "going": {
   "Bunbury": "Good 4",
   "Cairns": "Soft 5",
   "Moe": "Good 4",
   "Moruya": "Good 4",
   "Mt Gambier": "Good 4",
-  "Horsham": "Good 4",
+  "Horsham": "Good 3",
   "Sha Tin": "Good",
   "Taree": "Soft 7"
  },
- "scratchings": 100,
+ "scratchings": 102,
  "dashboard": "toprate_week_v2_2026-12-20.html",
- "fingerprint": "200f340d1f46"
+ "fingerprint": "cf821b156686"
 }
