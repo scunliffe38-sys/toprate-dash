@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T03:41:34.196Z",
+ "saved": "2026-12-20T03:41:41.042Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -271,6 +271,24 @@
    "sp": 3.8,
    "fair": 3.31,
    "rating": 74.97
+  },
+  "Horsham|6|SPARKSWIN": {
+   "on": 1,
+   "t": 1797738097099,
+   "name": "Sparks Win",
+   "tab": 6,
+   "sp": 6,
+   "fair": 4.96,
+   "rating": 75.8
+  },
+  "Horsham|6|CARIBBEANVILLA": {
+   "on": 1,
+   "t": 1797738097835,
+   "name": "Caribbean Villa",
+   "tab": 3,
+   "sp": 3.6,
+   "fair": 4.23,
+   "rating": 76.16
   }
  }
 }
