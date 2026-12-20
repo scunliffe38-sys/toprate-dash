@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T03:51:03.108Z",
+ "saved": "2026-12-20T03:51:05.646Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -428,6 +428,15 @@
    "sp": 2.7,
    "fair": 3.54,
    "rating": 83.55
+  },
+  "Moe|8|LOVERUSTLER": {
+   "on": 1,
+   "t": 1797738665552,
+   "name": "Love Rustler",
+   "tab": 12,
+   "sp": 5,
+   "fair": 6.69,
+   "rating": 81.79
   }
  }
 }
