@@ -1,21 +1,21 @@
 {
- "started": "2026-12-21T08:26:07",
+ "started": "2026-12-21T09:12:02",
  "dates": [
   "2026-12-21",
   "2026-12-22"
  ],
- "reason": "morning harvest",
+ "reason": "retry: Tamworth going Good 4; Tamworth scratched R1 #1/8, R2 #1/9/10/18, R3 #10, R4 #7/11/14, R5 #3/4/9/10/12/14/17, R6 #8/13, R7 #10, R8 #2/5/13/15, R9 #1/8/9/11/19/20",
  "status": "ok",
  "acceptors": 131,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-22",
  "card_source": "toprate",
  "extract": "2026-12-20T21:24:23+00:00",
- "finished": "2026-12-21T09:28:34",
+ "finished": "2026-12-21T09:32:32",
  "going": {
   "Tamworth": "Good 4"
  },
  "scratchings": 30,
  "dashboard": "toprate_week_v2_2026-12-21.html",
- "fingerprint": "a1ee5bbb69e7"
+ "fingerprint": "828701d4ca00"
 }
