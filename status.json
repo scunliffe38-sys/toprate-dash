@@ -1,22 +1,22 @@
 {
- "started": "2026-12-20T14:30:37",
+ "started": "2026-12-20T15:01:06",
  "dates": [
   "2026-12-20",
   "2026-12-21",
   "2026-12-22"
  ],
- "reason": "Taree scratched R1 #7",
+ "reason": "Moe Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 627,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-22",
  "card_source": "toprate",
  "extract": "2026-12-19T21:26:05+00:00",
- "finished": "2026-12-20T14:50:52",
+ "finished": "2026-12-20T15:21:21",
  "going": {
   "Bunbury": "Good 4",
   "Cairns": "Soft 5",
-  "Moe": "Good 4",
+  "Moe": "Good 3",
   "Moruya": "Good 4",
   "Mt Gambier": "Good 4",
   "Horsham": "Good 3",
@@ -25,5 +25,5 @@
  },
  "scratchings": 103,
  "dashboard": "toprate_week_v2_2026-12-20.html",
- "fingerprint": "b7ab65e3ebae"
+ "fingerprint": "68ca8701f89f"
 }
