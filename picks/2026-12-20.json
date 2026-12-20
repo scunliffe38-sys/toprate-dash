@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T06:12:08.574Z",
+ "saved": "2026-12-20T06:12:22.415Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -707,6 +707,15 @@
    "sp": 4.6,
    "fair": 11.66,
    "rating": 67.1
+  },
+  "Sha Tin|8|ALMIGHTYLIGHTNING": {
+   "on": 1,
+   "t": 1797747138927,
+   "name": "Almighty Lightning",
+   "tab": 4,
+   "sp": 13.05,
+   "fair": 12.22,
+   "rating": 66.9
   }
  }
 }
