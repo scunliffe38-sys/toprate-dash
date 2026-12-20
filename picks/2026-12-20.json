@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T06:12:29.288Z",
+ "saved": "2026-12-20T06:12:33.884Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -734,6 +734,33 @@
    "sp": 16.85,
    "fair": 13.64,
    "rating": 66.5
+  },
+  "Sha Tin|9|GRANDPATCH": {
+   "on": 1,
+   "t": 1797747149611,
+   "name": "Grand Patch",
+   "tab": 12,
+   "sp": 3.25,
+   "fair": 6.46,
+   "rating": 70.3
+  },
+  "Sha Tin|9|YOUNGARCHER": {
+   "on": 1,
+   "t": 1797747150646,
+   "name": "Young Archer",
+   "tab": 2,
+   "sp": 5.15,
+   "fair": 6.7,
+   "rating": 70.2
+  },
+  "Sha Tin|9|RIDINGTOGETHER": {
+   "on": 1,
+   "t": 1797747153363,
+   "name": "Riding Together",
+   "tab": 1,
+   "sp": 10.15,
+   "fair": 7.03,
+   "rating": 70
   }
  }
 }
