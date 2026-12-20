@@ -1,29 +1,19 @@
 {
- "started": "2026-12-20T17:00:51",
+ "started": "2026-12-21T03:10:23",
  "dates": [
-  "2026-12-20",
   "2026-12-21",
   "2026-12-22"
  ],
- "reason": "Taree scratched R5 #1",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 627,
+ "acceptors": 131,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-22",
  "card_source": "toprate",
- "extract": "2026-12-19T21:26:05+00:00",
- "finished": "2026-12-20T17:21:33",
- "going": {
-  "Bunbury": "Good 4",
-  "Cairns": "Soft 5",
-  "Moe": "Good 3",
-  "Moruya": "Good 4",
-  "Mt Gambier": "Good 4",
-  "Horsham": "Good 3",
-  "Sha Tin": "Good",
-  "Taree": "Soft 5"
- },
- "scratchings": 105,
- "dashboard": "toprate_week_v2_2026-12-20.html",
- "fingerprint": "c1a8e4aa16e2"
+ "extract": "2026-12-20T16:08:40+00:00",
+ "finished": "2026-12-21T04:09:44",
+ "going": {},
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-21.html",
+ "fingerprint": "900731a05bbf"
 }
