@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T03:51:22.744Z",
+ "saved": "2026-12-20T05:49:04.200Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -446,6 +446,42 @@
    "sp": 7.5,
    "fair": 7,
    "rating": 81.66
+  },
+  "Sha Tin|4|WINNINGNOW": {
+   "on": 1,
+   "t": 1797745738354,
+   "name": "Winning Now",
+   "tab": 6,
+   "sp": 6.5,
+   "fair": 4.49,
+   "rating": 40.5
+  },
+  "Sha Tin|4|SWAGGERBRO": {
+   "on": 1,
+   "t": 1797745739014,
+   "name": "Swagger Bro",
+   "tab": 11,
+   "sp": 4.4,
+   "fair": 6.52,
+   "rating": 39.1
+  },
+  "Sha Tin|4|WAVEGARDEN": {
+   "on": 1,
+   "t": 1797745740863,
+   "name": "Wave Garden",
+   "tab": 9,
+   "sp": 8.3,
+   "fair": 7.38,
+   "rating": 38.7
+  },
+  "Sha Tin|4|LIGHTNINGACE": {
+   "on": 1,
+   "t": 1797745744146,
+   "name": "Lightning Ace",
+   "tab": 4,
+   "sp": 10,
+   "fair": 9.55,
+   "rating": 37.7
   }
  }
 }
