@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T03:41:30.969Z",
+ "saved": "2026-12-20T03:41:34.196Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -262,6 +262,15 @@
    "sp": 2.2,
    "fair": 2.9,
    "rating": 75.31
+  },
+  "Horsham|5|HELLISHLEE": {
+   "on": 1,
+   "t": 1797738091072,
+   "name": "Hellish Lee",
+   "tab": 2,
+   "sp": 3.8,
+   "fair": 3.31,
+   "rating": 74.97
   }
  }
 }
