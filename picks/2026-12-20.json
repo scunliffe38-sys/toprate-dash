@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T03:50:25.684Z",
+ "saved": "2026-12-20T03:50:42.980Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -347,6 +347,24 @@
   "Moe|5|LOCHENDPRINCESS": {
    "on": 0,
    "t": 1797738625606
+  },
+  "Moe|5|ZOUSHOCK": {
+   "on": 1,
+   "t": 1797738639722,
+   "name": "Zoushock",
+   "tab": 7,
+   "sp": 19,
+   "fair": 38.73,
+   "rating": 68.66
+  },
+  "Moe|6|SHOTARO": {
+   "on": 1,
+   "t": 1797738642789,
+   "name": "Shotaro",
+   "tab": 7,
+   "sp": 4.6,
+   "fair": 3.31,
+   "rating": 84.16
   }
  }
 }
