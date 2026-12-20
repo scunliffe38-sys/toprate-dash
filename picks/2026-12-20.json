@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T05:49:04.200Z",
+ "saved": "2026-12-20T05:49:07.396Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -482,6 +482,15 @@
    "sp": 10,
    "fair": 9.55,
    "rating": 37.7
+  },
+  "Sha Tin|5|KINDHEARTED": {
+   "on": 1,
+   "t": 1797745746826,
+   "name": "Kindhearted",
+   "tab": 6,
+   "sp": 3.3,
+   "fair": 2.84,
+   "rating": 74
   }
  }
 }
