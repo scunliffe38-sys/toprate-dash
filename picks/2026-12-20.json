@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T05:49:07.396Z",
+ "saved": "2026-12-20T05:49:18.757Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -491,6 +491,15 @@
    "sp": 3.3,
    "fair": 2.84,
    "rating": 74
+  },
+  "Sha Tin|5|AURORAPATCH": {
+   "on": 1,
+   "t": 1797745755574,
+   "name": "Aurora Patch",
+   "tab": 2,
+   "sp": 4.85,
+   "fair": 12.05,
+   "rating": 68.8
   }
  }
 }
