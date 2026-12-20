@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T05:49:18.757Z",
+ "saved": "2026-12-20T05:49:24.355Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -500,6 +500,33 @@
    "sp": 4.85,
    "fair": 12.05,
    "rating": 68.8
+  },
+  "Sha Tin|6|BREAKHEAVEN": {
+   "on": 1,
+   "t": 1797745759408,
+   "name": "Break Heaven",
+   "tab": 7,
+   "sp": 5.9,
+   "fair": 4.76,
+   "rating": 57.8
+  },
+  "Sha Tin|6|NOTUSUALDOUBLE": {
+   "on": 1,
+   "t": 1797745761203,
+   "name": "Not Usual Double",
+   "tab": 10,
+   "sp": 9.45,
+   "fair": 8.34,
+   "rating": 55.7
+  },
+  "Sha Tin|6|GLORYPATCH": {
+   "on": 1,
+   "t": 1797745764187,
+   "name": "Glory Patch",
+   "tab": 3,
+   "sp": 3.7,
+   "fair": 9.01,
+   "rating": 55.5
   }
  }
 }
