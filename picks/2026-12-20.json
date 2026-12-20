@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T06:09:57.905Z",
+ "saved": "2026-12-20T06:10:02.088Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -617,6 +617,24 @@
    "sp": 4.2,
    "fair": 4.65,
    "rating": 77.63
+  },
+  "Bunbury|6|SHORTSTRAW": {
+   "on": 1,
+   "t": 1797746998830,
+   "name": "Short Straw",
+   "tab": 5,
+   "sp": 4.4,
+   "fair": 7.21,
+   "rating": 76.31
+  },
+  "Bunbury|7|THINKPINKDAZE": {
+   "on": 1,
+   "t": 1797747002041,
+   "name": "Think Pink Daze",
+   "tab": 3,
+   "sp": 3.7,
+   "fair": 3.32,
+   "rating": 83.28
   }
  }
 }
