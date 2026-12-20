@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T03:42:03.607Z",
+ "saved": "2026-12-20T03:50:10.016Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -325,6 +325,24 @@
    "sp": 11,
    "fair": 9.73,
    "rating": 73.57
+  },
+  "Moe|5|MINELLO": {
+   "on": 1,
+   "t": 1797738606806,
+   "name": "Minello",
+   "tab": 6,
+   "sp": 2.7,
+   "fair": 2.58,
+   "rating": 76.39
+  },
+  "Moe|5|FULLFREIGHT": {
+   "on": 1,
+   "t": 1797738609862,
+   "name": "Full Freight",
+   "tab": 5,
+   "sp": 3.2,
+   "fair": 4.06,
+   "rating": 75.17
   }
  }
 }
