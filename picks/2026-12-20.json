@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T06:10:02.088Z",
+ "saved": "2026-12-20T06:10:13.593Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -635,6 +635,60 @@
    "sp": 3.7,
    "fair": 3.32,
    "rating": 83.28
+  },
+  "Bunbury|7|ALLLACEDUP": {
+   "on": 1,
+   "t": 1797747003331,
+   "name": "All Laced Up",
+   "tab": 6,
+   "sp": 3.4,
+   "fair": 3.45,
+   "rating": 83.18
+  },
+  "Bunbury|7|CHINOBAY": {
+   "on": 1,
+   "t": 1797747004580,
+   "name": "Chino Bay",
+   "tab": 7,
+   "sp": 4,
+   "fair": 5.54,
+   "rating": 81.81
+  },
+  "Bunbury|8|DIABLOLAD": {
+   "on": 1,
+   "t": 1797747006522,
+   "name": "Diablo Lad",
+   "tab": 7,
+   "sp": 5,
+   "fair": 4.78,
+   "rating": 81.97
+  },
+  "Bunbury|8|NATURESRECKONING": {
+   "on": 1,
+   "t": 1797747007693,
+   "name": "Nature's Reckoning",
+   "tab": 2,
+   "sp": 4,
+   "fair": 4.94,
+   "rating": 81.92
+  },
+  "Bunbury|8|SPECIALCOUNSEL": {
+   "on": 1,
+   "t": 1797747008808,
+   "name": "Special Counsel",
+   "tab": 1,
+   "sp": 4,
+   "fair": 5.78,
+   "rating": 81.5
+  },
+  "Bunbury|8|SHOWTHEWAY": {
+   "on": 1,
+   "t": 1797747010487,
+   "name": "Show The Way",
+   "tab": 4,
+   "sp": 4.4,
+   "fair": 7.03,
+   "rating": 80.89
   }
  }
 }
