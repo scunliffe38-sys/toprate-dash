@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T03:50:54.137Z",
+ "saved": "2026-12-20T03:51:03.108Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -410,6 +410,24 @@
    "sp": 5,
    "fair": 4.98,
    "rating": 84.56
+  },
+  "Moe|7|TELLMEWHY": {
+   "on": 1,
+   "t": 1797738659699,
+   "name": "Tell Me Why",
+   "tab": 13,
+   "sp": 10,
+   "fair": 11.19,
+   "rating": 82.39
+  },
+  "Moe|8|PINOTFORMIKE": {
+   "on": 1,
+   "t": 1797738662374,
+   "name": "Pinot For Mike",
+   "tab": 5,
+   "sp": 2.7,
+   "fair": 3.54,
+   "rating": 83.55
   }
  }
 }
