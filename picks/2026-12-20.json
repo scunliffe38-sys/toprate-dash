@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T06:12:50.581Z",
+ "saved": "2026-12-20T06:12:54.086Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -806,6 +806,15 @@
    "sp": 3.95,
    "fair": 4.12,
    "rating": 80.9
+  },
+  "Sha Tin|11|MRINCREDIBLE": {
+   "on": 1,
+   "t": 1797747170832,
+   "name": "Mr Incredible",
+   "tab": 3,
+   "sp": 5.65,
+   "fair": 5.02,
+   "rating": 80.1
   }
  }
 }
