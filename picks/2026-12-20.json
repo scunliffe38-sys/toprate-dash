@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T06:12:22.415Z",
+ "saved": "2026-12-20T06:12:29.288Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -716,6 +716,24 @@
    "sp": 13.05,
    "fair": 12.22,
    "rating": 66.9
+  },
+  "Sha Tin|8|ENTERPRISETRIUMPH": {
+   "on": 1,
+   "t": 1797747145428,
+   "name": "Enterprise Triumph",
+   "tab": 1,
+   "sp": 15.25,
+   "fair": 14.09,
+   "rating": 66.4
+  },
+  "Sha Tin|8|SAMARKAND": {
+   "on": 1,
+   "t": 1797747145982,
+   "name": "Samarkand",
+   "tab": 9,
+   "sp": 16.85,
+   "fair": 13.64,
+   "rating": 66.5
   }
  }
 }
