@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T03:41:41.042Z",
+ "saved": "2026-12-20T03:41:55.207Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -289,6 +289,24 @@
    "sp": 3.6,
    "fair": 4.23,
    "rating": 76.16
+  },
+  "Horsham|6|IMDABOSS": {
+   "on": 1,
+   "t": 1797738112011,
+   "name": "I'm Da Boss",
+   "tab": 4,
+   "sp": 6,
+   "fair": 7.71,
+   "rating": 74.42
+  },
+  "Horsham|7|YOUARENOTALONE": {
+   "on": 1,
+   "t": 1797738115037,
+   "name": "Youarenotalone",
+   "tab": 3,
+   "sp": 2.6,
+   "fair": 2.82,
+   "rating": 76.99
   }
  }
 }
