@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T05:49:37.320Z",
+ "saved": "2026-12-20T06:09:51.169Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -581,6 +581,33 @@
    "sp": 8.5,
    "fair": 8.11,
    "rating": 53.4
+  },
+  "Bunbury|5|YEARLYTRADITION": {
+   "on": 1,
+   "t": 1797746985644,
+   "name": "Yearly Tradition",
+   "tab": 10,
+   "sp": 2.1,
+   "fair": 2.3,
+   "rating": 74.34
+  },
+  "Bunbury|5|PARADISEQUEEN": {
+   "on": 1,
+   "t": 1797746987887,
+   "name": "Paradise Queen",
+   "tab": 11,
+   "sp": 2.5,
+   "fair": 3.9,
+   "rating": 72.78
+  },
+  "Bunbury|6|MRMELLON": {
+   "on": 1,
+   "t": 1797746990650,
+   "name": "Mr Mellon",
+   "tab": 2,
+   "sp": 1.85,
+   "fair": 2.11,
+   "rating": 80.16
   }
  }
 }
