@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T06:09:51.169Z",
+ "saved": "2026-12-20T06:09:57.905Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -608,6 +608,15 @@
    "sp": 1.85,
    "fair": 2.11,
    "rating": 80.16
+  },
+  "Bunbury|6|CAPALLGASTA": {
+   "on": 1,
+   "t": 1797746994711,
+   "name": "Capall Gasta",
+   "tab": 1,
+   "sp": 4.2,
+   "fair": 4.65,
+   "rating": 77.63
   }
  }
 }
