@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-19T22:13:23.869Z",
+ "saved": "2026-12-20T03:41:30.969Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -253,6 +253,15 @@
    "sp": 4.8,
    "fair": 4.48,
    "rating": 71.66
+  },
+  "Horsham|5|THEBANTAM": {
+   "on": 1,
+   "t": 1797738087629,
+   "name": "The Bantam",
+   "tab": 1,
+   "sp": 2.2,
+   "fair": 2.9,
+   "rating": 75.31
   }
  }
 }
