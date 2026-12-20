@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T06:12:54.086Z",
+ "saved": "2026-12-20T06:13:03.530Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -815,6 +815,15 @@
    "sp": 5.65,
    "fair": 5.02,
    "rating": 80.1
+  },
+  "Sha Tin|10|CROSSBORDERPEGASUS": {
+   "on": 1,
+   "t": 1797747180284,
+   "name": "Crossborderpegasus",
+   "tab": 12,
+   "sp": 5.55,
+   "fair": 8.08,
+   "rating": 91.5
   }
  }
 }
