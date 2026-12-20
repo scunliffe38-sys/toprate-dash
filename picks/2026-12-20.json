@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T05:49:24.355Z",
+ "saved": "2026-12-20T05:49:31.551Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -527,6 +527,33 @@
    "sp": 3.7,
    "fair": 9.01,
    "rating": 55.5
+  },
+  "Sha Tin|6|LEANGENERAL": {
+   "on": 1,
+   "t": 1797745765234,
+   "name": "Lean General",
+   "tab": 6,
+   "sp": 9.6,
+   "fair": 10.58,
+   "rating": 54.9
+  },
+  "Sha Tin|6|PEGASUSELITE": {
+   "on": 1,
+   "t": 1797745765841,
+   "name": "Pegasus Elite",
+   "tab": 11,
+   "sp": 6.75,
+   "fair": 8.49,
+   "rating": 55.7
+  },
+  "Sha Tin|7|SHANNONGLOW": {
+   "on": 1,
+   "t": 1797745768312,
+   "name": "Shannon Glow",
+   "tab": 2,
+   "sp": 3.5,
+   "fair": 5.37,
+   "rating": 54.9
   }
  }
 }
