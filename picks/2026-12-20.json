@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T06:10:13.593Z",
+ "saved": "2026-12-20T06:12:08.574Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -689,6 +689,24 @@
    "sp": 4.4,
    "fair": 7.03,
    "rating": 80.89
+  },
+  "Sha Tin|8|FITFORBEAUTY": {
+   "on": 1,
+   "t": 1797747123679,
+   "name": "Fit For Beauty",
+   "tab": 3,
+   "sp": 2.85,
+   "fair": 4.85,
+   "rating": 70.3
+  },
+  "Sha Tin|8|KINGOFTHESKY": {
+   "on": 1,
+   "t": 1797747125277,
+   "name": "King Of The Sky",
+   "tab": 7,
+   "sp": 4.6,
+   "fair": 11.66,
+   "rating": 67.1
   }
  }
 }
