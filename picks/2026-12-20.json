@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T03:51:05.646Z",
+ "saved": "2026-12-20T03:51:22.744Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -437,6 +437,15 @@
    "sp": 5,
    "fair": 6.69,
    "rating": 81.79
+  },
+  "Moe|8|CHERRYHILLS": {
+   "on": 1,
+   "t": 1797738667951,
+   "name": "Cherry Hills",
+   "tab": 11,
+   "sp": 7.5,
+   "fair": 7,
+   "rating": 81.66
   }
  }
 }
