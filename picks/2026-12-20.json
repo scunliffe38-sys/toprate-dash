@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "saved": "2026-12-20T03:50:42.980Z",
+ "saved": "2026-12-20T03:50:51.571Z",
  "picks": {
   "Moe|1|JAKBENIMBLE": {
    "on": 1,
@@ -365,6 +365,42 @@
    "sp": 4.6,
    "fair": 3.31,
    "rating": 84.16
+  },
+  "Moe|6|KINGSCORONATION": {
+   "on": 1,
+   "t": 1797738645193,
+   "name": "King's Coronation",
+   "tab": 3,
+   "sp": 2.7,
+   "fair": 4.58,
+   "rating": 83.12
+  },
+  "Moe|6|SHOMA": {
+   "on": 1,
+   "t": 1797738647202,
+   "name": "Shoma",
+   "tab": 5,
+   "sp": 3.8,
+   "fair": 5.83,
+   "rating": 82.4
+  },
+  "Moe|6|RYANMAN": {
+   "on": 1,
+   "t": 1797738648398,
+   "name": "Ryanman",
+   "tab": 4,
+   "sp": 9,
+   "fair": 9.15,
+   "rating": 81
+  },
+  "Moe|7|SHARETHESTARS": {
+   "on": 1,
+   "t": 1797738651028,
+   "name": "Share The Stars",
+   "tab": 9,
+   "sp": 3.2,
+   "fair": 3.62,
+   "rating": 85.37
   }
  }
 }
