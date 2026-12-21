@@ -1,18 +1,22 @@
 {
- "started": "2026-12-22T03:10:43",
+ "started": "2026-12-22T09:12:02",
  "dates": [
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
- "reason": "overnight harvest",
+ "reason": "retry: Mackay going Heavy 8; Mackay scratched R1 #3/6, R2 #6, R3 #2/5/6, R4 #3/9/11, R6 #1/6, R7 #5/6/8, R8 #4/5/6; Orange going Good 4; Orange scratched R1 #2/12/13, R2 #5/11, R3 ",
  "status": "ok",
  "acceptors": 307,
  "rider_share": 1.0,
- "extract_max_date": "2026-12-22",
+ "extract_max_date": "2026-12-23",
  "card_source": "toprate",
- "extract": "2026-12-21T16:08:45+00:00",
- "finished": "2026-12-22T03:50:19",
- "going": {},
- "scratchings": 10,
+ "extract": "2026-12-21T21:24:36+00:00",
+ "finished": "2026-12-22T09:33:58",
+ "going": {
+  "Mackay": "Heavy 8",
+  "Orange": "Good 4"
+ },
+ "scratchings": 67,
  "dashboard": "toprate_week_v2_2026-12-22.html",
- "fingerprint": "643323160b7f"
+ "fingerprint": "57a06c5553d5"
 }
