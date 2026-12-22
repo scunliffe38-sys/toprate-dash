@@ -1,25 +1,29 @@
 {
- "started": "2026-12-23T03:11:13",
+ "started": "2026-12-23T09:12:02",
  "dates": [
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-26"
  ],
- "reason": "overnight harvest",
+ "reason": "retry: Hobart going Soft 5; Hobart scratched R1 #3, R2 #10, R3 #1, R7 #10/11, R8 #2, R9 #7; Wangaratta going Soft 5; Wangaratta scratched R1 #2/4/6/11, R2 #10/12, R3 #1/5/6/8/14/15",
  "status": "ok",
  "acceptors": 691,
- "rider_share": 0.93,
- "extract_max_date": "2026-12-23",
+ "rider_share": 1.0,
+ "extract_max_date": "2026-12-26",
  "card_source": "toprate",
- "extract": "2026-12-22T16:09:20+00:00",
- "finished": "2026-12-23T03:53:39",
+ "extract": "2026-12-22T21:24:47+00:00",
+ "finished": "2026-12-23T09:35:07",
  "going": {
   "Ascot": "Good 4",
   "Canterbury": "Good 4",
-  "Ipswich": "Heavy 8",
-  "Sandown": "Good 3",
-  "Strathalbyn": "Good 4",
-  "Happy Valley": "Good"
+  "Hobart": "Soft 5",
+  "Ipswich": "Heavy 10",
+  "Sandown": "Soft 6",
+  "Strathalbyn": "Soft 5",
+  "Happy Valley": "Good",
+  "Wangaratta": "Soft 5"
  },
- "scratchings": 0,
+ "scratchings": 161,
  "dashboard": "toprate_week_v2_2026-12-23.html",
- "fingerprint": "fe4b652071be"
+ "fingerprint": "00e2090bb2a7"
 }
