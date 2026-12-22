@@ -1,22 +1,22 @@
 {
- "started": "2026-12-22T12:01:00",
+ "started": "2026-12-22T16:01:01",
  "dates": [
   "2026-12-22",
   "2026-12-23"
  ],
- "reason": "Mackay scratched R8 #12",
+ "reason": "Mackay Heavy 8 -> Heavy 9; Mackay scratched R7 #2, R8 #11",
  "status": "ok",
  "acceptors": 307,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-23",
  "card_source": "toprate",
  "extract": "2026-12-21T21:24:36+00:00",
- "finished": "2026-12-22T12:21:00",
+ "finished": "2026-12-22T16:20:00",
  "going": {
-  "Mackay": "Heavy 8",
+  "Mackay": "Heavy 9",
   "Orange": "Good 4"
  },
- "scratchings": 68,
+ "scratchings": 70,
  "dashboard": "toprate_week_v2_2026-12-22.html",
- "fingerprint": "ce2486a50fcb"
+ "fingerprint": "ee35a6d3b9e8"
 }
