@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "saved": "2026-12-22T04:21:44.129Z",
+ "saved": "2026-12-22T04:21:55.651Z",
  "picks": {
   "Orange|4|SORTIT": {
    "on": 1,
@@ -19,6 +19,51 @@
    "sp": 2.3,
    "fair": 4.12,
    "rating": 69.74
+  },
+  "Orange|5|TRAVELONDORY": {
+   "on": 1,
+   "t": 1797913307034,
+   "name": "Travelon Dory",
+   "tab": 4,
+   "sp": 4,
+   "fair": 5.11,
+   "rating": 75.07
+  },
+  "Orange|5|DENMANFORCE": {
+   "on": 1,
+   "t": 1797913308627,
+   "name": "Denman Force",
+   "tab": 3,
+   "sp": 4.2,
+   "fair": 5.69,
+   "rating": 74.76
+  },
+  "Orange|5|BRIEFSTATEMENT": {
+   "on": 1,
+   "t": 1797913309374,
+   "name": "Brief Statement",
+   "tab": 1,
+   "sp": 6.5,
+   "fair": 5.91,
+   "rating": 74.6
+  },
+  "Orange|5|WELLSPRING": {
+   "on": 1,
+   "t": 1797913310903,
+   "name": "Wellspring",
+   "tab": 6,
+   "sp": 3.6,
+   "fair": 6.77,
+   "rating": 74.26
+  },
+  "Orange|5|CANDOIT": {
+   "on": 1,
+   "t": 1797913312484,
+   "name": "Can Do It",
+   "tab": 7,
+   "sp": 7,
+   "fair": 8.67,
+   "rating": 73.54
   }
  }
 }
