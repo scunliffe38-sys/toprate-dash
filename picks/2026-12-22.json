@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "saved": "2026-12-22T04:22:02.026Z",
+ "saved": "2026-12-22T04:22:17.833Z",
  "picks": {
   "Orange|4|SORTIT": {
    "on": 1,
@@ -91,6 +91,24 @@
    "sp": 4,
    "fair": 7.62,
    "rating": 73.47
+  },
+  "Orange|6|SHIPSHAPE": {
+   "on": 1,
+   "t": 1797913332715,
+   "name": "Shipshape",
+   "tab": 2,
+   "sp": 8.5,
+   "fair": 8.12,
+   "rating": 73.27
+  },
+  "Orange|6|SIDENAY": {
+   "on": 1,
+   "t": 1797913334671,
+   "name": "Sidenay",
+   "tab": 3,
+   "sp": 9.5,
+   "fair": 9.13,
+   "rating": 72.94
   }
  }
 }
