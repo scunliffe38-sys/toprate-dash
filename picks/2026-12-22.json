@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "saved": "2026-12-22T04:21:55.651Z",
+ "saved": "2026-12-22T04:22:02.026Z",
  "picks": {
   "Orange|4|SORTIT": {
    "on": 1,
@@ -64,6 +64,33 @@
    "sp": 7,
    "fair": 8.67,
    "rating": 73.54
+  },
+  "Orange|6|TALAKAI": {
+   "on": 1,
+   "t": 1797913317182,
+   "name": "Talakai",
+   "tab": 1,
+   "sp": 5,
+   "fair": 4.56,
+   "rating": 74.91
+  },
+  "Orange|6|WRITTENSTORY": {
+   "on": 1,
+   "t": 1797913318985,
+   "name": "Written Story",
+   "tab": 5,
+   "sp": 3.7,
+   "fair": 5.14,
+   "rating": 74.59
+  },
+  "Orange|6|NAVALOFFICER": {
+   "on": 1,
+   "t": 1797913321588,
+   "name": "Naval Officer",
+   "tab": 4,
+   "sp": 4,
+   "fair": 7.62,
+   "rating": 73.47
   }
  }
 }
