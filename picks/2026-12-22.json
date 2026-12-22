@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "saved": "2026-12-22T04:21:39.137Z",
+ "saved": "2026-12-22T04:21:44.129Z",
  "picks": {
   "Orange|4|SORTIT": {
    "on": 1,
@@ -10,6 +10,15 @@
    "sp": 2.8,
    "fair": 2.62,
    "rating": 71.19
+  },
+  "Orange|4|FORGOTTENGODDESS": {
+   "on": 1,
+   "t": 1797913301031,
+   "name": "Forgotten Goddess",
+   "tab": 6,
+   "sp": 2.3,
+   "fair": 4.12,
+   "rating": 69.74
   }
  }
 }
