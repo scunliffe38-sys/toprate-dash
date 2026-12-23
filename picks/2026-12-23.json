@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T05:19:21.076Z",
+ "saved": "2026-12-23T09:09:41.175Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -369,6 +369,42 @@
    "sp": 9,
    "fair": 8.6,
    "rating": 86.16
+  },
+  "Happy Valley|2|HYMNBOOK": {
+   "on": 1,
+   "t": 1798016978031,
+   "name": "Hymnbook",
+   "tab": 1,
+   "sp": 3.55,
+   "fair": 8.84,
+   "rating": 51.7
+  },
+  "Happy Valley|2|GLORIOUSJOURNEY": {
+   "on": 1,
+   "t": 1798016978032,
+   "name": "Glorious Journey",
+   "tab": 3,
+   "sp": 10.1,
+   "fair": 9.19,
+   "rating": 51.5
+  },
+  "Happy Valley|2|CALIFORNIAWAVES": {
+   "on": 1,
+   "t": 1798016978032,
+   "name": "California Waves",
+   "tab": 6,
+   "sp": 12.75,
+   "fair": 10.86,
+   "rating": 50.9
+  },
+  "Happy Valley|2|TRINITYTREASURE": {
+   "on": 1,
+   "t": 1798016978032,
+   "name": "Trinity Treasure",
+   "tab": 2,
+   "sp": 16.6,
+   "fair": 19.63,
+   "rating": 48.8
   }
  }
 }
