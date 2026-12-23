@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:11:30.899Z",
+ "saved": "2026-12-23T09:11:39.429Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -508,6 +508,15 @@
    "sp": 5.05,
    "fair": 5.42,
    "rating": 52.3
+  },
+  "Happy Valley|5|AMAZINGAWARD": {
+   "on": 1,
+   "t": 1798017096381,
+   "name": "Amazing Award",
+   "tab": 8,
+   "sp": 10.2,
+   "fair": 10.92,
+   "rating": 49.7
   }
  }
 }
