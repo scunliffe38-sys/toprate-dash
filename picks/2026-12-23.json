@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-23",
+ "saved": "2026-12-23T01:28:15.215Z",
+ "picks": {
+  "Wangaratta|2|LOCARD": {
+   "on": 1,
+   "t": 1797989288821,
+   "name": "Locard",
+   "tab": 11,
+   "sp": 2.6,
+   "fair": 2.35,
+   "rating": 64.44
+  },
+  "Wangaratta|2|FASTUOUS": {
+   "on": 1,
+   "t": 1797989291212,
+   "name": "Fastuous",
+   "tab": 8,
+   "sp": 7,
+   "fair": 7.74,
+   "rating": 60.91
+  },
+  "Wangaratta|2|MURKYMORALS": {
+   "on": 1,
+   "t": 1797989292698,
+   "name": "Murky Morals",
+   "tab": 13,
+   "sp": 9,
+   "fair": 8.92,
+   "rating": 60.47
+  }
+ }
+}
