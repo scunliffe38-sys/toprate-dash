@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:47:19.020Z",
+ "saved": "2026-12-23T01:47:57.046Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -221,6 +221,15 @@
    "sp": 4.8,
    "fair": 6.18,
    "rating": 78.91
+  },
+  "Sandown|4|BARBARINO": {
+   "on": 1,
+   "t": 1797990473937,
+   "name": "Barbarino",
+   "tab": 1,
+   "sp": 4.6,
+   "fair": 3.38,
+   "rating": 88.36
   }
  }
 }
