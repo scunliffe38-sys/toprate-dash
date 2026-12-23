@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T05:15:32.247Z",
+ "saved": "2026-12-23T05:16:03.498Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -306,6 +306,15 @@
    "sp": 26,
    "fair": 9.39,
    "rating": 85.69
+  },
+  "Sandown|7|ARCTICAMBITION": {
+   "on": 1,
+   "t": 1798002960396,
+   "name": "Arctic Ambition",
+   "tab": 3,
+   "sp": 3.1,
+   "fair": 3.47,
+   "rating": 85.25
   }
  }
 }
