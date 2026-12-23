@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T05:16:13.830Z",
+ "saved": "2026-12-23T05:16:24.934Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -333,6 +333,15 @@
    "sp": 11,
    "fair": 6.51,
    "rating": 83.37
+  },
+  "Sandown|7|PRAVAHA": {
+   "on": 1,
+   "t": 1798002981917,
+   "name": "Pravaha",
+   "tab": 6,
+   "sp": 19,
+   "fair": 11.33,
+   "rating": 81.83
   }
  }
 }
