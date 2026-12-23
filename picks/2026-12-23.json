@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:28:31.638Z",
+ "saved": "2026-12-23T01:28:38.502Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -64,6 +64,15 @@
    "sp": 1.16,
    "fair": 1.96,
    "rating": 76.74
+  },
+  "Wangaratta|4|FIORENTECHARM": {
+   "on": 1,
+   "t": 1797989315439,
+   "name": "Fiorente Charm",
+   "tab": 6,
+   "sp": 7.5,
+   "fair": 6.28,
+   "rating": 73.55
   }
  }
 }
