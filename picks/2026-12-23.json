@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T05:16:03.498Z",
+ "saved": "2026-12-23T05:16:13.830Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -315,6 +315,24 @@
    "sp": 3.1,
    "fair": 3.47,
    "rating": 85.25
+  },
+  "Sandown|7|RACEFORRULE": {
+   "on": 1,
+   "t": 1798002968342,
+   "name": "Race For Rule",
+   "tab": 7,
+   "sp": 2.75,
+   "fair": 4.32,
+   "rating": 84.54
+  },
+  "Sandown|7|JACKIESMAID": {
+   "on": 1,
+   "t": 1798002970789,
+   "name": "Jackie's Maid",
+   "tab": 5,
+   "sp": 11,
+   "fair": 6.51,
+   "rating": 83.37
   }
  }
 }
