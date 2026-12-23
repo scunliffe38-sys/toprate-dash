@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:45:59.208Z",
+ "saved": "2026-12-23T01:46:02.580Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -138,13 +138,8 @@
    "rating": 81.73
   },
   "Sandown|2|CYBERSECURITY": {
-   "on": 1,
-   "t": 1797990111474,
-   "name": "Cybersecurity",
-   "tab": 6,
-   "sp": 2.05,
-   "fair": 3.94,
-   "rating": 81.34
+   "on": 0,
+   "t": 1797990359562
   },
   "Sandown|2|REMILLIK": {
    "on": 1,
