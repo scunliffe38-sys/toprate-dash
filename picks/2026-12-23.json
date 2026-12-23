@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:46:02.580Z",
+ "saved": "2026-12-23T01:46:08.762Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -185,6 +185,15 @@
    "sp": 26,
    "fair": 36.8,
    "rating": 75.25
+  },
+  "Sandown|3|WEEPINGWONDER": {
+   "on": 1,
+   "t": 1797990365692,
+   "name": "Weeping Wonder",
+   "tab": 6,
+   "sp": 4.8,
+   "fair": 4.2,
+   "rating": 79.98
   }
  }
 }
