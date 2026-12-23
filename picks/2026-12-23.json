@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:29:04.037Z",
+ "saved": "2026-12-23T01:29:07.709Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -109,6 +109,15 @@
    "sp": 8.5,
    "fair": 8.25,
    "rating": 75.62
+  },
+  "Wangaratta|5|FLASHOFDALLAS": {
+   "on": 1,
+   "t": 1797989344664,
+   "name": "Flash Of Dallas",
+   "tab": 5,
+   "sp": 6,
+   "fair": 9.94,
+   "rating": 75.09
   }
  }
 }
