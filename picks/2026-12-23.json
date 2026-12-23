@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:47:57.046Z",
+ "saved": "2026-12-23T01:48:19.906Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -230,6 +230,15 @@
    "sp": 4.6,
    "fair": 3.38,
    "rating": 88.36
+  },
+  "Sandown|4|ETONAFFAIR": {
+   "on": 1,
+   "t": 1797990496892,
+   "name": "Eton Affair",
+   "tab": 4,
+   "sp": 17,
+   "fair": 10.42,
+   "rating": 85.15
   }
  }
 }
