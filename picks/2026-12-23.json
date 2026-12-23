@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:29:07.709Z",
+ "saved": "2026-12-23T01:40:50.265Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -118,6 +118,15 @@
    "sp": 6,
    "fair": 9.94,
    "rating": 75.09
+  },
+  "Sandown|1|MYCHINAPLATE": {
+   "on": 1,
+   "t": 1797990047138,
+   "name": "My China Plate",
+   "tab": 2,
+   "sp": 4,
+   "fair": 3.23,
+   "rating": 83.38
   }
  }
 }
