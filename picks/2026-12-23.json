@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T05:14:26.083Z",
+ "saved": "2026-12-23T05:14:43.579Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -261,6 +261,15 @@
    "sp": 9,
    "fair": 3.58,
    "rating": 90.51
+  },
+  "Sandown|5|RAINSUN": {
+   "on": 1,
+   "t": 1798002880522,
+   "name": "Rainsun",
+   "tab": 11,
+   "sp": 8,
+   "fair": 8.43,
+   "rating": 88.24
   }
  }
 }
