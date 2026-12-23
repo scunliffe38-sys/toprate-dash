@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:40:50.265Z",
+ "saved": "2026-12-23T01:41:38.317Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -127,6 +127,15 @@
    "sp": 4,
    "fair": 3.23,
    "rating": 83.38
+  },
+  "Sandown|1|PENTOPAPER": {
+   "on": 1,
+   "t": 1797990095185,
+   "name": "Pen To Paper",
+   "tab": 3,
+   "sp": 5.5,
+   "fair": 5.5,
+   "rating": 81.73
   }
  }
 }
