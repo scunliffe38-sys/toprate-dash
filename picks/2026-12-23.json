@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:14:05.696Z",
+ "saved": "2026-12-23T09:14:17.042Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -634,6 +634,33 @@
    "sp": 4.25,
    "fair": 6.17,
    "rating": 69.6
+  },
+  "Happy Valley|9|PACKINGANGEL": {
+   "on": 1,
+   "t": 1798017253994,
+   "name": "Packing Angel",
+   "tab": 2,
+   "sp": 8.15,
+   "fair": 10.82,
+   "rating": 86.9
+  },
+  "Happy Valley|9|LEZONDA": {
+   "on": 1,
+   "t": 1798017253994,
+   "name": "Le Zonda",
+   "tab": 4,
+   "sp": 9.5,
+   "fair": 14.2,
+   "rating": 85.9
+  },
+  "Happy Valley|9|HELENEFEELING": {
+   "on": 1,
+   "t": 1798017253994,
+   "name": "Helene Feeling",
+   "tab": 1,
+   "sp": 11.65,
+   "fair": 14.79,
+   "rating": 85.8
   }
  }
 }
