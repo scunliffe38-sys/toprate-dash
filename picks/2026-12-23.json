@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:48:19.906Z",
+ "saved": "2026-12-23T01:48:24.764Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -239,6 +239,15 @@
    "sp": 17,
    "fair": 10.42,
    "rating": 85.15
+  },
+  "Sandown|4|ROUSSILLON": {
+   "on": 1,
+   "t": 1797990501683,
+   "name": "Roussillon",
+   "tab": 10,
+   "sp": 4.6,
+   "fair": 12.47,
+   "rating": 84.63
   }
  }
 }
