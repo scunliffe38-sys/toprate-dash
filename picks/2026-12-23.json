@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:43:15.290Z",
+ "saved": "2026-12-23T01:45:28.911Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -154,6 +154,15 @@
    "sp": 11,
    "fair": 7.17,
    "rating": 79.73
+  },
+  "Sandown|2|KIRKABETTA": {
+   "on": 1,
+   "t": 1797990325733,
+   "name": "Kirkabetta",
+   "tab": 11,
+   "sp": 8.5,
+   "fair": 9.01,
+   "rating": 79.12
   }
  }
 }
