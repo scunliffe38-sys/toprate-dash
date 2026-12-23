@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:10:56.526Z",
+ "saved": "2026-12-23T09:11:21.945Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -481,6 +481,24 @@
   "Happy Valley|4|FINDMYLOVE": {
    "on": 0,
    "t": 1798017056499
+  },
+  "Happy Valley|5|ACE": {
+   "on": 1,
+   "t": 1798017078891,
+   "name": "Ace",
+   "tab": 1,
+   "sp": 5.9,
+   "fair": 5.89,
+   "rating": 52
+  },
+  "Happy Valley|5|CALLMETOPSEED": {
+   "on": 1,
+   "t": 1798017078891,
+   "name": "Call Me Topseed",
+   "tab": 2,
+   "sp": 11.2,
+   "fair": 15.66,
+   "rating": 48.4
   }
  }
 }
