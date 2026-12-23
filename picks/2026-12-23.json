@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:10:36.040Z",
+ "saved": "2026-12-23T09:10:56.526Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -459,6 +459,28 @@
    "sp": 7.15,
    "fair": 10.86,
    "rating": 51.5
+  },
+  "Happy Valley|4|PRECISIONMIND": {
+   "on": 1,
+   "t": 1798017053470,
+   "name": "Precision Mind",
+   "tab": 9,
+   "sp": 3,
+   "fair": 3.07,
+   "rating": 56.1
+  },
+  "Happy Valley|4|MRINVINCIBLE": {
+   "on": 1,
+   "t": 1798017053470,
+   "name": "Mr Invincible",
+   "tab": 6,
+   "sp": 5.4,
+   "fair": 10.06,
+   "rating": 51.8
+  },
+  "Happy Valley|4|FINDMYLOVE": {
+   "on": 0,
+   "t": 1798017056499
   }
  }
 }
