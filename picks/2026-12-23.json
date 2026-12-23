@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:28:38.502Z",
+ "saved": "2026-12-23T01:28:50.224Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -73,6 +73,15 @@
    "sp": 7.5,
    "fair": 6.28,
    "rating": 73.55
+  },
+  "Wangaratta|5|VIZIE": {
+   "on": 1,
+   "t": 1797989327160,
+   "name": "Vizie",
+   "tab": 7,
+   "sp": 4.6,
+   "fair": 7.99,
+   "rating": 75.68
   }
  }
 }
