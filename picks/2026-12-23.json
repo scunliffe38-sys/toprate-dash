@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T05:14:43.579Z",
+ "saved": "2026-12-23T05:14:47.685Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -270,6 +270,15 @@
    "sp": 8,
    "fair": 8.43,
    "rating": 88.24
+  },
+  "Sandown|5|WINTERNIGHTS": {
+   "on": 1,
+   "t": 1798002884665,
+   "name": "Winter Nights",
+   "tab": 6,
+   "sp": 9,
+   "fair": 11.37,
+   "rating": 87.47
   }
  }
 }
