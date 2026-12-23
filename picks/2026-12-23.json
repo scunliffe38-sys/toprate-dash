@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T05:18:38.121Z",
+ "saved": "2026-12-23T05:19:21.076Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -360,6 +360,15 @@
    "sp": 5,
    "fair": 4.52,
    "rating": 87.81
+  },
+  "Sandown|8|EFFERATO": {
+   "on": 1,
+   "t": 1798003157962,
+   "name": "Efferato",
+   "tab": 12,
+   "sp": 9,
+   "fair": 8.6,
+   "rating": 86.16
   }
  }
 }
