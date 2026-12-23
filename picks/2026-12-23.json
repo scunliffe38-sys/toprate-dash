@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:09:52.341Z",
+ "saved": "2026-12-23T09:10:16.187Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -414,6 +414,33 @@
    "sp": 8,
    "fair": 5.8,
    "rating": 53.2
+  },
+  "Happy Valley|3|FIVEFORTWO": {
+   "on": 1,
+   "t": 1798017013133,
+   "name": "Fivefortwo",
+   "tab": 2,
+   "sp": 5,
+   "fair": 8.17,
+   "rating": 68.9
+  },
+  "Happy Valley|3|ENTHUSIUM": {
+   "on": 1,
+   "t": 1798017013133,
+   "name": "Enthusium",
+   "tab": 3,
+   "sp": 8.2,
+   "fair": 12.85,
+   "rating": 67.2
+  },
+  "Happy Valley|3|POCKETING": {
+   "on": 1,
+   "t": 1798017013133,
+   "name": "Pocketing",
+   "tab": 1,
+   "sp": 17.15,
+   "fair": 17.98,
+   "rating": 66
   }
  }
 }
