@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:13:06.928Z",
+ "saved": "2026-12-23T09:13:32.643Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -598,6 +598,33 @@
    "sp": 6.1,
    "fair": 6.25,
    "rating": 69.6
+  },
+  "Happy Valley|8|GREATERBAE": {
+   "on": 1,
+   "t": 1798017209602,
+   "name": "Greater Bae",
+   "tab": 2,
+   "sp": 3.65,
+   "fair": 4.38,
+   "rating": 70.8
+  },
+  "Happy Valley|8|TOGETHERWEVALUE": {
+   "on": 1,
+   "t": 1798017209602,
+   "name": "Together We Value",
+   "tab": 12,
+   "sp": 7.6,
+   "fair": 9.16,
+   "rating": 68.1
+  },
+  "Happy Valley|8|LEADINGAGILITY": {
+   "on": 1,
+   "t": 1798017209602,
+   "name": "Leading Agility",
+   "tab": 1,
+   "sp": 9.95,
+   "fair": 10.21,
+   "rating": 67.7
   }
  }
 }
