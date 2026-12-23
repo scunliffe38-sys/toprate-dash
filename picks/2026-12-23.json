@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:10:22.665Z",
+ "saved": "2026-12-23T09:10:36.040Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -450,6 +450,15 @@
    "sp": 3.25,
    "fair": 3.62,
    "rating": 71.8
+  },
+  "Happy Valley|4|WUKONGJEWELLERY": {
+   "on": 1,
+   "t": 1798017032871,
+   "name": "Wukong Jewellery",
+   "tab": 1,
+   "sp": 7.15,
+   "fair": 10.86,
+   "rating": 51.5
   }
  }
 }
