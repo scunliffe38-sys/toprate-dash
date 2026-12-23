@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:46:08.762Z",
+ "saved": "2026-12-23T01:46:26.540Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -194,6 +194,15 @@
    "sp": 4.8,
    "fair": 4.2,
    "rating": 79.98
+  },
+  "Sandown|3|PROMISESNEVERKEPT": {
+   "on": 1,
+   "t": 1797990383497,
+   "name": "Promisesneverkept",
+   "tab": 5,
+   "sp": 6,
+   "fair": 8.75,
+   "rating": 77.96
   }
  }
 }
