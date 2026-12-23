@@ -1,29 +1,19 @@
 {
- "started": "2026-12-23T17:22:02",
+ "started": "2026-12-24T03:11:47",
  "dates": [
-  "2026-12-23",
   "2026-12-24",
   "2026-12-26"
  ],
- "reason": "Sandown scratched R6 #15",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 691,
+ "acceptors": 343,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-26",
  "card_source": "toprate",
- "extract": "2026-12-22T21:24:47+00:00",
- "finished": "2026-12-23T17:42:40",
- "going": {
-  "Ascot": "Good 4",
-  "Canterbury": "Good 4",
-  "Hobart": "Soft 6",
-  "Ipswich": "Heavy 10",
-  "Sandown": "Soft 7",
-  "Strathalbyn": "Good 4",
-  "Happy Valley": "Good",
-  "Wangaratta": "Heavy 10"
- },
- "scratchings": 193,
- "dashboard": "toprate_week_v2_2026-12-23.html",
- "fingerprint": "2c1f51f0a061"
+ "extract": "2026-12-23T16:09:56+00:00",
+ "finished": "2026-12-24T04:16:27",
+ "going": {},
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-24.html",
+ "fingerprint": "c99464d11539"
 }
