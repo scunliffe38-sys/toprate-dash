@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:45:28.911Z",
+ "saved": "2026-12-23T01:45:36.486Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -163,6 +163,15 @@
    "sp": 8.5,
    "fair": 9.01,
    "rating": 79.12
+  },
+  "Sandown|2|SEEDCAPITAL": {
+   "on": 1,
+   "t": 1797990333448,
+   "name": "Seed Capital",
+   "tab": 13,
+   "sp": 10,
+   "fair": 14.01,
+   "rating": 77.92
   }
  }
 }
