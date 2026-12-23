@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:28:15.215Z",
+ "saved": "2026-12-23T01:28:22.331Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -28,6 +28,24 @@
    "sp": 9,
    "fair": 8.92,
    "rating": 60.47
+  },
+  "Wangaratta|3|LADYOFPOWER": {
+   "on": 1,
+   "t": 1797989297970,
+   "name": "Lady Of Power",
+   "tab": 13,
+   "sp": 2.05,
+   "fair": 2.5,
+   "rating": 73.21
+  },
+  "Wangaratta|3|WANDJINAPRINCE": {
+   "on": 1,
+   "t": 1797989299286,
+   "name": "Wandjina Prince",
+   "tab": 7,
+   "sp": 5,
+   "fair": 8.72,
+   "rating": 69.63
   }
  }
 }
