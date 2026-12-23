@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T05:14:58.939Z",
+ "saved": "2026-12-23T05:15:03.003Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -288,6 +288,15 @@
    "sp": 13,
    "fair": 19.14,
    "rating": 86.12
+  },
+  "Sandown|6|OVERCAST": {
+   "on": 1,
+   "t": 1798002899941,
+   "name": "Overcast",
+   "tab": 8,
+   "sp": 2.8,
+   "fair": 4.78,
+   "rating": 87.56
   }
  }
 }
