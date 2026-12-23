@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:41:54.485Z",
+ "saved": "2026-12-23T01:43:15.290Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -145,6 +145,15 @@
    "sp": 2.05,
    "fair": 3.94,
    "rating": 81.34
+  },
+  "Sandown|2|REMILLIK": {
+   "on": 1,
+   "t": 1797990192109,
+   "name": "Remillik",
+   "tab": 5,
+   "sp": 11,
+   "fair": 7.17,
+   "rating": 79.73
   }
  }
 }
