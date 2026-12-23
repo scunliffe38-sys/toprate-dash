@@ -1,18 +1,18 @@
 {
- "started": "2026-12-24T08:28:10",
+ "started": "2026-12-24T10:00:37",
  "dates": [
   "2026-12-24",
   "2026-12-26",
   "2026-12-27"
  ],
- "reason": "morning harvest",
+ "reason": "Beaudesert scratched R3 #1/7/16/17, R4 #6/7, R5 #5/9/10, R6 #4/11, R7 #1/9/10/15/16/17",
  "status": "ok",
  "acceptors": 343,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-27",
  "card_source": "toprate",
  "extract": "2026-12-23T21:26:03+00:00",
- "finished": "2026-12-24T10:16:19",
+ "finished": "2026-12-24T10:22:35",
  "going": {
   "Beaudesert": "Soft 7",
   "Wagga": "Soft 6",
@@ -20,5 +20,5 @@
  },
  "scratchings": 88,
  "dashboard": "toprate_week_v2_2026-12-24.html",
- "fingerprint": "12e6f602d75a"
+ "fingerprint": "32eed7e5d285"
 }
