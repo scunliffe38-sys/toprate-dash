@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:45:40.262Z",
+ "saved": "2026-12-23T01:45:59.208Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -181,6 +181,15 @@
    "sp": 11,
    "fair": 17.03,
    "rating": 77.38
+  },
+  "Sandown|2|ALTADENA": {
+   "on": 1,
+   "t": 1797990356174,
+   "name": "Altadena",
+   "tab": 8,
+   "sp": 26,
+   "fair": 36.8,
+   "rating": 75.25
   }
  }
 }
