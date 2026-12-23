@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:12:58.959Z",
+ "saved": "2026-12-23T09:13:03.224Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -580,6 +580,15 @@
    "sp": 7.75,
    "fair": 35.96,
    "rating": 63.3
+  },
+  "Happy Valley|7|VIRTUSGLORY": {
+   "on": 1,
+   "t": 1798017180165,
+   "name": "Virtus Glory",
+   "tab": 10,
+   "sp": 3.5,
+   "fair": 4.7,
+   "rating": 70.6
   }
  }
 }
