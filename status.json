@@ -1,18 +1,18 @@
 {
- "started": "2026-12-23T11:16:02",
+ "started": "2026-12-23T11:37:02",
  "dates": [
   "2026-12-23",
   "2026-12-24",
   "2026-12-26"
  ],
- "reason": "Hobart Soft 5 -> Soft 6; Wangaratta Soft 5 -> Soft 6; Wangaratta scratched R2 #9, R6 #7; Sandown Soft 6 -> Soft 7",
+ "reason": "Wangaratta scratched R2 #1",
  "status": "ok",
  "acceptors": 691,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-26",
  "card_source": "toprate",
  "extract": "2026-12-22T21:24:47+00:00",
- "finished": "2026-12-23T11:36:30",
+ "finished": "2026-12-23T11:57:30",
  "going": {
   "Ascot": "Good 4",
   "Canterbury": "Good 4",
@@ -25,5 +25,5 @@
  },
  "scratchings": 164,
  "dashboard": "toprate_week_v2_2026-12-23.html",
- "fingerprint": "4eef6c4aba8e"
+ "fingerprint": "dc7f5bae7f97"
 }
