@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:09:41.175Z",
+ "saved": "2026-12-23T09:09:52.341Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -405,6 +405,15 @@
    "sp": 16.6,
    "fair": 19.63,
    "rating": 48.8
+  },
+  "Happy Valley|2|KWAICHUNGTALENTS": {
+   "on": 1,
+   "t": 1798016989303,
+   "name": "Kwai Chung Talents",
+   "tab": 7,
+   "sp": 8,
+   "fair": 5.8,
+   "rating": 53.2
   }
  }
 }
