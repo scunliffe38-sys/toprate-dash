@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T05:15:03.003Z",
+ "saved": "2026-12-23T05:15:32.247Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -297,6 +297,15 @@
    "sp": 2.8,
    "fair": 4.78,
    "rating": 87.56
+  },
+  "Sandown|6|ARISTONOUS": {
+   "on": 1,
+   "t": 1798002929170,
+   "name": "Aristonous",
+   "tab": 3,
+   "sp": 26,
+   "fair": 9.39,
+   "rating": 85.69
   }
  }
 }
