@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T05:16:24.934Z",
+ "saved": "2026-12-23T05:18:38.121Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -342,6 +342,24 @@
    "sp": 19,
    "fair": 11.33,
    "rating": 81.83
+  },
+  "Sandown|8|DISCOVERLUPINO": {
+   "on": 1,
+   "t": 1798003114959,
+   "name": "Discover Lupino",
+   "tab": 11,
+   "sp": 5,
+   "fair": 6.69,
+   "rating": 86.81
+  },
+  "Sandown|8|MOUNTSABYINYO": {
+   "on": 1,
+   "t": 1798003117488,
+   "name": "Mount Sabyinyo",
+   "tab": 4,
+   "sp": 5,
+   "fair": 4.52,
+   "rating": 87.81
   }
  }
 }
