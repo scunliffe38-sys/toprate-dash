@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:28:50.224Z",
+ "saved": "2026-12-23T01:28:56.683Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -82,6 +82,24 @@
    "sp": 4.6,
    "fair": 7.99,
    "rating": 75.68
+  },
+  "Wangaratta|5|LATEHARVEST": {
+   "on": 1,
+   "t": 1797989331272,
+   "name": "Late Harvest",
+   "tab": 2,
+   "sp": null,
+   "fair": 10.63,
+   "rating": 74.91
+  },
+  "Wangaratta|5|SETMEFREE": {
+   "on": 1,
+   "t": 1797989333666,
+   "name": "Set Me Free",
+   "tab": 3,
+   "sp": 3.9,
+   "fair": 3.77,
+   "rating": 77.81
   }
  }
 }
