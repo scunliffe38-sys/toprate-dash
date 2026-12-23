@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:12:34.502Z",
+ "saved": "2026-12-23T09:12:41.271Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -535,6 +535,24 @@
    "sp": 14.85,
    "fair": 17.02,
    "rating": 48.6
+  },
+  "Happy Valley|6|JOKERORBIT": {
+   "on": 1,
+   "t": 1798017157867,
+   "name": "Joker Orbit",
+   "tab": 3,
+   "sp": 3.3,
+   "fair": 4.05,
+   "rating": 53.8
+  },
+  "Happy Valley|6|STANLEYEXPRESS": {
+   "on": 1,
+   "t": 1798017161002,
+   "name": "Stanley Express",
+   "tab": 5,
+   "sp": 12.45,
+   "fair": 6.58,
+   "rating": 52
   }
  }
 }
