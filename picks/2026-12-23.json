@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:11:21.945Z",
+ "saved": "2026-12-23T09:11:30.899Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -499,6 +499,15 @@
    "sp": 11.2,
    "fair": 15.66,
    "rating": 48.4
+  },
+  "Happy Valley|5|DECISIONLINK": {
+   "on": 1,
+   "t": 1798017087829,
+   "name": "Decision Link",
+   "tab": 5,
+   "sp": 5.05,
+   "fair": 5.42,
+   "rating": 52.3
   }
  }
 }
