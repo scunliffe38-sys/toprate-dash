@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T05:14:47.685Z",
+ "saved": "2026-12-23T05:14:58.939Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -279,6 +279,15 @@
    "sp": 9,
    "fair": 11.37,
    "rating": 87.47
+  },
+  "Sandown|5|ELJAMES": {
+   "on": 1,
+   "t": 1798002895897,
+   "name": "El James",
+   "tab": 1,
+   "sp": 13,
+   "fair": 19.14,
+   "rating": 86.12
   }
  }
 }
