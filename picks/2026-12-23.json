@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:11:39.429Z",
+ "saved": "2026-12-23T09:12:34.502Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -517,6 +517,24 @@
    "sp": 10.2,
    "fair": 10.92,
    "rating": 49.7
+  },
+  "Happy Valley|6|KINGMILES": {
+   "on": 1,
+   "t": 1798017151131,
+   "name": "King Miles",
+   "tab": 2,
+   "sp": 7.05,
+   "fair": 10.63,
+   "rating": 50.2
+  },
+  "Happy Valley|6|INCREDIBLEMOMENT": {
+   "on": 1,
+   "t": 1798017151131,
+   "name": "Incredible Moment",
+   "tab": 1,
+   "sp": 14.85,
+   "fair": 17.02,
+   "rating": 48.6
   }
  }
 }
