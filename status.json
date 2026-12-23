@@ -1,18 +1,18 @@
 {
- "started": "2026-12-23T17:01:02",
+ "started": "2026-12-23T17:22:02",
  "dates": [
   "2026-12-23",
   "2026-12-24",
   "2026-12-26"
  ],
- "reason": "Sandown scratched R8 #12",
+ "reason": "Sandown scratched R6 #15",
  "status": "ok",
  "acceptors": 691,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-26",
  "card_source": "toprate",
  "extract": "2026-12-22T21:24:47+00:00",
- "finished": "2026-12-23T17:21:44",
+ "finished": "2026-12-23T17:42:40",
  "going": {
   "Ascot": "Good 4",
   "Canterbury": "Good 4",
@@ -25,5 +25,5 @@
  },
  "scratchings": 193,
  "dashboard": "toprate_week_v2_2026-12-23.html",
- "fingerprint": "7e41c57e51b4"
+ "fingerprint": "2c1f51f0a061"
 }
