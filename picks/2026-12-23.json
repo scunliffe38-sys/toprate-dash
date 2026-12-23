@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:28:56.683Z",
+ "saved": "2026-12-23T01:29:04.037Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -100,6 +100,15 @@
    "sp": 3.9,
    "fair": 3.77,
    "rating": 77.81
+  },
+  "Wangaratta|5|SNAKEINTHEGRASS": {
+   "on": 1,
+   "t": 1797989340617,
+   "name": "Snakeinthegrass",
+   "tab": 10,
+   "sp": 8.5,
+   "fair": 8.25,
+   "rating": 75.62
   }
  }
 }
