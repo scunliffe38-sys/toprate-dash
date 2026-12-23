@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:14:17.042Z",
+ "saved": "2026-12-23T09:14:28.102Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -661,6 +661,24 @@
    "sp": 11.65,
    "fair": 14.79,
    "rating": 85.8
+  },
+  "Happy Valley|9|POPECODY": {
+   "on": 1,
+   "t": 1798017263969,
+   "name": "Pope Cody",
+   "tab": 5,
+   "sp": 4.45,
+   "fair": 6.15,
+   "rating": 89
+  },
+  "Happy Valley|9|PRESTIGEGOOD": {
+   "on": 1,
+   "t": 1798017264879,
+   "name": "Prestige Good",
+   "tab": 12,
+   "sp": 7.35,
+   "fair": 5.84,
+   "rating": 89.2
   }
  }
 }
