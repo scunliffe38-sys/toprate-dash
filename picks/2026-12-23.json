@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T01:28:25.460Z",
+ "saved": "2026-12-23T01:28:31.638Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -55,6 +55,15 @@
    "sp": 11,
    "fair": 9.09,
    "rating": 69.44
+  },
+  "Wangaratta|4|DEALDONEFAST": {
+   "on": 1,
+   "t": 1797989308576,
+   "name": "Deal Done Fast",
+   "tab": 1,
+   "sp": 1.16,
+   "fair": 1.96,
+   "rating": 76.74
   }
  }
 }
