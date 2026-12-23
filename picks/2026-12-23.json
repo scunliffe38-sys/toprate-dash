@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:10:16.187Z",
+ "saved": "2026-12-23T09:10:22.665Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -441,6 +441,15 @@
    "sp": 17.15,
    "fair": 17.98,
    "rating": 66
+  },
+  "Happy Valley|3|VICTORSUPREME": {
+   "on": 1,
+   "t": 1798017019395,
+   "name": "Victor Supreme",
+   "tab": 12,
+   "sp": 3.25,
+   "fair": 3.62,
+   "rating": 71.8
   }
  }
 }
