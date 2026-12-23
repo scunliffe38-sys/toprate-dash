@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:13:03.224Z",
+ "saved": "2026-12-23T09:13:06.928Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -589,6 +589,15 @@
    "sp": 3.5,
    "fair": 4.7,
    "rating": 70.6
+  },
+  "Happy Valley|7|MEOWTH": {
+   "on": 1,
+   "t": 1798017183860,
+   "name": "Meowth",
+   "tab": 8,
+   "sp": 6.1,
+   "fair": 6.25,
+   "rating": 69.6
   }
  }
 }
