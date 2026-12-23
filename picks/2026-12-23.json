@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "saved": "2026-12-23T09:12:41.271Z",
+ "saved": "2026-12-23T09:12:58.959Z",
  "picks": {
   "Wangaratta|2|LOCARD": {
    "on": 1,
@@ -553,6 +553,33 @@
    "sp": 12.45,
    "fair": 6.58,
    "rating": 52
+  },
+  "Happy Valley|7|LIVEWIRE": {
+   "on": 1,
+   "t": 1798017175958,
+   "name": "Live Wire",
+   "tab": 7,
+   "sp": 5.55,
+   "fair": 7.84,
+   "rating": 68.8
+  },
+  "Happy Valley|7|SYMBOLOFSTRENGTH": {
+   "on": 1,
+   "t": 1798017175958,
+   "name": "Symbol Of Strength",
+   "tab": 3,
+   "sp": 10.05,
+   "fair": 18.64,
+   "rating": 65.6
+  },
+  "Happy Valley|7|BRAVESTAR": {
+   "on": 1,
+   "t": 1798017175958,
+   "name": "Brave Star",
+   "tab": 1,
+   "sp": 7.75,
+   "fair": 35.96,
+   "rating": 63.3
   }
  }
 }
