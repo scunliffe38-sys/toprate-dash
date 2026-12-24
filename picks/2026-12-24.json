@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "saved": "2026-12-24T03:35:42.851Z",
+ "saved": "2026-12-24T03:35:45.599Z",
  "picks": {
   "Werribee|5|BOLTINGBLUE": {
    "on": 1,
@@ -118,6 +118,15 @@
    "sp": 5,
    "fair": 5.28,
    "rating": 77.98
+  },
+  "Werribee|8|WAZING": {
+   "on": 1,
+   "t": 1798083345001,
+   "name": "Wazing",
+   "tab": 6,
+   "sp": 4.2,
+   "fair": 5.57,
+   "rating": 77.89
   }
  }
 }
