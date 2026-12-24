@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "saved": "2026-12-24T03:35:45.599Z",
+ "saved": "2026-12-24T03:35:53.601Z",
  "picks": {
   "Werribee|5|BOLTINGBLUE": {
    "on": 1,
@@ -127,6 +127,24 @@
    "sp": 4.2,
    "fair": 5.57,
    "rating": 77.89
+  },
+  "Werribee|8|PENTONVILLEROAD": {
+   "on": 1,
+   "t": 1798083348271,
+   "name": "Pentonville Road",
+   "tab": 14,
+   "sp": 8,
+   "fair": 6.46,
+   "rating": 77.42
+  },
+  "Werribee|8|PAREBRISE": {
+   "on": 1,
+   "t": 1798083350350,
+   "name": "Pare Brise",
+   "tab": 1,
+   "sp": 8,
+   "fair": 9.6,
+   "rating": 76.36
   }
  }
 }
