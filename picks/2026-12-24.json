@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "saved": "2026-12-24T03:35:18.134Z",
+ "saved": "2026-12-24T03:35:27.068Z",
  "picks": {
   "Werribee|5|BOLTINGBLUE": {
    "on": 1,
@@ -10,6 +10,51 @@
    "sp": 2.9,
    "fair": 2.1,
    "rating": 82.96
+  },
+  "Werribee|5|LONGISLANDOYSTER": {
+   "on": 1,
+   "t": 1798083318443,
+   "name": "Long Island Oyster",
+   "tab": 4,
+   "sp": 4.6,
+   "fair": 4.9,
+   "rating": 80.41
+  },
+  "Werribee|6|DEALERSING": {
+   "on": 1,
+   "t": 1798083320718,
+   "name": "Dealer Sing",
+   "tab": 2,
+   "sp": 3.9,
+   "fair": 3.02,
+   "rating": 78.65
+  },
+  "Werribee|6|SARASROCKET": {
+   "on": 1,
+   "t": 1798083322383,
+   "name": "Sara's Rocket",
+   "tab": 4,
+   "sp": 7.5,
+   "fair": 5.89,
+   "rating": 76.64
+  },
+  "Werribee|6|SOTOMAYOR": {
+   "on": 1,
+   "t": 1798083323904,
+   "name": "Sotomayor",
+   "tab": 7,
+   "sp": 5,
+   "fair": 7.45,
+   "rating": 75.93
+  },
+  "Werribee|6|TIPSYGYPSY": {
+   "on": 1,
+   "t": 1798083327008,
+   "name": "Tipsy Gypsy",
+   "tab": 10,
+   "sp": 6,
+   "fair": 8.82,
+   "rating": 75.46
   }
  }
 }
