@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "saved": "2026-12-24T03:35:38.224Z",
+ "saved": "2026-12-24T03:35:42.851Z",
  "picks": {
   "Werribee|5|BOLTINGBLUE": {
    "on": 1,
@@ -100,6 +100,24 @@
    "sp": 5,
    "fair": 8.84,
    "rating": 83.29
+  },
+  "Werribee|7|VIANARRA": {
+   "on": 1,
+   "t": 1798083339723,
+   "name": "Vianarra",
+   "tab": 2,
+   "sp": 20,
+   "fair": 13.76,
+   "rating": 81.97
+  },
+  "Werribee|8|FULLYFUNDED": {
+   "on": 1,
+   "t": 1798083342459,
+   "name": "Fully Funded",
+   "tab": 10,
+   "sp": 5,
+   "fair": 5.28,
+   "rating": 77.98
   }
  }
 }
