@@ -1,24 +1,28 @@
 {
- "started": "2026-12-24T16:29:02",
+ "started": "2026-12-25T03:12:16",
  "dates": [
-  "2026-12-24",
   "2026-12-26",
   "2026-12-27"
  ],
- "reason": "Wagga scratched R6 #10",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 343,
- "rider_share": 1.0,
+ "acceptors": 1667,
+ "rider_share": 0.87,
  "extract_max_date": "2026-12-27",
  "card_source": "toprate",
- "extract": "2026-12-23T21:26:03+00:00",
- "finished": "2026-12-24T16:48:54",
+ "extract": "2026-12-24T16:09:24+00:00",
+ "finished": "2026-12-25T03:59:57",
  "going": {
-  "Beaudesert": "Soft 5",
-  "Wagga": "Soft 6",
-  "Werribee": "Soft 5"
+  "Eagle Farm": "Soft 6",
+  "Morphettville": "Soft 5",
+  "Pinjarra": "Good 4",
+  "Randwick": "Soft 5",
+  "Sandown": "Soft 6",
+  "Sunshine Coast": "Heavy 10",
+  "Albany": "Soft 5",
+  "Esperance": "Soft 5"
  },
- "scratchings": 94,
- "dashboard": "toprate_week_v2_2026-12-24.html",
- "fingerprint": "01194a4c97b5"
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-26.html",
+ "fingerprint": "5dd8b4cb49ac"
 }
