@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "saved": "2026-12-24T03:35:27.068Z",
+ "saved": "2026-12-24T03:35:34.629Z",
  "picks": {
   "Werribee|5|BOLTINGBLUE": {
    "on": 1,
@@ -55,6 +55,42 @@
    "sp": 6,
    "fair": 8.82,
    "rating": 75.46
+  },
+  "Werribee|6|SOLONGAGO": {
+   "on": 1,
+   "t": 1798083327821,
+   "name": "So Long Ago",
+   "tab": 9,
+   "sp": 3.7,
+   "fair": 9.71,
+   "rating": 75.18
+  },
+  "Werribee|7|LUCKYSINGLE": {
+   "on": 1,
+   "t": 1798083330110,
+   "name": "Lucky Single",
+   "tab": 10,
+   "sp": 4,
+   "fair": 3.6,
+   "rating": 85.85
+  },
+  "Werribee|7|THANKFULSMILE": {
+   "on": 1,
+   "t": 1798083331301,
+   "name": "Thankful Smile",
+   "tab": 13,
+   "sp": 2.65,
+   "fair": 3.67,
+   "rating": 85.78
+  },
+  "Werribee|7|SALTSPRAY": {
+   "on": 1,
+   "t": 1798083334280,
+   "name": "Salt Spray",
+   "tab": 9,
+   "sp": 13,
+   "fair": 11.41,
+   "rating": 82.52
   }
  }
 }
