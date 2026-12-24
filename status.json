@@ -1,17 +1,18 @@
 {
- "started": "2026-12-25T03:12:16",
+ "started": "2026-12-25T08:27:44",
  "dates": [
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
- "reason": "overnight harvest",
+ "reason": "morning harvest",
  "status": "ok",
  "acceptors": 1667,
- "rider_share": 0.87,
- "extract_max_date": "2026-12-27",
+ "rider_share": 0.96,
+ "extract_max_date": "2026-12-28",
  "card_source": "toprate",
- "extract": "2026-12-24T16:09:24+00:00",
- "finished": "2026-12-25T03:59:57",
+ "extract": "2026-12-24T21:25:13+00:00",
+ "finished": "2026-12-25T09:50:12",
  "going": {
   "Eagle Farm": "Soft 6",
   "Morphettville": "Soft 5",
@@ -24,5 +25,5 @@
  },
  "scratchings": 0,
  "dashboard": "toprate_week_v2_2026-12-26.html",
- "fingerprint": "5dd8b4cb49ac"
+ "fingerprint": "1217ed154cdf"
 }
