@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "saved": "2026-12-24T03:35:34.629Z",
+ "saved": "2026-12-24T03:35:38.224Z",
  "picks": {
   "Werribee|5|BOLTINGBLUE": {
    "on": 1,
@@ -91,6 +91,15 @@
    "sp": 13,
    "fair": 11.41,
    "rating": 82.52
+  },
+  "Werribee|7|WONBOYN": {
+   "on": 1,
+   "t": 1798083335116,
+   "name": "Wonboyn",
+   "tab": 6,
+   "sp": 5,
+   "fair": 8.84,
+   "rating": 83.29
   }
  }
 }
