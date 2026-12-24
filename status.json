@@ -1,24 +1,24 @@
 {
- "started": "2026-12-24T10:00:37",
+ "started": "2026-12-24T12:00:33",
  "dates": [
   "2026-12-24",
   "2026-12-26",
   "2026-12-27"
  ],
- "reason": "Beaudesert scratched R3 #1/7/16/17, R4 #6/7, R5 #5/9/10, R6 #4/11, R7 #1/9/10/15/16/17",
+ "reason": "Wagga scratched R4 #8",
  "status": "ok",
  "acceptors": 343,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-27",
  "card_source": "toprate",
  "extract": "2026-12-23T21:26:03+00:00",
- "finished": "2026-12-24T10:22:35",
+ "finished": "2026-12-24T12:19:38",
  "going": {
   "Beaudesert": "Soft 7",
   "Wagga": "Soft 6",
   "Werribee": "Soft 7"
  },
- "scratchings": 88,
+ "scratchings": 89,
  "dashboard": "toprate_week_v2_2026-12-24.html",
- "fingerprint": "32eed7e5d285"
+ "fingerprint": "11f29d7099ee"
 }
