@@ -1,29 +1,30 @@
 {
- "started": "2026-12-25T08:27:44",
+ "started": "2026-12-26T03:12:07",
  "dates": [
   "2026-12-26",
   "2026-12-27",
   "2026-12-28"
  ],
- "reason": "morning harvest",
+ "reason": "overnight harvest",
  "status": "ok",
  "acceptors": 1667,
  "rider_share": 0.96,
  "extract_max_date": "2026-12-28",
  "card_source": "toprate",
- "extract": "2026-12-24T21:25:13+00:00",
- "finished": "2026-12-25T09:50:12",
+ "extract": "2026-12-25T16:09:05+00:00",
+ "finished": "2026-12-26T04:33:05",
  "going": {
-  "Eagle Farm": "Soft 6",
+  "Eagle Farm": "Soft 5",
   "Morphettville": "Soft 5",
   "Pinjarra": "Good 4",
-  "Randwick": "Soft 5",
-  "Sandown": "Soft 6",
+  "Randwick": "Heavy 8",
+  "Sandown": "Good 4",
   "Sunshine Coast": "Heavy 10",
   "Albany": "Soft 5",
-  "Esperance": "Soft 5"
+  "Esperance": "Soft 5",
+  "Sha Tin": "Good"
  },
- "scratchings": 0,
+ "scratchings": 12,
  "dashboard": "toprate_week_v2_2026-12-26.html",
- "fingerprint": "1217ed154cdf"
+ "fingerprint": "ef341613c2fa"
 }
