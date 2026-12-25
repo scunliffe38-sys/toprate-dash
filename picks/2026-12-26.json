@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:33:05.658Z",
+ "saved": "2026-12-25T23:33:08.988Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -418,6 +418,15 @@
    "sp": 4.8,
    "fair": 15,
    "rating": 86.58
+  },
+  "Randwick|6|THRILLHUNTER": {
+   "on": 1,
+   "t": 1798241585920,
+   "name": "Thrill Hunter",
+   "tab": 13,
+   "sp": 4.8,
+   "fair": 17.84,
+   "rating": 86.08
   }
  }
 }
