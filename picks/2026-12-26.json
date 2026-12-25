@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:14:37.485Z",
+ "saved": "2026-12-25T23:14:40.846Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -82,6 +82,15 @@
    "sp": 8.5,
    "fair": 9.17,
    "rating": 88.97
+  },
+  "Sandown|4|ARDASHIR": {
+   "on": 1,
+   "t": 1798240477613,
+   "name": "Ardashir",
+   "tab": 10,
+   "sp": 7,
+   "fair": 11.21,
+   "rating": 88.43
   }
  }
 }
