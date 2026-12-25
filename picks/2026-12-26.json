@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:15:46.043Z",
+ "saved": "2026-12-25T23:15:52.611Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -145,6 +145,15 @@
    "sp": 34,
    "fair": 62.25,
    "rating": 80.67
+  },
+  "Sandown|6|SUNSHINEINMYPOCKET": {
+   "on": 1,
+   "t": 1798240549367,
+   "name": "Sunshineinmypocket",
+   "tab": 4,
+   "sp": 2.1,
+   "fair": 2.48,
+   "rating": 96.98
   }
  }
 }
