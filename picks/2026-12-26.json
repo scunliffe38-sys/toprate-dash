@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:14:33.646Z",
+ "saved": "2026-12-25T23:14:37.485Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -73,6 +73,15 @@
    "sp": 9,
    "fair": 8.55,
    "rating": 89.11
+  },
+  "Sandown|4|SWANDANCE": {
+   "on": 1,
+   "t": 1798240474380,
+   "name": "Swan Dance",
+   "tab": 8,
+   "sp": 8.5,
+   "fair": 9.17,
+   "rating": 88.97
   }
  }
 }
