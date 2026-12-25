@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:32:14.790Z",
+ "saved": "2026-12-25T23:32:18.642Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -292,6 +292,24 @@
    "sp": 7,
    "fair": 4.59,
    "rating": 91.15
+  },
+  "Randwick|3|DANCERSDELIGHT": {
+   "on": 1,
+   "t": 1798241535557,
+   "name": "Dancer's Delight",
+   "tab": 17,
+   "sp": 11,
+   "fair": 5.52,
+   "rating": 90.69
+  },
+  "Randwick|3|STELLAALASS": {
+   "on": 1,
+   "t": 1798241538446,
+   "name": "Stellaa Lass",
+   "tab": 13,
+   "sp": 7,
+   "fair": 9.28,
+   "rating": 89.39
   }
  }
 }
