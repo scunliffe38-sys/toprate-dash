@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:15:52.611Z",
+ "saved": "2026-12-25T23:16:03.815Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -154,6 +154,24 @@
    "sp": 2.1,
    "fair": 2.48,
    "rating": 96.98
+  },
+  "Sandown|6|HEDGED": {
+   "on": 1,
+   "t": 1798240559481,
+   "name": "Hedged",
+   "tab": 1,
+   "sp": 3.3,
+   "fair": 7.11,
+   "rating": 93.77
+  },
+  "Sandown|6|ACCREDITED": {
+   "on": 1,
+   "t": 1798240560489,
+   "name": "Accredited",
+   "tab": 2,
+   "sp": 5.5,
+   "fair": 4.95,
+   "rating": 94.87
   }
  }
 }
