@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:16:54.763Z",
+ "saved": "2026-12-25T23:17:12.790Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -88,13 +88,8 @@
    "rating": 88.43
   },
   "Sandown|4|CLISTE": {
-   "on": 1,
-   "t": 1798240486035,
-   "name": "Cliste",
-   "tab": 15,
-   "sp": 19,
-   "fair": 76.09,
-   "rating": 83.45
+   "on": 0,
+   "t": 1798240629474
   },
   "Sandown|5|GWENSGIRL": {
    "on": 1,
