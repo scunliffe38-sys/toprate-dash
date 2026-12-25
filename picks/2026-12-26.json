@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:14:58.852Z",
+ "saved": "2026-12-25T23:15:05.644Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -109,6 +109,15 @@
    "sp": 3.8,
    "fair": 3.97,
    "rating": 88.3
+  },
+  "Sandown|5|HELLOROMEO": {
+   "on": 1,
+   "t": 1798240502402,
+   "name": "Hello Romeo",
+   "tab": 3,
+   "sp": 4.6,
+   "fair": 4.9,
+   "rating": 87.67
   }
  }
 }
