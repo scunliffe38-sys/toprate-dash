@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:17:12.790Z",
+ "saved": "2026-12-25T23:27:45.686Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -171,6 +171,51 @@
    "sp": 12,
    "fair": 9.95,
    "rating": 85.73
+  },
+  "Sandown|7|DIRNASEER": {
+   "on": 1,
+   "t": 1798241257658,
+   "name": "Dirnaseer",
+   "tab": 5,
+   "sp": 13,
+   "fair": 8.8,
+   "rating": 90.29
+  },
+  "Sandown|7|AUTUMNSLIDE": {
+   "on": 1,
+   "t": 1798241258624,
+   "name": "Autumn Slide",
+   "tab": 11,
+   "sp": 5,
+   "fair": 6.7,
+   "rating": 90.99
+  },
+  "Sandown|7|ROSAAOTEAROA": {
+   "on": 1,
+   "t": 1798241260360,
+   "name": "Rosa Aotearoa",
+   "tab": 1,
+   "sp": 2.35,
+   "fair": 2.73,
+   "rating": 93.37
+  },
+  "Sandown|7|OLEROYALE": {
+   "on": 1,
+   "t": 1798241262261,
+   "name": "Ole Royale",
+   "tab": 7,
+   "sp": 5.5,
+   "fair": 9.5,
+   "rating": 90.09
+  },
+  "Sandown|8|BUCCLEUCH": {
+   "on": 1,
+   "t": 1798241265392,
+   "name": "Buccleuch",
+   "tab": 7,
+   "sp": 3,
+   "fair": 3.02,
+   "rating": 100.34
   }
  }
 }
