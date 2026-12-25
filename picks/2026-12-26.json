@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:32:41.473Z",
+ "saved": "2026-12-25T23:32:48.785Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -337,6 +337,33 @@
    "sp": 1.95,
    "fair": 3.07,
    "rating": 94.95
+  },
+  "Randwick|5|OCEANFRONT": {
+   "on": 1,
+   "t": 1798241564836,
+   "name": "Oceanfront",
+   "tab": 5,
+   "sp": 5,
+   "fair": 4.57,
+   "rating": 93.7
+  },
+  "Randwick|5|IMPERIALIST": {
+   "on": 1,
+   "t": 1798241565709,
+   "name": "Imperialist",
+   "tab": 2,
+   "sp": 6.5,
+   "fair": 6.41,
+   "rating": 92.65
+  },
+  "Randwick|5|BLACKRUN": {
+   "on": 1,
+   "t": 1798241568296,
+   "name": "Black Run",
+   "tab": 3,
+   "sp": 8,
+   "fair": 8.14,
+   "rating": 91.93
   }
  }
 }
