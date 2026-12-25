@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:14:26.450Z",
+ "saved": "2026-12-25T23:14:33.646Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -64,6 +64,15 @@
    "sp": 6,
    "fair": 8.62,
    "rating": 89.13
+  },
+  "Sandown|4|FIRSTENCOUNTER": {
+   "on": 1,
+   "t": 1798240470441,
+   "name": "First Encounter",
+   "tab": 1,
+   "sp": 9,
+   "fair": 8.55,
+   "rating": 89.11
   }
  }
 }
