@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:27:49.535Z",
+ "saved": "2026-12-25T23:27:57.827Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -225,6 +225,42 @@
    "sp": 2.75,
    "fair": 4.05,
    "rating": 99.56
+  },
+  "Sandown|8|PRESSER": {
+   "on": 1,
+   "t": 1798241272044,
+   "name": "Presser",
+   "tab": 8,
+   "sp": 8.5,
+   "fair": 9.27,
+   "rating": 97.27
+  },
+  "Sandown|8|HELLRIP": {
+   "on": 1,
+   "t": 1798241273467,
+   "name": "He'll Rip",
+   "tab": 12,
+   "sp": 8.5,
+   "fair": 8.44,
+   "rating": 97.52
+  },
+  "Sandown|8|SEAFALL": {
+   "on": 1,
+   "t": 1798241274469,
+   "name": "Seafall",
+   "tab": 6,
+   "sp": 15,
+   "fair": 14.24,
+   "rating": 96.13
+  },
+  "Sandown|9|CLEVORTREVER": {
+   "on": 1,
+   "t": 1798241277345,
+   "name": "Clevor Trever",
+   "tab": 2,
+   "sp": 2.45,
+   "fair": 2.65,
+   "rating": 93.34
   }
  }
 }
