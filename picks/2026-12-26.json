@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:32:59.715Z",
+ "saved": "2026-12-25T23:33:05.658Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -409,6 +409,15 @@
    "sp": 13,
    "fair": 14.28,
    "rating": 86.72
+  },
+  "Randwick|6|TAXATION": {
+   "on": 1,
+   "t": 1798241582608,
+   "name": "Taxation",
+   "tab": 5,
+   "sp": 4.8,
+   "fair": 15,
+   "rating": 86.58
   }
  }
 }
