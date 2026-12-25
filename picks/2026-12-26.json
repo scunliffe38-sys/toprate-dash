@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:32:48.785Z",
+ "saved": "2026-12-25T23:32:53.861Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -364,6 +364,24 @@
    "sp": 8,
    "fair": 8.14,
    "rating": 91.93
+  },
+  "Randwick|6|BRIGHTBURN": {
+   "on": 1,
+   "t": 1798241570818,
+   "name": "Brightburn",
+   "tab": 6,
+   "sp": 4.4,
+   "fair": 2.89,
+   "rating": 91.2
+  },
+  "Randwick|6|SHESASSORT": {
+   "on": 1,
+   "t": 1798241573409,
+   "name": "She's Assort",
+   "tab": 7,
+   "sp": 19,
+   "fair": 5.7,
+   "rating": 89.29
   }
  }
 }
