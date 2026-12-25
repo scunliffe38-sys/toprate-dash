@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-26",
+ "saved": "2026-12-25T23:13:49.428Z",
+ "picks": {
+  "Sandown|3|PARVENU": {
+   "on": 1,
+   "t": 1798240426906,
+   "name": "Parvenu",
+   "tab": 6,
+   "sp": 3.2,
+   "fair": 4.64,
+   "rating": 90.68
+  },
+  "Sandown|3|IMPONDERABLE": {
+   "on": 1,
+   "t": 1798240426906,
+   "name": "Imponderable",
+   "tab": 9,
+   "sp": 2.2,
+   "fair": 4.75,
+   "rating": 90.61
+  },
+  "Sandown|3|CARDIBEE": {
+   "on": 1,
+   "t": 1798240426906,
+   "name": "Cardi Bee",
+   "tab": 4,
+   "sp": 8,
+   "fair": 5.41,
+   "rating": 90.22
+  }
+ }
+}
