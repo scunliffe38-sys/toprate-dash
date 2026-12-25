@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:27:57.827Z",
+ "saved": "2026-12-25T23:28:48.067Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -261,6 +261,15 @@
    "sp": 2.45,
    "fair": 2.65,
    "rating": 93.34
+  },
+  "Sandown|9|RUSSIANMOONLITE": {
+   "on": 1,
+   "t": 1798241324795,
+   "name": "Russian Moonlite",
+   "tab": 8,
+   "sp": 4.4,
+   "fair": 6.19,
+   "rating": 91.03
   }
  }
 }
