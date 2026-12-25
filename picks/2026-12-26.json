@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:32:53.861Z",
+ "saved": "2026-12-25T23:32:59.715Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -382,6 +382,33 @@
    "sp": 19,
    "fair": 5.7,
    "rating": 89.29
+  },
+  "Randwick|6|TUSCANY": {
+   "on": 1,
+   "t": 1798241575258,
+   "name": "Tuscany",
+   "tab": 4,
+   "sp": 3.9,
+   "fair": 10.74,
+   "rating": 87.51
+  },
+  "Randwick|6|SHESEXTRA": {
+   "on": 1,
+   "t": 1798241576565,
+   "name": "She's Extra",
+   "tab": 11,
+   "sp": 14,
+   "fair": 14.14,
+   "rating": 86.74
+  },
+  "Randwick|6|NULLARBORJANE": {
+   "on": 1,
+   "t": 1798241579163,
+   "name": "Nullarbor Jane",
+   "tab": 3,
+   "sp": 13,
+   "fair": 14.28,
+   "rating": 86.72
   }
  }
 }
