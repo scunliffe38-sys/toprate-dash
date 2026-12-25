@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:13:49.428Z",
+ "saved": "2026-12-25T23:14:00.670Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -28,6 +28,15 @@
    "sp": 8,
    "fair": 5.41,
    "rating": 90.22
+  },
+  "Sandown|3|JUSTAJOURNEY": {
+   "on": 1,
+   "t": 1798240437368,
+   "name": "Just A Journey",
+   "tab": 2,
+   "sp": 9,
+   "fair": 7.28,
+   "rating": 89.37
   }
  }
 }
