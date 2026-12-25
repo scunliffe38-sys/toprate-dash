@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:28:48.067Z",
+ "saved": "2026-12-25T23:28:51.554Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -270,6 +270,15 @@
    "sp": 4.4,
    "fair": 6.19,
    "rating": 91.03
+  },
+  "Sandown|10|QUEENPETA": {
+   "on": 1,
+   "t": 1798241328142,
+   "name": "Queen Peta",
+   "tab": 8,
+   "sp": 1.5,
+   "fair": 1.64,
+   "rating": 97.62
   }
  }
 }
