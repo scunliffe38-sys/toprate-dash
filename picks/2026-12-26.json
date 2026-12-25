@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:32:18.642Z",
+ "saved": "2026-12-25T23:32:21.518Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -310,6 +310,15 @@
    "sp": 7,
    "fair": 9.28,
    "rating": 89.39
+  },
+  "Randwick|4|HURSTVILLEZAGREB": {
+   "on": 1,
+   "t": 1798241541438,
+   "name": "Hurstville Zagreb",
+   "tab": 6,
+   "sp": 1.75,
+   "fair": 2.89,
+   "rating": 98.57
   }
  }
 }
