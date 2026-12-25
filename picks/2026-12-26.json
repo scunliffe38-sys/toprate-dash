@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:14:49.166Z",
+ "saved": "2026-12-25T23:14:58.852Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -100,6 +100,15 @@
    "sp": 19,
    "fair": 76.09,
    "rating": 83.45
+  },
+  "Sandown|5|GWENSGIRL": {
+   "on": 1,
+   "t": 1798240495648,
+   "name": "Gwen's Girl",
+   "tab": 10,
+   "sp": 3.8,
+   "fair": 3.97,
+   "rating": 88.3
   }
  }
 }
