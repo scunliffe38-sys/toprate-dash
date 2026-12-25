@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:29:04.895Z",
+ "saved": "2026-12-25T23:32:14.790Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -283,6 +283,15 @@
   "Sandown|10|XARPO": {
    "on": 0,
    "t": 1798241341596
+  },
+  "Randwick|3|MASTERYODA": {
+   "on": 1,
+   "t": 1798241531569,
+   "name": "Master Yoda",
+   "tab": 2,
+   "sp": 7,
+   "fair": 4.59,
+   "rating": 91.15
   }
  }
 }
