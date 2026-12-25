@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:15:05.644Z",
+ "saved": "2026-12-25T23:15:10.133Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -118,6 +118,24 @@
    "sp": 4.6,
    "fair": 4.9,
    "rating": 87.67
+  },
+  "Sandown|5|BLETHYN": {
+   "on": 1,
+   "t": 1798240505831,
+   "name": "Blethyn",
+   "tab": 5,
+   "sp": 5.5,
+   "fair": 8.07,
+   "rating": 86.3
+  },
+  "Sandown|5|BELLUPA": {
+   "on": 1,
+   "t": 1798240506506,
+   "name": "Bel Lupa",
+   "tab": 11,
+   "sp": 6,
+   "fair": 7.34,
+   "rating": 86.58
   }
  }
 }
