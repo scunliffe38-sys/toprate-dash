@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-26T04:21:01.655Z",
+ "saved": "2026-12-26T04:21:07.790Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -481,6 +481,24 @@
    "sp": 1.95,
    "fair": 2.76,
    "rating": 101.61
+  },
+  "Randwick|8|MATIAS": {
+   "on": 1,
+   "t": 1798258862213,
+   "name": "Matias",
+   "tab": 3,
+   "sp": 5,
+   "fair": 6.9,
+   "rating": 98.88
+  },
+  "Randwick|8|JENNISMEADOW": {
+   "on": 1,
+   "t": 1798258864603,
+   "name": "Jenni's Meadow",
+   "tab": 4,
+   "sp": 9.5,
+   "fair": 4.1,
+   "rating": 100.39
   }
  }
 }
