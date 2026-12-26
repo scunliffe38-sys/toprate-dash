@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-26T04:20:39.073Z",
+ "saved": "2026-12-26T04:20:44.475Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -436,6 +436,24 @@
    "sp": 2.65,
    "fair": 4.5,
    "rating": 92.12
+  },
+  "Randwick|7|SCUROSTAR": {
+   "on": 1,
+   "t": 1798258840065,
+   "name": "Scuro Star",
+   "tab": 10,
+   "sp": 6.5,
+   "fair": 5.99,
+   "rating": 91.34
+  },
+  "Randwick|7|SAPPHIREROSE": {
+   "on": 1,
+   "t": 1798258841360,
+   "name": "Sapphire Rose",
+   "tab": 8,
+   "sp": 3.6,
+   "fair": 5.98,
+   "rating": 91.33
   }
  }
 }
