@@ -1,19 +1,19 @@
 {
- "started": "2026-12-26T18:11:02",
+ "started": "2026-12-26T19:01:20",
  "dates": [
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "Albany scratched R7 #5, R8 #1",
+ "reason": "Toowoomba scratched R2 #16",
  "status": "ok",
  "acceptors": 1667,
  "rider_share": 0.96,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
  "extract": "2026-12-25T21:25:06+00:00",
- "finished": "2026-12-26T18:32:36",
+ "finished": "2026-12-26T19:21:57",
  "going": {
   "Eagle Farm": "Good 4",
   "Morphettville": "Good 4",
@@ -28,7 +28,7 @@
   "Toowoomba": "Good 4",
   "Warwick": "Good 4"
  },
- "scratchings": 275,
+ "scratchings": 276,
  "dashboard": "toprate_week_v2_2026-12-26.html",
- "fingerprint": "ea700910f7d6"
+ "fingerprint": "7218dc243a19"
 }
