@@ -1,20 +1,20 @@
 {
- "started": "2026-12-27T09:13:02",
+ "started": "2026-12-27T08:28:00",
  "dates": [
   "2026-12-27",
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "retry: Geraldton scratched R6 #9, R9 #12; Newcastle scratched R1 #1/4/10/11, R2 #1/2/7/8, R3 #2/3/6/7/9/10/11, R4 #2/4/6/7/8/9/13/14/15/16/17, R5 #1/5/7/9/10/12/15/17, R6 #4/5/7/8/",
+ "reason": "morning harvest",
  "status": "ok",
  "acceptors": 836,
  "rider_share": 0.97,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
  "extract": "2026-12-26T21:25:30+00:00",
- "finished": "2026-12-27T09:37:27",
+ "finished": "2026-12-27T09:52:44",
  "going": {},
  "scratchings": 130,
  "dashboard": "toprate_week_v2_2026-12-27.html",
- "fingerprint": "f9c79c9c88b6"
+ "fingerprint": "9706636a843a"
 }
