@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-25T23:33:08.988Z",
+ "saved": "2026-12-26T04:20:39.073Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -427,6 +427,15 @@
    "sp": 4.8,
    "fair": 17.84,
    "rating": 86.08
+  },
+  "Randwick|7|WHOANELLIE": {
+   "on": 1,
+   "t": 1798258835006,
+   "name": "Whoa Nellie",
+   "tab": 5,
+   "sp": 2.65,
+   "fair": 4.5,
+   "rating": 92.12
   }
  }
 }
