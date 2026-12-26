@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-26T04:20:53.953Z",
+ "saved": "2026-12-26T04:20:57.699Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -463,6 +463,15 @@
    "sp": 18,
    "fair": 11.71,
    "rating": 89.45
+  },
+  "Randwick|7|ANDALEANDALE": {
+   "on": 1,
+   "t": 1798258854466,
+   "name": "Andale Andale",
+   "tab": 2,
+   "sp": 14,
+   "fair": 9.23,
+   "rating": 90.12
   }
  }
 }
