@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-26T04:26:28.523Z",
+ "saved": "2026-12-26T04:26:32.828Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -535,6 +535,24 @@
    "sp": 21,
    "fair": 5.84,
    "rating": 93.67
+  },
+  "Randwick|9|SOCIABLE": {
+   "on": 1,
+   "t": 1798259188857,
+   "name": "Sociable",
+   "tab": 17,
+   "sp": 5,
+   "fair": 7.3,
+   "rating": 93.03
+  },
+  "Randwick|9|FUNSHOW": {
+   "on": 1,
+   "t": 1798259189730,
+   "name": "Funshow",
+   "tab": 10,
+   "sp": 10,
+   "fair": 15.56,
+   "rating": 90.86
   }
  }
 }
