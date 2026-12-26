@@ -1,34 +1,34 @@
 {
- "started": "2026-12-26T11:01:35",
+ "started": "2026-12-26T12:02:09",
  "dates": [
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "Toowoomba going Good 4; Nhill going Soft 5; Pinjarra scratched R4 #3/9; Warwick going Good 4",
+ "reason": "Pinjarra scratched R2 #3, R3 #15/16/17/18; Esperance Soft 5 -> Good 4; Eagle Farm Soft 5 -> Good 4; Albany scratched R2 #11/12/13, R7 #11/12, R8 #11/12",
  "status": "ok",
  "acceptors": 1667,
  "rider_share": 0.96,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
  "extract": "2026-12-25T21:25:06+00:00",
- "finished": "2026-12-26T11:24:17",
+ "finished": "2026-12-26T12:23:35",
  "going": {
-  "Eagle Farm": "Soft 5",
+  "Eagle Farm": "Good 4",
   "Morphettville": "Soft 5",
   "Pinjarra": "Good 4",
   "Randwick": "Heavy 8",
   "Sandown": "Good 4",
   "Sunshine Coast": "Heavy 10",
   "Albany": "Soft 5",
-  "Esperance": "Soft 5",
+  "Esperance": "Good 4",
   "Nhill": "Soft 5",
   "Sha Tin": "Good",
   "Toowoomba": "Good 4",
   "Warwick": "Good 4"
  },
- "scratchings": 254,
+ "scratchings": 266,
  "dashboard": "toprate_week_v2_2026-12-26.html",
- "fingerprint": "13bc0658fc66"
+ "fingerprint": "1d28cebed572"
 }
