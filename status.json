@@ -1,34 +1,34 @@
 {
- "started": "2026-12-26T15:01:55",
+ "started": "2026-12-26T16:01:48",
  "dates": [
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "Morphettville scratched R8 #13; Sandown scratched R9 #3; Sunshine Coast Heavy 9 -> Heavy 8; Eagle Farm scratched R10 #7; Randwick Heavy 8 -> Soft 7",
+ "reason": "Sandown Good 3 -> Good 4; Albany Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 1667,
  "rider_share": 0.96,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
  "extract": "2026-12-25T21:25:06+00:00",
- "finished": "2026-12-26T15:23:47",
+ "finished": "2026-12-26T16:23:48",
  "going": {
   "Eagle Farm": "Good 4",
   "Morphettville": "Good 4",
   "Pinjarra": "Good 4",
   "Randwick": "Soft 7",
-  "Sandown": "Good 3",
+  "Sandown": "Good 4",
   "Sunshine Coast": "Heavy 8",
-  "Albany": "Soft 5",
+  "Albany": "Good 4",
   "Esperance": "Good 4",
   "Nhill": "Good 4",
   "Sha Tin": "Good",
   "Toowoomba": "Good 4",
   "Warwick": "Good 4"
  },
- "scratchings": 269,
+ "scratchings": 270,
  "dashboard": "toprate_week_v2_2026-12-26.html",
- "fingerprint": "88fb11610bdc"
+ "fingerprint": "85077b2fe82e"
 }
