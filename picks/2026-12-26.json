@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-26T04:21:11.473Z",
+ "saved": "2026-12-26T04:26:23.927Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -508,6 +508,24 @@
    "sp": 4.4,
    "fair": 8.54,
    "rating": 98.25
+  },
+  "Randwick|9|WARKING": {
+   "on": 1,
+   "t": 1798259180632,
+   "name": "War King",
+   "tab": 14,
+   "sp": 2.5,
+   "fair": 3.59,
+   "rating": 95.1
+  },
+  "Randwick|9|TRAPDOOR": {
+   "on": 1,
+   "t": 1798259183867,
+   "name": "Trapdoor",
+   "tab": 12,
+   "sp": 5,
+   "fair": 5.37,
+   "rating": 93.93
   }
  }
 }
