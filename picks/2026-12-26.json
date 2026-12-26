@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-26T04:26:23.927Z",
+ "saved": "2026-12-26T04:26:28.523Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -526,6 +526,15 @@
    "sp": 5,
    "fair": 5.37,
    "rating": 93.93
+  },
+  "Randwick|9|LETROISIR": {
+   "on": 1,
+   "t": 1798259185317,
+   "name": "Le Troisir",
+   "tab": 7,
+   "sp": 21,
+   "fair": 5.84,
+   "rating": 93.67
   }
  }
 }
