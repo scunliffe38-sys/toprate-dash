@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-26T04:26:40.030Z",
+ "saved": "2026-12-26T04:26:43.710Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -580,6 +580,15 @@
    "sp": 2.25,
    "fair": 5.86,
    "rating": 94
+  },
+  "Randwick|10|JUSTRESPONSE": {
+   "on": 1,
+   "t": 1798259200421,
+   "name": "Just Response",
+   "tab": 14,
+   "sp": 10,
+   "fair": 5.44,
+   "rating": 94.17
   }
  }
 }
