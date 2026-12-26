@@ -1,20 +1,24 @@
 {
- "started": "2026-12-27T08:28:00",
+ "started": "2026-12-27T10:00:53",
  "dates": [
   "2026-12-27",
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "morning harvest",
+ "reason": "Seymour going Good 4; Kerang going Soft 5; Kerang scratched R1 #2/7/8/9/11, R2 #10/12/13/14, R3 #1/11/13/14, R4 #1/7/13/14, R5 #5/12/13/14, R6 #11/12/13/14, R7 #7/9/10/12, R8 #2/4/",
  "status": "ok",
  "acceptors": 836,
  "rider_share": 0.97,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
  "extract": "2026-12-26T21:25:30+00:00",
- "finished": "2026-12-27T09:52:44",
- "going": {},
- "scratchings": 130,
+ "finished": "2026-12-27T10:22:23",
+ "going": {
+  "Seymour": "Good 4",
+  "Townsville": "Soft 6",
+  "Kerang": "Soft 5"
+ },
+ "scratchings": 168,
  "dashboard": "toprate_week_v2_2026-12-27.html",
- "fingerprint": "9706636a843a"
+ "fingerprint": "930e5f1608dc"
 }
