@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "saved": "2026-12-26T04:21:07.790Z",
+ "saved": "2026-12-26T04:21:11.473Z",
  "picks": {
   "Sandown|3|PARVENU": {
    "on": 1,
@@ -499,6 +499,15 @@
    "sp": 9.5,
    "fair": 4.1,
    "rating": 100.39
+  },
+  "Randwick|8|ROTAGILLA": {
+   "on": 1,
+   "t": 1798258868301,
+   "name": "Rotagilla",
+   "tab": 9,
+   "sp": 4.4,
+   "fair": 8.54,
+   "rating": 98.25
   }
  }
 }
