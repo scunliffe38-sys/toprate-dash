@@ -1,19 +1,19 @@
 {
- "started": "2026-12-26T17:01:38",
+ "started": "2026-12-26T17:25:32",
  "dates": [
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "Sunshine Coast Heavy 8 -> Soft 7",
+ "reason": "Albany scratched R5 #2",
  "status": "ok",
  "acceptors": 1667,
  "rider_share": 0.96,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
  "extract": "2026-12-25T21:25:06+00:00",
- "finished": "2026-12-26T17:23:08",
+ "finished": "2026-12-26T17:48:27",
  "going": {
   "Eagle Farm": "Good 4",
   "Morphettville": "Good 4",
@@ -28,7 +28,7 @@
   "Toowoomba": "Good 4",
   "Warwick": "Good 4"
  },
- "scratchings": 270,
+ "scratchings": 273,
  "dashboard": "toprate_week_v2_2026-12-26.html",
- "fingerprint": "763238611e17"
+ "fingerprint": "6326525c289f"
 }
