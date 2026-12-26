@@ -1,34 +1,20 @@
 {
- "started": "2026-12-26T21:01:08",
+ "started": "2026-12-27T03:11:28",
  "dates": [
-  "2026-12-26",
   "2026-12-27",
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "Toowoomba Good 4 -> Good 3",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 1667,
- "rider_share": 0.96,
+ "acceptors": 728,
+ "rider_share": 0.97,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
- "extract": "2026-12-25T21:25:06+00:00",
- "finished": "2026-12-26T21:22:19",
- "going": {
-  "Eagle Farm": "Good 4",
-  "Morphettville": "Good 4",
-  "Pinjarra": "Good 4",
-  "Randwick": "Soft 7",
-  "Sandown": "Good 4",
-  "Sunshine Coast": "Soft 7",
-  "Albany": "Good 4",
-  "Esperance": "Good 4",
-  "Nhill": "Good 4",
-  "Sha Tin": "Good",
-  "Toowoomba": "Good 3",
-  "Warwick": "Good 4"
- },
- "scratchings": 276,
- "dashboard": "toprate_week_v2_2026-12-26.html",
- "fingerprint": "56cef3d161b3"
+ "extract": "2026-12-26T16:09:13+00:00",
+ "finished": "2026-12-27T04:29:40",
+ "going": {},
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-27.html",
+ "fingerprint": "5a410fdc1966"
 }
