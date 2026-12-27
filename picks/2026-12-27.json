@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:27:44.840Z",
+ "saved": "2026-12-27T03:27:54.444Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -55,6 +55,15 @@
    "sp": 9,
    "fair": 7.15,
    "rating": 79.53
+  },
+  "Hobart|10|ONLYFORAMINUTE": {
+   "on": 1,
+   "t": 1798342071619,
+   "name": "Onlyforaminute",
+   "tab": 2,
+   "sp": 5,
+   "fair": 6.63,
+   "rating": 79.8
   }
  }
 }
