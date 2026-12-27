@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:28:09.903Z",
+ "saved": "2026-12-27T03:28:29.442Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -91,6 +91,24 @@
    "sp": 6,
    "fair": 12.46,
    "rating": 78.93
+  },
+  "Hobart|7|NIGHTINVADER": {
+   "on": 1,
+   "t": 1798342106353,
+   "name": "Night Invader",
+   "tab": 4,
+   "sp": 3.3,
+   "fair": 2.89,
+   "rating": 91.45
+  },
+  "Hobart|7|LITTLEEL": {
+   "on": 1,
+   "t": 1798342109223,
+   "name": "Little El",
+   "tab": 7,
+   "sp": 3.5,
+   "fair": 5.62,
+   "rating": 89.5
   }
  }
 }
