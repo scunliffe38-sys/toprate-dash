@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:32:44.299Z",
+ "saved": "2026-12-27T03:33:17.947Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -239,6 +239,15 @@
    "sp": 13,
    "fair": 5.96,
    "rating": 83.83
+  },
+  "Seymour|6|STUNTMAN": {
+   "on": 1,
+   "t": 1798342394851,
+   "name": "Stuntman",
+   "tab": 3,
+   "sp": 5.5,
+   "fair": 5.8,
+   "rating": 83.01
   }
  }
 }
