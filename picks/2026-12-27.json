@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T05:28:08.638Z",
+ "saved": "2026-12-27T05:28:13.885Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -289,13 +289,8 @@
    "t": 1798349285584
   },
   "Geraldton|2|RULETHEREALM": {
-   "on": 1,
-   "t": 1798349132367,
-   "name": "Rule The Realm",
-   "tab": 2,
-   "sp": 34,
-   "fair": 47.13,
-   "rating": 65.76
+   "on": 0,
+   "t": 1798349290685
   },
   "Geraldton|3|WRITTENWORDS": {
    "on": 1,
