@@ -1,27 +1,28 @@
 {
- "started": "2026-12-27T11:00:53",
+ "started": "2026-12-27T12:01:13",
  "dates": [
   "2026-12-27",
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "Newcastle going Heavy 9; Orange going Good 4; Hobart going Soft 5; Seymour scratched R2 #5; Kerang scratched R8 #12",
+ "reason": "Geraldton going Good 4; Geraldton scratched R2 #15, R9 #16/17; Kerang Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 836,
  "rider_share": 0.97,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
  "extract": "2026-12-26T21:25:30+00:00",
- "finished": "2026-12-27T11:22:35",
+ "finished": "2026-12-27T12:23:30",
  "going": {
+  "Geraldton": "Good 4",
   "Hobart": "Soft 5",
   "Newcastle": "Heavy 9",
   "Seymour": "Good 4",
   "Townsville": "Soft 6",
-  "Kerang": "Soft 5",
+  "Kerang": "Good 4",
   "Orange": "Good 4"
  },
- "scratchings": 170,
+ "scratchings": 173,
  "dashboard": "toprate_week_v2_2026-12-27.html",
- "fingerprint": "91aa54877c01"
+ "fingerprint": "65e2a654e44d"
 }
