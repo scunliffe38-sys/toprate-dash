@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T06:08:51.039Z",
+ "saved": "2026-12-27T06:09:14.384Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -556,6 +556,51 @@
    "sp": 8.5,
    "fair": 30.15,
    "rating": 79.67
+  },
+  "Geraldton|9|JUSTWALTERJOHN": {
+   "on": 1,
+   "t": 1798351751216,
+   "name": "Just Walter John",
+   "tab": 9,
+   "sp": 2.45,
+   "fair": 5.44,
+   "rating": 80.4
+  },
+  "Geraldton|9|CHAMPEZE": {
+   "on": 1,
+   "t": 1798351751216,
+   "name": "Champeze",
+   "tab": 6,
+   "sp": 4.4,
+   "fair": 5.73,
+   "rating": 80.21
+  },
+  "Geraldton|9|GOLDKEEPER": {
+   "on": 1,
+   "t": 1798351751216,
+   "name": "Gold Keeper",
+   "tab": 1,
+   "sp": 21,
+   "fair": 8.99,
+   "rating": 79.02
+  },
+  "Geraldton|9|GIRLSONFIRE": {
+   "on": 1,
+   "t": 1798351751216,
+   "name": "Girls On Fire",
+   "tab": 8,
+   "sp": 9,
+   "fair": 12.39,
+   "rating": 78.2
+  },
+  "Geraldton|9|TANGORHYTHM": {
+   "on": 1,
+   "t": 1798351751216,
+   "name": "Tango Rhythm",
+   "tab": 14,
+   "sp": 26,
+   "fair": 40.21,
+   "rating": 75.07
   }
  }
 }
