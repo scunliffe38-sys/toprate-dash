@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:30:00.534Z",
+ "saved": "2026-12-27T03:30:07.036Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -140,6 +140,15 @@
   "Seymour|5|SUPERPARADISE": {
    "on": 0,
    "t": 1798342197490
+  },
+  "Seymour|5|MELEYS": {
+   "on": 1,
+   "t": 1798342203988,
+   "name": "Meleys",
+   "tab": 9,
+   "sp": 2.45,
+   "fair": 5.54,
+   "rating": 82.76
   }
  }
 }
