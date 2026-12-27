@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:28:29.442Z",
+ "saved": "2026-12-27T03:29:47.951Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -109,6 +109,42 @@
    "sp": 3.5,
    "fair": 5.62,
    "rating": 89.5
+  },
+  "Seymour|5|KINGMAYWIN": {
+   "on": 1,
+   "t": 1798342184696,
+   "name": "King Maywin",
+   "tab": 11,
+   "sp": 5.5,
+   "fair": 5.01,
+   "rating": 83.01
+  },
+  "Seymour|5|COOLSAVANNA": {
+   "on": 1,
+   "t": 1798342184696,
+   "name": "Cool Savanna",
+   "tab": 1,
+   "sp": 7,
+   "fair": 7.47,
+   "rating": 81.97
+  },
+  "Seymour|5|DJOCKOVIC": {
+   "on": 1,
+   "t": 1798342184696,
+   "name": "Djockovic",
+   "tab": 3,
+   "sp": 26,
+   "fair": 42.19,
+   "rating": 77.34
+  },
+  "Seymour|5|SUPERPARADISE": {
+   "on": 1,
+   "t": 1798342184696,
+   "name": "Super Paradise",
+   "tab": 6,
+   "sp": 71,
+   "fair": 74.8,
+   "rating": 75.8
   }
  }
 }
