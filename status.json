@@ -1,18 +1,18 @@
 {
- "started": "2026-12-27T13:01:13",
+ "started": "2026-12-27T14:01:07",
  "dates": [
   "2026-12-27",
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "Kerang scratched R5 #8; Townsville Soft 6 -> Soft 5; Townsville scratched R5 #5/12, R8 #14/18",
+ "reason": "Newcastle scratched R3 #4, R4 #1; Orange scratched R1 #5",
  "status": "ok",
  "acceptors": 836,
  "rider_share": 0.97,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
  "extract": "2026-12-26T21:25:30+00:00",
- "finished": "2026-12-27T13:23:15",
+ "finished": "2026-12-27T14:23:03",
  "going": {
   "Geraldton": "Good 4",
   "Hobart": "Soft 5",
@@ -22,7 +22,7 @@
   "Kerang": "Good 4",
   "Orange": "Good 4"
  },
- "scratchings": 178,
+ "scratchings": 181,
  "dashboard": "toprate_week_v2_2026-12-27.html",
- "fingerprint": "7ceca97f3bdf"
+ "fingerprint": "cbdfaa6b22b5"
 }
