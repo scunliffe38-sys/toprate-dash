@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T06:07:14.759Z",
+ "saved": "2026-12-27T06:07:24.403Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -453,6 +453,15 @@
    "sp": 21,
    "fair": 26.03,
    "rating": 72.39
+  },
+  "Geraldton|6|ACQUIREDTASTE": {
+   "on": 1,
+   "t": 1798351641220,
+   "name": "Acquired Taste",
+   "tab": 4,
+   "sp": 4.8,
+   "fair": 8.89,
+   "rating": 75.27
   }
  }
 }
