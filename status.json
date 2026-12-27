@@ -1,18 +1,18 @@
 {
- "started": "2026-12-27T17:30:27",
+ "started": "2026-12-27T18:15:26",
  "dates": [
   "2026-12-27",
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "Seymour scratched R8 #14",
+ "reason": "Townsville scratched R8 #17",
  "status": "ok",
  "acceptors": 836,
  "rider_share": 0.97,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
  "extract": "2026-12-26T21:25:30+00:00",
- "finished": "2026-12-27T17:53:14",
+ "finished": "2026-12-27T18:40:42",
  "going": {
   "Geraldton": "Good 4",
   "Hobart": "Good 4",
@@ -22,7 +22,7 @@
   "Kerang": "Good 4",
   "Orange": "Good 4"
  },
- "scratchings": 184,
+ "scratchings": 185,
  "dashboard": "toprate_week_v2_2026-12-27.html",
- "fingerprint": "f79ff2881f72"
+ "fingerprint": "8d7f2dfb9f2a"
 }
