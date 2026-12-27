@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T06:07:46.522Z",
+ "saved": "2026-12-27T06:07:57.071Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -509,13 +509,8 @@
    "rating": 80.14
   },
   "Geraldton|7|OCEANSABOVE": {
-   "on": 1,
-   "t": 1798351663310,
-   "name": "Oceans Above",
-   "tab": 10,
-   "sp": 23,
-   "fair": 58.36,
-   "rating": 77.98
+   "on": 0,
+   "t": 1798351673939
   }
  }
 }
