@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T06:37:28.529Z",
+ "saved": "2026-12-27T06:38:58.953Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -512,13 +512,8 @@
    "rating": 84.66
   },
   "Geraldton|8|PATCHWORK": {
-   "on": 1,
-   "t": 1798351727661,
-   "name": "Patchwork",
-   "tab": 5,
-   "sp": 12,
-   "fair": 5.19,
-   "rating": 84.44
+   "on": 0,
+   "t": 1798353535648
   },
   "Geraldton|8|DIRTYHABITS": {
    "on": 1,
