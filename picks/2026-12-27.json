@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T06:38:58.953Z",
+ "saved": "2026-12-27T06:39:33.264Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -586,6 +586,15 @@
    "sp": 26,
    "fair": 40.21,
    "rating": 75.07
+  },
+  "Geraldton|8|NOBLETOUCH": {
+   "on": 1,
+   "t": 1798353570132,
+   "name": "Noble Touch",
+   "tab": 12,
+   "sp": 7.5,
+   "fair": 6.99,
+   "rating": 83.67
   }
  }
 }
