@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:30:22.219Z",
+ "saved": "2026-12-27T03:30:37.016Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -176,6 +176,15 @@
    "sp": 3.7,
    "fair": 7.87,
    "rating": 82.14
+  },
+  "Seymour|7|MASTERTAJ": {
+   "on": 1,
+   "t": 1798342233808,
+   "name": "Master Taj",
+   "tab": 5,
+   "sp": 2,
+   "fair": 1.91,
+   "rating": 84.11
   }
  }
 }
