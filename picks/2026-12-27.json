@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-27",
+ "saved": "2026-12-27T03:27:02.526Z",
+ "picks": {
+  "Hobart|9|DURAZZO": {
+   "on": 1,
+   "t": 1798342019092,
+   "name": "Durazzo",
+   "tab": 1,
+   "sp": 2.6,
+   "fair": 2.85,
+   "rating": 94.27
+  },
+  "Hobart|9|CRIPPS": {
+   "on": 1,
+   "t": 1798342020009,
+   "name": "Cripps",
+   "tab": 4,
+   "sp": 2.05,
+   "fair": 3.07,
+   "rating": 94.07
+  }
+ }
+}
