@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:30:07.036Z",
+ "saved": "2026-12-27T03:30:17.252Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -149,6 +149,15 @@
    "sp": 2.45,
    "fair": 5.54,
    "rating": 82.76
+  },
+  "Seymour|6|FERRARIO": {
+   "on": 1,
+   "t": 1798342213775,
+   "name": "Ferrario",
+   "tab": 1,
+   "sp": 7,
+   "fair": 5.22,
+   "rating": 83.35
   }
  }
 }
