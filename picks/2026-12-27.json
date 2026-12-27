@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:30:37.016Z",
+ "saved": "2026-12-27T03:32:44.299Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -185,6 +185,60 @@
    "sp": 2,
    "fair": 1.91,
    "rating": 84.11
+  },
+  "Seymour|8|GRANPARADISO": {
+   "on": 1,
+   "t": 1798342355975,
+   "name": "Gran Paradiso",
+   "tab": 15,
+   "sp": 7.5,
+   "fair": 11.71,
+   "rating": 81.97
+  },
+  "Seymour|8|SIRLOYNE": {
+   "on": 1,
+   "t": 1798342356713,
+   "name": "Sir Loyne",
+   "tab": 11,
+   "sp": 8,
+   "fair": 10.75,
+   "rating": 82.18
+  },
+  "Seymour|8|LESBRAVES": {
+   "on": 1,
+   "t": 1798342357523,
+   "name": "Les Braves",
+   "tab": 2,
+   "sp": 16,
+   "fair": 8.73,
+   "rating": 82.76
+  },
+  "Seymour|8|UNDISPUTABLE": {
+   "on": 1,
+   "t": 1798342359023,
+   "name": "Undisputable",
+   "tab": 6,
+   "sp": 5.5,
+   "fair": 7.11,
+   "rating": 83.31
+  },
+  "Seymour|8|LABELMAKER": {
+   "on": 1,
+   "t": 1798342360024,
+   "name": "Labelmaker",
+   "tab": 7,
+   "sp": 5.5,
+   "fair": 6.38,
+   "rating": 83.68
+  },
+  "Seymour|8|VEGASMISSILE": {
+   "on": 1,
+   "t": 1798342361019,
+   "name": "Vegas Missile",
+   "tab": 14,
+   "sp": 13,
+   "fair": 5.96,
+   "rating": 83.83
   }
  }
 }
