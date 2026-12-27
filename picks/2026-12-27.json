@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T06:36:20.566Z",
+ "saved": "2026-12-27T06:37:00.902Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -428,13 +428,8 @@
    "rating": 75.8
   },
   "Geraldton|6|NOBILDONNA": {
-   "on": 1,
-   "t": 1798351631571,
-   "name": "Nobildonna",
-   "tab": 14,
-   "sp": 7.5,
-   "fair": 9.77,
-   "rating": 75
+   "on": 0,
+   "t": 1798353417757
   },
   "Geraldton|6|EXTRAZERO": {
    "on": 1,
