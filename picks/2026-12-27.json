@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:30:17.252Z",
+ "saved": "2026-12-27T03:30:22.219Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -158,6 +158,24 @@
    "sp": 7,
    "fair": 5.22,
    "rating": 83.35
+  },
+  "Seymour|6|THEMUFFINMAN": {
+   "on": 1,
+   "t": 1798342218294,
+   "name": "The Muffin Man",
+   "tab": 6,
+   "sp": 5,
+   "fair": 6.33,
+   "rating": 82.74
+  },
+  "Seymour|6|HURCO": {
+   "on": 1,
+   "t": 1798342219169,
+   "name": "Hurco",
+   "tab": 5,
+   "sp": 3.7,
+   "fair": 7.87,
+   "rating": 82.14
   }
  }
 }
