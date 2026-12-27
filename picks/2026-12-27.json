@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T06:39:54.628Z",
+ "saved": "2026-12-27T06:43:33.806Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -585,6 +585,15 @@
   "Geraldton|8|NOBLETOUCH": {
    "on": 0,
    "t": 1798353590836
+  },
+  "Geraldton|9|SWEXAN": {
+   "on": 1,
+   "t": 1798353810424,
+   "name": "Swexan",
+   "tab": 15,
+   "sp": 7.5,
+   "fair": 8,
+   "rating": 79.38
   }
  }
 }
