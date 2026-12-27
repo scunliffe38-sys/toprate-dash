@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T06:07:24.403Z",
+ "saved": "2026-12-27T06:07:46.522Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -462,6 +462,60 @@
    "sp": 4.8,
    "fair": 8.89,
    "rating": 75.27
+  },
+  "Geraldton|7|DEGRANDHOMME": {
+   "on": 1,
+   "t": 1798351663310,
+   "name": "De Grandhomme",
+   "tab": 1,
+   "sp": 4,
+   "fair": 2.4,
+   "rating": 87.12
+  },
+  "Geraldton|7|SOUTHLAND": {
+   "on": 1,
+   "t": 1798351663310,
+   "name": "Southland",
+   "tab": 4,
+   "sp": 3.3,
+   "fair": 4.68,
+   "rating": 85.22
+  },
+  "Geraldton|7|COLLECTIVE": {
+   "on": 1,
+   "t": 1798351663310,
+   "name": "Collective",
+   "tab": 5,
+   "sp": 9.5,
+   "fair": 12.02,
+   "rating": 82.48
+  },
+  "Geraldton|7|LEONARDODAGREY": {
+   "on": 1,
+   "t": 1798351663310,
+   "name": "Leonardo Da Grey",
+   "tab": 9,
+   "sp": 11,
+   "fair": 17.89,
+   "rating": 81.35
+  },
+  "Geraldton|7|TOURETTO": {
+   "on": 1,
+   "t": 1798351663310,
+   "name": "Touretto",
+   "tab": 2,
+   "sp": 23,
+   "fair": 27.27,
+   "rating": 80.14
+  },
+  "Geraldton|7|OCEANSABOVE": {
+   "on": 1,
+   "t": 1798351663310,
+   "name": "Oceans Above",
+   "tab": 10,
+   "sp": 23,
+   "fair": 58.36,
+   "rating": 77.98
   }
  }
 }
