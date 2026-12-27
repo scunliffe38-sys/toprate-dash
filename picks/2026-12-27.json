@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T05:28:13.885Z",
+ "saved": "2026-12-27T06:07:14.759Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -408,6 +408,51 @@
    "sp": 10,
    "fair": 11.4,
    "rating": 75.94
+  },
+  "Geraldton|6|CRAMPINMYSTYLE": {
+   "on": 1,
+   "t": 1798351631571,
+   "name": "Crampin' My Style",
+   "tab": 3,
+   "sp": 2.75,
+   "fair": 2.74,
+   "rating": 78.44
+  },
+  "Geraldton|6|CRIMMO": {
+   "on": 1,
+   "t": 1798351631571,
+   "name": "Crimmo",
+   "tab": 1,
+   "sp": 5.5,
+   "fair": 7.15,
+   "rating": 75.8
+  },
+  "Geraldton|6|NOBILDONNA": {
+   "on": 1,
+   "t": 1798351631571,
+   "name": "Nobildonna",
+   "tab": 14,
+   "sp": 7.5,
+   "fair": 9.77,
+   "rating": 75
+  },
+  "Geraldton|6|EXTRAZERO": {
+   "on": 1,
+   "t": 1798351631572,
+   "name": "Extra Zero",
+   "tab": 2,
+   "sp": 16,
+   "fair": 12.31,
+   "rating": 74.38
+  },
+  "Geraldton|6|HILLSIDEHORACE": {
+   "on": 1,
+   "t": 1798351631572,
+   "name": "Hillside Horace",
+   "tab": 8,
+   "sp": 21,
+   "fair": 26.03,
+   "rating": 72.39
   }
  }
 }
