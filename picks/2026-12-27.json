@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T05:26:16.817Z",
+ "saved": "2026-12-27T05:26:35.063Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -396,6 +396,33 @@
    "sp": 8,
    "fair": 7.87,
    "rating": 77.42
+  },
+  "Geraldton|5|TRULYGALLANT": {
+   "on": 1,
+   "t": 1798349191960,
+   "name": "Truly Gallant",
+   "tab": 3,
+   "sp": 3.1,
+   "fair": 2.93,
+   "rating": 79.72
+  },
+  "Geraldton|5|CANTILEVER": {
+   "on": 1,
+   "t": 1798349191960,
+   "name": "Cantilever",
+   "tab": 2,
+   "sp": 4.2,
+   "fair": 3.6,
+   "rating": 79.09
+  },
+  "Geraldton|5|MYSTERYBULLET": {
+   "on": 1,
+   "t": 1798349191960,
+   "name": "Mystery Bullet",
+   "tab": 11,
+   "sp": 10,
+   "fair": 11.4,
+   "rating": 75.94
   }
  }
 }
