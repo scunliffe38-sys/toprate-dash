@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:27:02.526Z",
+ "saved": "2026-12-27T03:27:23.128Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -19,6 +19,15 @@
    "sp": 2.05,
    "fair": 3.07,
    "rating": 94.07
+  },
+  "Hobart|10|ZAMBEZIBLONDE": {
+   "on": 1,
+   "t": 1798342040091,
+   "name": "Zambezi Blonde",
+   "tab": 1,
+   "sp": 2.6,
+   "fair": 4.38,
+   "rating": 81.02
   }
  }
 }
