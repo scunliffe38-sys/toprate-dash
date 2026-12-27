@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:35:17.906Z",
+ "saved": "2026-12-27T05:25:35.446Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -261,6 +261,51 @@
    "sp": 7.5,
    "fair": 9.73,
    "rating": 81.56
+  },
+  "Geraldton|2|BUBBLESINRIO": {
+   "on": 1,
+   "t": 1798349132367,
+   "name": "Bubbles In Rio",
+   "tab": 7,
+   "sp": 3.2,
+   "fair": 2.42,
+   "rating": 73.64
+  },
+  "Geraldton|2|RASTAFARI": {
+   "on": 1,
+   "t": 1798349132367,
+   "name": "Rastafari",
+   "tab": 5,
+   "sp": 1.7,
+   "fair": 3.55,
+   "rating": 72.78
+  },
+  "Geraldton|2|MADAME": {
+   "on": 1,
+   "t": 1798349132367,
+   "name": "Ma Dame",
+   "tab": 8,
+   "sp": 16,
+   "fair": 15.93,
+   "rating": 68.67
+  },
+  "Geraldton|2|ALITTLESCOONER": {
+   "on": 1,
+   "t": 1798349132367,
+   "name": "Alittle Scooner",
+   "tab": 4,
+   "sp": 20,
+   "fair": 27.41,
+   "rating": 67.21
+  },
+  "Geraldton|2|RULETHEREALM": {
+   "on": 1,
+   "t": 1798349132367,
+   "name": "Rule The Realm",
+   "tab": 2,
+   "sp": 34,
+   "fair": 47.13,
+   "rating": 65.76
   }
  }
 }
