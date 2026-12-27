@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:27:54.444Z",
+ "saved": "2026-12-27T03:28:09.903Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -64,6 +64,33 @@
    "sp": 5,
    "fair": 6.63,
    "rating": 79.8
+  },
+  "Hobart|8|ARISTOPOLOS": {
+   "on": 1,
+   "t": 1798342086847,
+   "name": "Aristopolos",
+   "tab": 1,
+   "sp": 1.65,
+   "fair": 2.05,
+   "rating": 84.07
+  },
+  "Hobart|8|VALLEYSTAR": {
+   "on": 1,
+   "t": 1798342086847,
+   "name": "Valley Star",
+   "tab": 3,
+   "sp": 7.5,
+   "fair": 4.41,
+   "rating": 81.9
+  },
+  "Hobart|8|KINGCANDY": {
+   "on": 1,
+   "t": 1798342086847,
+   "name": "King Candy",
+   "tab": 2,
+   "sp": 6,
+   "fair": 12.46,
+   "rating": 78.93
   }
  }
 }
