@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T05:25:58.203Z",
+ "saved": "2026-12-27T05:26:16.817Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -360,6 +360,42 @@
    "sp": 41,
    "fair": 93.35,
    "rating": 69.89
+  },
+  "Geraldton|4|SAFARIBOY": {
+   "on": 1,
+   "t": 1798349173478,
+   "name": "Safari Boy",
+   "tab": 3,
+   "sp": 3.9,
+   "fair": 4.19,
+   "rating": 79.29
+  },
+  "Geraldton|4|MTMAGNETGOLD": {
+   "on": 1,
+   "t": 1798349173478,
+   "name": "Mt Magnet Gold",
+   "tab": 9,
+   "sp": 4.4,
+   "fair": 5.04,
+   "rating": 78.77
+  },
+  "Geraldton|4|CLEVERCOMBAT": {
+   "on": 1,
+   "t": 1798349173478,
+   "name": "Clever Combat",
+   "tab": 7,
+   "sp": 3.7,
+   "fair": 6.85,
+   "rating": 77.85
+  },
+  "Geraldton|4|KENTUCKYBLUE": {
+   "on": 1,
+   "t": 1798349173478,
+   "name": "Kentucky Blue",
+   "tab": 1,
+   "sp": 8,
+   "fair": 7.87,
+   "rating": 77.42
   }
  }
 }
