@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T06:39:33.264Z",
+ "saved": "2026-12-27T06:39:54.628Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -525,13 +525,8 @@
    "rating": 83.93
   },
   "Geraldton|8|LETSDEAL": {
-   "on": 1,
-   "t": 1798351727661,
-   "name": "Let'sdeal",
-   "tab": 4,
-   "sp": 15,
-   "fair": 10.51,
-   "rating": 82.53
+   "on": 0,
+   "t": 1798353591619
   },
   "Geraldton|8|MIFFMUFFEREDMOOF": {
    "on": 1,
@@ -588,13 +583,8 @@
    "rating": 75.07
   },
   "Geraldton|8|NOBLETOUCH": {
-   "on": 1,
-   "t": 1798353570132,
-   "name": "Noble Touch",
-   "tab": 12,
-   "sp": 7.5,
-   "fair": 6.99,
-   "rating": 83.67
+   "on": 0,
+   "t": 1798353590836
   }
  }
 }
