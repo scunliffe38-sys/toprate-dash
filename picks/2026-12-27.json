@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:29:47.951Z",
+ "saved": "2026-12-27T03:30:00.534Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -138,13 +138,8 @@
    "rating": 77.34
   },
   "Seymour|5|SUPERPARADISE": {
-   "on": 1,
-   "t": 1798342184696,
-   "name": "Super Paradise",
-   "tab": 6,
-   "sp": 71,
-   "fair": 74.8,
-   "rating": 75.8
+   "on": 0,
+   "t": 1798342197490
   }
  }
 }
