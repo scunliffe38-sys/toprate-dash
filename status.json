@@ -1,28 +1,21 @@
 {
- "started": "2026-12-27T18:15:26",
+ "started": "2026-12-28T03:14:38",
  "dates": [
-  "2026-12-27",
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "Townsville scratched R8 #17",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 836,
- "rider_share": 0.97,
+ "acceptors": 515,
+ "rider_share": 0.94,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
- "extract": "2026-12-26T21:25:30+00:00",
- "finished": "2026-12-27T18:40:42",
+ "extract": "2026-12-27T16:12:13+00:00",
+ "finished": "2026-12-28T04:19:09",
  "going": {
-  "Geraldton": "Good 4",
-  "Hobart": "Good 4",
-  "Newcastle": "Soft 7",
-  "Seymour": "Good 3",
-  "Townsville": "Soft 5",
-  "Kerang": "Good 4",
-  "Orange": "Good 4"
+  "Bunbury": "Good 4"
  },
- "scratchings": 185,
- "dashboard": "toprate_week_v2_2026-12-27.html",
- "fingerprint": "8d7f2dfb9f2a"
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-28.html",
+ "fingerprint": "270b05b86ad4"
 }
