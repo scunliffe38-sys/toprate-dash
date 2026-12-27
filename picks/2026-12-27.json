@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:33:17.947Z",
+ "saved": "2026-12-27T03:35:06.440Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -241,13 +241,17 @@
    "rating": 83.83
   },
   "Seymour|6|STUNTMAN": {
+   "on": 0,
+   "t": 1798342503093
+  },
+  "Seymour|6|ROMUALD": {
    "on": 1,
-   "t": 1798342394851,
-   "name": "Stuntman",
-   "tab": 3,
-   "sp": 5.5,
-   "fair": 5.8,
-   "rating": 83.01
+   "t": 1798342506320,
+   "name": "Romuald",
+   "tab": 11,
+   "sp": 4.8,
+   "fair": 8.61,
+   "rating": 81.89
   }
  }
 }
