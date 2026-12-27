@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T06:37:00.902Z",
+ "saved": "2026-12-27T06:37:28.529Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -428,8 +428,13 @@
    "rating": 75.8
   },
   "Geraldton|6|NOBILDONNA": {
-   "on": 0,
-   "t": 1798353417757
+   "on": 1,
+   "t": 1798353448294,
+   "name": "Nobildonna",
+   "tab": 14,
+   "sp": 7.5,
+   "fair": 9.77,
+   "rating": 75
   },
   "Geraldton|6|EXTRAZERO": {
    "on": 1,
@@ -441,13 +446,8 @@
    "rating": 74.38
   },
   "Geraldton|6|HILLSIDEHORACE": {
-   "on": 1,
-   "t": 1798351631572,
-   "name": "Hillside Horace",
-   "tab": 8,
-   "sp": 21,
-   "fair": 26.03,
-   "rating": 72.39
+   "on": 0,
+   "t": 1798353445478
   },
   "Geraldton|6|ACQUIREDTASTE": {
    "on": 0,
