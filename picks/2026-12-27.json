@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T05:26:41.575Z",
+ "saved": "2026-12-27T05:28:08.638Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -281,22 +281,12 @@
    "rating": 72.78
   },
   "Geraldton|2|MADAME": {
-   "on": 1,
-   "t": 1798349132367,
-   "name": "Ma Dame",
-   "tab": 8,
-   "sp": 16,
-   "fair": 15.93,
-   "rating": 68.67
+   "on": 0,
+   "t": 1798349284482
   },
   "Geraldton|2|ALITTLESCOONER": {
-   "on": 1,
-   "t": 1798349132367,
-   "name": "Alittle Scooner",
-   "tab": 4,
-   "sp": 20,
-   "fair": 27.41,
-   "rating": 67.21
+   "on": 0,
+   "t": 1798349285584
   },
   "Geraldton|2|RULETHEREALM": {
    "on": 1,
