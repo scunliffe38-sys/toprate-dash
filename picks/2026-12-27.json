@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T05:25:35.446Z",
+ "saved": "2026-12-27T05:25:58.203Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -306,6 +306,60 @@
    "sp": 34,
    "fair": 47.13,
    "rating": 65.76
+  },
+  "Geraldton|3|WRITTENWORDS": {
+   "on": 1,
+   "t": 1798349155140,
+   "name": "Written Words",
+   "tab": 4,
+   "sp": 5,
+   "fair": 3.33,
+   "rating": 79.25
+  },
+  "Geraldton|3|SHESCAPITANA": {
+   "on": 1,
+   "t": 1798349155140,
+   "name": "She's Capitana",
+   "tab": 2,
+   "sp": 7,
+   "fair": 7.01,
+   "rating": 77.14
+  },
+  "Geraldton|3|LIFEYOUNGEVER": {
+   "on": 1,
+   "t": 1798349155140,
+   "name": "Life Young Ever",
+   "tab": 1,
+   "sp": 1.95,
+   "fair": 7.16,
+   "rating": 77.13
+  },
+  "Geraldton|3|BEAUSALAD": {
+   "on": 1,
+   "t": 1798349155140,
+   "name": "Beau's A Lad",
+   "tab": 3,
+   "sp": 6,
+   "fair": 9.39,
+   "rating": 76.3
+  },
+  "Geraldton|3|HIMIZU": {
+   "on": 1,
+   "t": 1798349155140,
+   "name": "Himizu",
+   "tab": 6,
+   "sp": 11,
+   "fair": 9.71,
+   "rating": 76.24
+  },
+  "Geraldton|3|WEAPONIZE": {
+   "on": 1,
+   "t": 1798349155140,
+   "name": "Weaponize",
+   "tab": 10,
+   "sp": 41,
+   "fair": 93.35,
+   "rating": 69.89
   }
  }
 }
