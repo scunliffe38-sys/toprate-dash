@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "saved": "2026-12-27T03:27:23.128Z",
+ "saved": "2026-12-27T03:27:44.840Z",
  "picks": {
   "Hobart|9|DURAZZO": {
    "on": 1,
@@ -28,6 +28,33 @@
    "sp": 2.6,
    "fair": 4.38,
    "rating": 81.02
+  },
+  "Hobart|10|GOLDARMOUR": {
+   "on": 1,
+   "t": 1798342061675,
+   "name": "Gold Armour",
+   "tab": 3,
+   "sp": 3.7,
+   "fair": 6.77,
+   "rating": 79.72
+  },
+  "Hobart|10|GEEGEEHAILSTORM": {
+   "on": 1,
+   "t": 1798342061675,
+   "name": "Geegeehailstorm",
+   "tab": 5,
+   "sp": 12,
+   "fair": 6.97,
+   "rating": 79.6
+  },
+  "Hobart|10|GEEGEESCHASER": {
+   "on": 1,
+   "t": 1798342061675,
+   "name": "Geegeeschaser",
+   "tab": 6,
+   "sp": 9,
+   "fair": 7.15,
+   "rating": 79.53
   }
  }
 }
