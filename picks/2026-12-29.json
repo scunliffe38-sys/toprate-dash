@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-28T22:30:56.263Z",
+ "saved": "2026-12-28T22:31:12.753Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -73,6 +73,15 @@
    "sp": 5,
    "fair": 6.6,
    "rating": 71.65
+  },
+  "Yarra Glen|4|KINGCAMPANIA": {
+   "on": 1,
+   "t": 1798497069579,
+   "name": "King Campania",
+   "tab": 3,
+   "sp": 7,
+   "fair": 17.45,
+   "rating": 69.03
   }
  }
 }
