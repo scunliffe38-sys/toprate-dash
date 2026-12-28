@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T01:22:02.598Z",
+ "saved": "2026-12-28T03:37:49.456Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -104,6 +104,33 @@
   "Stony Creek|3|SASSIDORA": {
    "on": 0,
    "t": 1798420919438
+  },
+  "Stony Creek|5|HARDTOGOWRONG": {
+   "on": 1,
+   "t": 1798429064176,
+   "name": "Hard To Go Wrong",
+   "tab": 2,
+   "sp": 4,
+   "fair": 5.51,
+   "rating": 77.91
+  },
+  "Stony Creek|5|LOVESPARKLES": {
+   "on": 1,
+   "t": 1798429064970,
+   "name": "Love Sparkles",
+   "tab": 4,
+   "sp": 3.1,
+   "fair": 3.22,
+   "rating": 79.39
+  },
+  "Stony Creek|5|CHATEAUDANCER": {
+   "on": 1,
+   "t": 1798429066362,
+   "name": "Chateau Dancer",
+   "tab": 10,
+   "sp": 7,
+   "fair": 7.55,
+   "rating": 77.06
   }
  }
 }
