@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T03:37:49.456Z",
+ "saved": "2026-12-28T03:37:57.101Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -131,6 +131,15 @@
    "sp": 7,
    "fair": 7.55,
    "rating": 77.06
+  },
+  "Stony Creek|6|FLYINGJUDE": {
+   "on": 1,
+   "t": 1798429073937,
+   "name": "Flying Jude",
+   "tab": 11,
+   "sp": 2.8,
+   "fair": 2.96,
+   "rating": 79.38
   }
  }
 }
