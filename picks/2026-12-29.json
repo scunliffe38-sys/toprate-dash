@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-28T23:10:01.388Z",
+ "saved": "2026-12-28T23:10:32.318Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -154,6 +154,42 @@
    "sp": 5.5,
    "fair": 4.02,
    "rating": 78.35
+  },
+  "Yarra Glen|7|CALAISBLISS": {
+   "on": 1,
+   "t": 1798499425603,
+   "name": "Calais Bliss",
+   "tab": 7,
+   "sp": 3.4,
+   "fair": 3.26,
+   "rating": 74.77
+  },
+  "Yarra Glen|7|DOITNOW": {
+   "on": 1,
+   "t": 1798499427190,
+   "name": "Do It Now",
+   "tab": 1,
+   "sp": 3.6,
+   "fair": 3.51,
+   "rating": 74.51
+  },
+  "Yarra Glen|7|MYSTERYBLONDE": {
+   "on": 1,
+   "t": 1798499428096,
+   "name": "Mystery Blonde",
+   "tab": 4,
+   "sp": 4.2,
+   "fair": 5.35,
+   "rating": 73.12
+  },
+  "Yarra Glen|7|OVERTOUX": {
+   "on": 1,
+   "t": 1798499429284,
+   "name": "Overtoux",
+   "tab": 12,
+   "sp": 3.5,
+   "fair": 6.6,
+   "rating": 72.44
   }
  }
 }
