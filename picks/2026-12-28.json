@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T04:30:55.838Z",
+ "saved": "2026-12-28T04:31:08.403Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -221,6 +221,33 @@
    "sp": 8,
    "fair": 7.4,
    "rating": 75.26
+  },
+  "Sapphire Coast|7|YESHEREIGNS": {
+   "on": 1,
+   "t": 1798432263739,
+   "name": "Yes He Reigns",
+   "tab": 2,
+   "sp": 2.3,
+   "fair": 2.97,
+   "rating": 79.19
+  },
+  "Sapphire Coast|7|JOHNTIALJO": {
+   "on": 1,
+   "t": 1798432265365,
+   "name": "Johntialjo",
+   "tab": 4,
+   "sp": 2.9,
+   "fair": 4.31,
+   "rating": 77.99
+  },
+  "Sapphire Coast|7|ROCKABYEROXY": {
+   "on": 1,
+   "t": 1798432268290,
+   "name": "Rockabye Roxy",
+   "tab": 5,
+   "sp": 5.5,
+   "fair": 6.75,
+   "rating": 76.68
   }
  }
 }
