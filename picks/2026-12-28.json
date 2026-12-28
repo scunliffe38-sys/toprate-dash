@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T01:21:55.542Z",
+ "saved": "2026-12-28T01:22:02.598Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -102,13 +102,8 @@
    "rating": 69.85
   },
   "Stony Creek|3|SASSIDORA": {
-   "on": 1,
-   "t": 1798420915491,
-   "name": "Sassidora",
-   "tab": 12,
-   "sp": 8.5,
-   "fair": 8.47,
-   "rating": 71.98
+   "on": 0,
+   "t": 1798420919438
   }
  }
 }
