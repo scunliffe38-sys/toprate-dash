@@ -1,25 +1,20 @@
 {
- "started": "2026-12-28T17:45:21",
+ "started": "2026-12-29T03:12:24",
  "dates": [
-  "2026-12-28",
   "2026-12-29"
  ],
- "reason": "Sapphire Coast Soft 7 -> Soft 6",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 515,
- "rider_share": 0.99,
+ "acceptors": 358,
+ "rider_share": 1.0,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
- "extract": "2026-12-27T21:27:48+00:00",
- "finished": "2026-12-28T18:06:03",
+ "extract": "2026-12-28T16:09:23+00:00",
+ "finished": "2026-12-29T03:53:45",
  "going": {
-  "Bunbury": "Good 4",
-  "Naracoorte": "Good 4",
-  "Sapphire Coast": "Soft 6",
-  "Stony Creek": "Good 3",
-  "Lismore": "Good 4"
+  "Happy Valley": "Good"
  },
- "scratchings": 114,
- "dashboard": "toprate_week_v2_2026-12-28.html",
- "fingerprint": "f68dba3a40a4"
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-29.html",
+ "fingerprint": "011b26e4bdc9"
 }
