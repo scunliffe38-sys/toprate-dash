@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-28T22:30:12.210Z",
+ "saved": "2026-12-28T22:30:32.783Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -55,6 +55,15 @@
    "sp": 2.2,
    "fair": 2.17,
    "rating": 72.34
+  },
+  "Yarra Glen|4|SAVANNAHQUEEN": {
+   "on": 1,
+   "t": 1798497029733,
+   "name": "Savannah Queen",
+   "tab": 7,
+   "sp": 3,
+   "fair": 1.96,
+   "rating": 74.99
   }
  }
 }
