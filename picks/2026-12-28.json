@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T05:15:13.540Z",
+ "saved": "2026-12-28T05:15:19.242Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -365,6 +365,24 @@
    "sp": 3.6,
    "fair": 5.87,
    "rating": 74.56
+  },
+  "Bunbury|3|RAPTORNOT": {
+   "on": 1,
+   "t": 1798434913920,
+   "name": "Raptor Not",
+   "tab": 11,
+   "sp": 4.2,
+   "fair": 2.93,
+   "rating": 76.2
+  },
+  "Bunbury|3|BAZAACTLY": {
+   "on": 1,
+   "t": 1798434916217,
+   "name": "Bazaactly",
+   "tab": 3,
+   "sp": 3.2,
+   "fair": 3.15,
+   "rating": 76.02
   }
  }
 }
