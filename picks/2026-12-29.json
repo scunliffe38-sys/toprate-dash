@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-28T22:26:22.345Z",
+ "saved": "2026-12-28T22:27:32.565Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -28,6 +28,15 @@
    "sp": 1.75,
    "fair": 1.31,
    "rating": 78.54
+  },
+  "Yarra Glen|2|OURRICHPOP": {
+   "on": 1,
+   "t": 1798496849215,
+   "name": "Our Rich Pop",
+   "tab": 15,
+   "sp": 7,
+   "fair": 23.63,
+   "rating": 70.69
   }
  }
 }
