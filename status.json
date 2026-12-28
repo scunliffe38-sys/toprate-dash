@@ -1,17 +1,17 @@
 {
- "started": "2026-12-28T09:17:02",
+ "started": "2026-12-28T12:00:56",
  "dates": [
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "retry: Bunbury scratched R1 #17, R2 #2/8, R4 #6, R6 #1/4; Sapphire Coast going Heavy 8; Sapphire Coast scratched R1 #9, R2 #3/7/9, R3 #2/3/9/10, R4 #3/8, R5 #3/8, R6 #5/6/7/8, R7 #",
+ "reason": "Bunbury scratched R1 #2/14/16, R2 #1, R4 #4",
  "status": "ok",
  "acceptors": 515,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
  "extract": "2026-12-27T21:27:48+00:00",
- "finished": "2026-12-28T09:41:34",
+ "finished": "2026-12-28T12:21:53",
  "going": {
   "Bunbury": "Good 4",
   "Naracoorte": "Good 4",
@@ -19,7 +19,7 @@
   "Stony Creek": "Good 4",
   "Lismore": "Soft 7"
  },
- "scratchings": 106,
+ "scratchings": 111,
  "dashboard": "toprate_week_v2_2026-12-28.html",
- "fingerprint": "3bc0904379f9"
+ "fingerprint": "4a13c523e9a7"
 }
