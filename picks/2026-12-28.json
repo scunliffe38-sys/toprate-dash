@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T05:14:57.214Z",
+ "saved": "2026-12-28T05:15:05.061Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -338,6 +338,15 @@
    "sp": 3.3,
    "fair": 3.87,
    "rating": 73.33
+  },
+  "Bunbury|2|NAKILA": {
+   "on": 1,
+   "t": 1798434902064,
+   "name": "Nakila",
+   "tab": 9,
+   "sp": 2.65,
+   "fair": 2.63,
+   "rating": 76.84
   }
  }
 }
