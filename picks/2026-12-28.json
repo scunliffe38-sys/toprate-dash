@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T05:15:19.242Z",
+ "saved": "2026-12-28T05:15:27.963Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -383,6 +383,24 @@
    "sp": 3.2,
    "fair": 3.15,
    "rating": 76.02
+  },
+  "Bunbury|4|FREETOFLY": {
+   "on": 1,
+   "t": 1798434923331,
+   "name": "Free To Fly",
+   "tab": 5,
+   "sp": 4.6,
+   "fair": 3.71,
+   "rating": 77.38
+  },
+  "Bunbury|4|IHTSAKING": {
+   "on": 1,
+   "t": 1798434924927,
+   "name": "Ihtsaking",
+   "tab": 1,
+   "sp": 3.7,
+   "fair": 3.96,
+   "rating": 77.17
   }
  }
 }
