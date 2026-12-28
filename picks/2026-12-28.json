@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T01:21:09.989Z",
+ "saved": "2026-12-28T01:21:15.413Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -46,6 +46,24 @@
    "sp": 16,
    "fair": 9.64,
    "rating": 67.48
+  },
+  "Stony Creek|2|HAVINGAVERYGOODDAY": {
+   "on": 1,
+   "t": 1798420870691,
+   "name": "Havingaverygoodday",
+   "tab": 2,
+   "sp": 1.75,
+   "fair": 2.21,
+   "rating": 76.67
+  },
+  "Stony Creek|2|BELLACUGINA": {
+   "on": 1,
+   "t": 1798420872351,
+   "name": "Bella Cugina",
+   "tab": 8,
+   "sp": 4.8,
+   "fair": 4.92,
+   "rating": 74.19
   }
  }
 }
