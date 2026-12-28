@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T04:31:19.940Z",
+ "saved": "2026-12-28T04:31:27.114Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -284,6 +284,42 @@
    "sp": 6,
    "fair": 7.57,
    "rating": 76.9
+  },
+  "Sapphire Coast|6|KITTYOKAY": {
+   "on": 1,
+   "t": 1798432282006,
+   "name": "Kitty Okay",
+   "tab": 3,
+   "sp": 4.2,
+   "fair": 4.35,
+   "rating": 78.73
+  },
+  "Sapphire Coast|6|MARACAIBOSUN": {
+   "on": 1,
+   "t": 1798432282820,
+   "name": "Maracaibo Sun",
+   "tab": 1,
+   "sp": 5.5,
+   "fair": 5.87,
+   "rating": 77.78
+  },
+  "Sapphire Coast|6|WRITTENBYLUCY": {
+   "on": 1,
+   "t": 1798432283244,
+   "name": "Written By Lucy",
+   "tab": 2,
+   "sp": 7.5,
+   "fair": 6.32,
+   "rating": 77.54
+  },
+  "Sapphire Coast|6|LONDONSTAR": {
+   "on": 1,
+   "t": 1798432284066,
+   "name": "London Star",
+   "tab": 10,
+   "sp": 6.5,
+   "fair": 6.33,
+   "rating": 77.54
   }
  }
 }
