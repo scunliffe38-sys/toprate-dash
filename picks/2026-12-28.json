@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T05:15:05.061Z",
+ "saved": "2026-12-28T05:15:13.540Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -347,6 +347,24 @@
    "sp": 2.65,
    "fair": 2.63,
    "rating": 76.84
+  },
+  "Bunbury|2|GINGERGLITZ": {
+   "on": 1,
+   "t": 1798434909579,
+   "name": "Ginger Glitz",
+   "tab": 10,
+   "sp": 5.5,
+   "fair": 6.96,
+   "rating": 74
+  },
+  "Bunbury|2|STEPANENKO": {
+   "on": 1,
+   "t": 1798434910498,
+   "name": "Stepanenko",
+   "tab": 13,
+   "sp": 3.6,
+   "fair": 5.87,
+   "rating": 74.56
   }
  }
 }
