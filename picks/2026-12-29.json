@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-28T22:31:12.753Z",
+ "saved": "2026-12-28T23:09:33.965Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -82,6 +82,60 @@
    "sp": 7,
    "fair": 17.45,
    "rating": 69.03
+  },
+  "Yarra Glen|5|MORTHANEFFICIENT": {
+   "on": 1,
+   "t": 1798499366901,
+   "name": "Morthan Efficient",
+   "tab": 3,
+   "sp": 11,
+   "fair": 13.15,
+   "rating": 75.83
+  },
+  "Yarra Glen|5|EVERYLITTLETHING": {
+   "on": 1,
+   "t": 1798499367656,
+   "name": "Every Little Thing",
+   "tab": 10,
+   "sp": 4,
+   "fair": 8.64,
+   "rating": 77.01
+  },
+  "Yarra Glen|5|QUEENOFTHESURF": {
+   "on": 1,
+   "t": 1798499368413,
+   "name": "Queen Of The Surf",
+   "tab": 11,
+   "sp": 6,
+   "fair": 7.09,
+   "rating": 77.59
+  },
+  "Yarra Glen|5|CELESTRA": {
+   "on": 1,
+   "t": 1798499369177,
+   "name": "Celestra",
+   "tab": 8,
+   "sp": 5,
+   "fair": 5.78,
+   "rating": 78.2
+  },
+  "Yarra Glen|5|BELLAPIETRA": {
+   "on": 1,
+   "t": 1798499369890,
+   "name": "Bella Pietra",
+   "tab": 6,
+   "sp": 6.5,
+   "fair": 4.82,
+   "rating": 78.73
+  },
+  "Yarra Glen|5|POSHDIAMANTE": {
+   "on": 1,
+   "t": 1798499370767,
+   "name": "Posh Diamante",
+   "tab": 9,
+   "sp": 3.4,
+   "fair": 4.06,
+   "rating": 79.19
   }
  }
 }
