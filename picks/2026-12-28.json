@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T01:21:15.413Z",
+ "saved": "2026-12-28T01:21:33.064Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -64,6 +64,24 @@
    "sp": 4.8,
    "fair": 4.92,
    "rating": 74.19
+  },
+  "Stony Creek|3|FAITHINZADAR": {
+   "on": 1,
+   "t": 1798420888590,
+   "name": "Faith In Zadar",
+   "tab": 9,
+   "sp": 3.3,
+   "fair": 3.8,
+   "rating": 74.2
+  },
+  "Stony Creek|3|MRJAMESON": {
+   "on": 1,
+   "t": 1798420889795,
+   "name": "Mr Jameson",
+   "tab": 4,
+   "sp": 5,
+   "fair": 4.4,
+   "rating": 73.92
   }
  }
 }
