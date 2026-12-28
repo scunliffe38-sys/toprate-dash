@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T03:38:17.653Z",
+ "saved": "2026-12-28T04:30:55.838Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -203,6 +203,24 @@
    "sp": 2.7,
    "fair": 4.96,
    "rating": 76.14
+  },
+  "Sapphire Coast|5|ROSEOFFENWAY": {
+   "on": 1,
+   "t": 1798432251216,
+   "name": "Rose Of Fenway",
+   "tab": 4,
+   "sp": 1.95,
+   "fair": 2.04,
+   "rating": 79.11
+  },
+  "Sapphire Coast|5|MASKEDVISION": {
+   "on": 1,
+   "t": 1798432252846,
+   "name": "Masked Vision",
+   "tab": 5,
+   "sp": 8,
+   "fair": 7.4,
+   "rating": 75.26
   }
  }
 }
