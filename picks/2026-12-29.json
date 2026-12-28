@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-28T23:10:38.248Z",
+ "saved": "2026-12-28T23:10:46.786Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -199,6 +199,33 @@
    "sp": 3.4,
    "fair": 3.62,
    "rating": 77.67
+  },
+  "Yarra Glen|8|TIPPINGRAIN": {
+   "on": 1,
+   "t": 1798499440250,
+   "name": "Tipping Rain",
+   "tab": 12,
+   "sp": 3.7,
+   "fair": 6.39,
+   "rating": 76
+  },
+  "Yarra Glen|8|STORMBOURG": {
+   "on": 1,
+   "t": 1798499441931,
+   "name": "Stormbourg",
+   "tab": 8,
+   "sp": 5,
+   "fair": 7.69,
+   "rating": 75.44
+  },
+  "Yarra Glen|8|REDRABBIT": {
+   "on": 1,
+   "t": 1798499443754,
+   "name": "Red Rabbit",
+   "tab": 9,
+   "sp": 6,
+   "fair": 7.99,
+   "rating": 75.35
   }
  }
 }
