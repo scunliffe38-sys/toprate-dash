@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-28T22:27:32.565Z",
+ "saved": "2026-12-28T22:30:12.210Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -37,6 +37,24 @@
    "sp": 7,
    "fair": 23.63,
    "rating": 70.69
+  },
+  "Yarra Glen|3|MIRADOR": {
+   "on": 1,
+   "t": 1798497008231,
+   "name": "Mirador",
+   "tab": 8,
+   "sp": 2.9,
+   "fair": 2.84,
+   "rating": 71.55
+  },
+  "Yarra Glen|3|SWISSIMPACT": {
+   "on": 1,
+   "t": 1798497008987,
+   "name": "Swiss Impact",
+   "tab": 12,
+   "sp": 2.2,
+   "fair": 2.17,
+   "rating": 72.34
   }
  }
 }
