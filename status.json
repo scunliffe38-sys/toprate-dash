@@ -1,17 +1,17 @@
 {
- "started": "2026-12-29T09:13:02",
+ "started": "2026-12-29T08:27:54",
  "dates": [
   "2026-12-29",
   "2026-12-30"
  ],
- "reason": "retry: Bowraville going Good 4; Bowraville scratched R2 #1/5, R3 #7/8, R4 #4, R5 #2; Gosford going Good 4; Gosford scratched R1 #3/4/9, R2 #1/5/11, R3 #4/5/6/10/12/13/15/16/17, R4 ",
+ "reason": "morning harvest",
  "status": "ok",
  "acceptors": 358,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-30",
  "card_source": "toprate",
  "extract": "2026-12-28T21:25:16+00:00",
- "finished": "2026-12-29T09:35:02",
+ "finished": "2026-12-29T09:46:56",
  "going": {
   "Gosford": "Good 4",
   "Yarra Glen": "Good 4",
@@ -21,5 +21,5 @@
  },
  "scratchings": 130,
  "dashboard": "toprate_week_v2_2026-12-29.html",
- "fingerprint": "8257dee88b89"
+ "fingerprint": "d2de4f5454f2"
 }
