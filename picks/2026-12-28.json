@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T03:38:09.344Z",
+ "saved": "2026-12-28T03:38:17.653Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -185,6 +185,24 @@
    "sp": 2.45,
    "fair": 2.47,
    "rating": 76.21
+  },
+  "Stony Creek|8|YEAHRIGHT": {
+   "on": 1,
+   "t": 1798429094419,
+   "name": "Yeah Right",
+   "tab": 5,
+   "sp": 5,
+   "fair": 4.81,
+   "rating": 76.27
+  },
+  "Stony Creek|8|MIDNIGHTDEVIL": {
+   "on": 1,
+   "t": 1798429097083,
+   "name": "Midnight Devil",
+   "tab": 1,
+   "sp": 2.7,
+   "fair": 4.96,
+   "rating": 76.14
   }
  }
 }
