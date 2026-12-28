@@ -1,25 +1,25 @@
 {
- "started": "2026-12-28T16:00:48",
+ "started": "2026-12-28T17:45:21",
  "dates": [
   "2026-12-28",
   "2026-12-29"
  ],
- "reason": "Lismore Soft 5 -> Good 4; Stony Creek Good 4 -> Good 3",
+ "reason": "Sapphire Coast Soft 7 -> Soft 6",
  "status": "ok",
  "acceptors": 515,
  "rider_share": 0.99,
  "extract_max_date": "2026-12-29",
  "card_source": "toprate",
  "extract": "2026-12-27T21:27:48+00:00",
- "finished": "2026-12-28T16:21:11",
+ "finished": "2026-12-28T18:06:03",
  "going": {
   "Bunbury": "Good 4",
   "Naracoorte": "Good 4",
-  "Sapphire Coast": "Soft 7",
+  "Sapphire Coast": "Soft 6",
   "Stony Creek": "Good 3",
   "Lismore": "Good 4"
  },
  "scratchings": 114,
  "dashboard": "toprate_week_v2_2026-12-28.html",
- "fingerprint": "f695d1e2543c"
+ "fingerprint": "f68dba3a40a4"
 }
