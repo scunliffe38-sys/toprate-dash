@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-28T23:10:32.318Z",
+ "saved": "2026-12-28T23:10:38.248Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -190,6 +190,15 @@
    "sp": 3.5,
    "fair": 6.6,
    "rating": 72.44
+  },
+  "Yarra Glen|8|STOLENART": {
+   "on": 1,
+   "t": 1798499435178,
+   "name": "Stolen Art",
+   "tab": 3,
+   "sp": 3.4,
+   "fair": 3.62,
+   "rating": 77.67
   }
  }
 }
