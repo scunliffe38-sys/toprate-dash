@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T04:31:08.403Z",
+ "saved": "2026-12-28T04:31:19.940Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -248,6 +248,42 @@
    "sp": 5.5,
    "fair": 6.75,
    "rating": 76.68
+  },
+  "Sapphire Coast|8|SOOOCRAZY": {
+   "on": 1,
+   "t": 1798432274337,
+   "name": "Sooo Crazy",
+   "tab": 1,
+   "sp": 5,
+   "fair": 3.58,
+   "rating": 79.2
+  },
+  "Sapphire Coast|8|MANDYCANRUN": {
+   "on": 1,
+   "t": 1798432274878,
+   "name": "Mandy Canrun",
+   "tab": 8,
+   "sp": 2.05,
+   "fair": 4.42,
+   "rating": 78.59
+  },
+  "Sapphire Coast|8|LANTAUISLAND": {
+   "on": 1,
+   "t": 1798432275695,
+   "name": "Lantau Island",
+   "tab": 4,
+   "sp": 6.5,
+   "fair": 5.96,
+   "rating": 77.62
+  },
+  "Sapphire Coast|8|GIRLSWEEKEND": {
+   "on": 1,
+   "t": 1798432276897,
+   "name": "Girls Weekend",
+   "tab": 3,
+   "sp": 6,
+   "fair": 7.57,
+   "rating": 76.9
   }
  }
 }
