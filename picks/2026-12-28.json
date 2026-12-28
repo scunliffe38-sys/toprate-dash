@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "saved": "2026-12-28T01:21:43.135Z",
+ "saved": "2026-12-28T01:21:55.542Z",
  "picks": {
   "Stony Creek|1|THEATRICSTORY": {
    "on": 1,
@@ -91,6 +91,24 @@
    "sp": 2.1,
    "fair": 2.6,
    "rating": 74.08
+  },
+  "Stony Creek|4|VADAR": {
+   "on": 1,
+   "t": 1798420912471,
+   "name": "Vadar",
+   "tab": 9,
+   "sp": 5,
+   "fair": 11.51,
+   "rating": 69.85
+  },
+  "Stony Creek|3|SASSIDORA": {
+   "on": 1,
+   "t": 1798420915491,
+   "name": "Sassidora",
+   "tab": 12,
+   "sp": 8.5,
+   "fair": 8.47,
+   "rating": 71.98
   }
  }
 }
