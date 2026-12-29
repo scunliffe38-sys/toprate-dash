@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T04:55:12.608Z",
+ "saved": "2026-12-29T04:55:26.926Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -415,6 +415,15 @@
    "sp": 10,
    "fair": 12.64,
    "rating": 96.15
+  },
+  "Gosford|6|CHANGEMYADDRESS": {
+   "on": 1,
+   "t": 1798520124095,
+   "name": "Change My Address",
+   "tab": 7,
+   "sp": 9,
+   "fair": 16.67,
+   "rating": 95.38
   }
  }
 }
