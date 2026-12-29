@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T09:17:27.627Z",
+ "saved": "2026-12-29T09:18:20.856Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -730,6 +730,33 @@
    "sp": 7.75,
    "fair": 10.04,
    "rating": 53.2
+  },
+  "Happy Valley|6|FALCONHUNTER": {
+   "on": 1,
+   "t": 1798535895918,
+   "name": "Falcon Hunter",
+   "tab": 2,
+   "sp": 3.05,
+   "fair": 3.23,
+   "rating": 56.1
+  },
+  "Happy Valley|6|FORZALEADER": {
+   "on": 1,
+   "t": 1798535897660,
+   "name": "Forza Leader",
+   "tab": 8,
+   "sp": 8.85,
+   "fair": 8.51,
+   "rating": 52.6
+  },
+  "Happy Valley|7|MONEYGAMES": {
+   "on": 1,
+   "t": 1798535900244,
+   "name": "Money Games",
+   "tab": 7,
+   "sp": 2.55,
+   "fair": 3.25,
+   "rating": 74.7
   }
  }
 }
