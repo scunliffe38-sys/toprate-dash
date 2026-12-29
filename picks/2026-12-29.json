@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-28T23:10:46.786Z",
+ "saved": "2026-12-29T01:37:38.489Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -226,6 +226,24 @@
    "sp": 6,
    "fair": 7.99,
    "rating": 75.35
+  },
+  "Gosford|1|STRONGHOLD": {
+   "on": 1,
+   "t": 1798508254560,
+   "name": "Stronghold",
+   "tab": 8,
+   "sp": 2.1,
+   "fair": 2.45,
+   "rating": 75.95
+  },
+  "Gosford|1|BRIDGETOOFAR": {
+   "on": 1,
+   "t": 1798508255341,
+   "name": "Bridge Too Far",
+   "tab": 5,
+   "sp": 3.8,
+   "fair": 3.59,
+   "rating": 74.77
   }
  }
 }
