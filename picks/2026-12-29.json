@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T09:17:08.891Z",
+ "saved": "2026-12-29T09:17:16.653Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -685,6 +685,42 @@
    "sp": 5.35,
    "fair": 7.26,
    "rating": 55.7
+  },
+  "Happy Valley|5|COUNTRYPRIDE": {
+   "on": 1,
+   "t": 1798535829525,
+   "name": "Country Pride",
+   "tab": 2,
+   "sp": 3.6,
+   "fair": 4.97,
+   "rating": 55.7
+  },
+  "Happy Valley|5|MAPOGO": {
+   "on": 1,
+   "t": 1798535831206,
+   "name": "Mapogo",
+   "tab": 11,
+   "sp": 10.45,
+   "fair": 6.94,
+   "rating": 54.5
+  },
+  "Happy Valley|5|JEDISPURS": {
+   "on": 1,
+   "t": 1798535832267,
+   "name": "Jedi Spurs",
+   "tab": 1,
+   "sp": 8,
+   "fair": 7.09,
+   "rating": 54.4
+  },
+  "Happy Valley|5|LOOKINGBRIGHT": {
+   "on": 1,
+   "t": 1798535833633,
+   "name": "Looking Bright",
+   "tab": 8,
+   "sp": 5.95,
+   "fair": 7.56,
+   "rating": 54.2
   }
  }
 }
