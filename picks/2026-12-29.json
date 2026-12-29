@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T01:51:24.493Z",
+ "saved": "2026-12-29T01:51:30.292Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -271,6 +271,42 @@
    "sp": 6,
    "fair": 5.53,
    "rating": 81.32
+  },
+  "Gosford|2|CRUNCH": {
+   "on": 1,
+   "t": 1798509084801,
+   "name": "Crunch",
+   "tab": 8,
+   "sp": 9.5,
+   "fair": 8.68,
+   "rating": 79.98
+  },
+  "Gosford|2|HIDDENTYCOON": {
+   "on": 1,
+   "t": 1798509085774,
+   "name": "Hidden Tycoon",
+   "tab": 3,
+   "sp": 4,
+   "fair": 8.94,
+   "rating": 79.91
+  },
+  "Gosford|2|DIVINEHEIGHTS": {
+   "on": 1,
+   "t": 1798509087017,
+   "name": "Divine Heights",
+   "tab": 4,
+   "sp": 12,
+   "fair": 9.12,
+   "rating": 79.84
+  },
+  "Gosford|3|FORNELLI": {
+   "on": 1,
+   "t": 1798509090137,
+   "name": "Fornelli",
+   "tab": 1,
+   "sp": 6.5,
+   "fair": 2.61,
+   "rating": 80.47
   }
  }
 }
