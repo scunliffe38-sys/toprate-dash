@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T09:18:20.856Z",
+ "saved": "2026-12-29T09:18:24.756Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -757,6 +757,15 @@
    "sp": 2.55,
    "fair": 3.25,
    "rating": 74.7
+  },
+  "Happy Valley|7|WINDLORD": {
+   "on": 1,
+   "t": 1798535901740,
+   "name": "Windlord",
+   "tab": 3,
+   "sp": 4.35,
+   "fair": 6.36,
+   "rating": 72.3
   }
  }
 }
