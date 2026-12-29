@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T09:18:24.756Z",
+ "saved": "2026-12-29T09:18:29.859Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -766,6 +766,24 @@
    "sp": 4.35,
    "fair": 6.36,
    "rating": 72.3
+  },
+  "Happy Valley|8|FOURSTARSALIGN": {
+   "on": 1,
+   "t": 1798535905426,
+   "name": "Four Stars Align",
+   "tab": 5,
+   "sp": 2.55,
+   "fair": 2.86,
+   "rating": 74.4
+  },
+  "Happy Valley|8|GALLANTDESIGN": {
+   "on": 1,
+   "t": 1798535906796,
+   "name": "Gallant Design",
+   "tab": 10,
+   "sp": 9.05,
+   "fair": 6.58,
+   "rating": 71.4
   }
  }
 }
