@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T04:54:13.298Z",
+ "saved": "2026-12-29T04:54:17.538Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -397,6 +397,15 @@
    "sp": 3.4,
    "fair": 4.24,
    "rating": 99.22
+  },
+  "Gosford|6|ALABAMAFOX": {
+   "on": 1,
+   "t": 1798520054672,
+   "name": "Alabama Fox",
+   "tab": 3,
+   "sp": 4.8,
+   "fair": 6.03,
+   "rating": 98.25
   }
  }
 }
