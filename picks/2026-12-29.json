@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T09:16:38.819Z",
+ "saved": "2026-12-29T09:16:52.861Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -550,6 +550,69 @@
    "sp": 8.15,
    "fair": 5.36,
    "rating": 71.7
+  },
+  "Happy Valley|2|CONCORDESTAR": {
+   "on": 1,
+   "t": 1798535806205,
+   "name": "Concorde Star",
+   "tab": 10,
+   "sp": 14.5,
+   "fair": 13.59,
+   "rating": 31.8
+  },
+  "Happy Valley|2|ALWAYSFLUKE": {
+   "on": 1,
+   "t": 1798535806787,
+   "name": "Always Fluke",
+   "tab": 9,
+   "sp": 9.1,
+   "fair": 9.92,
+   "rating": 33
+  },
+  "Happy Valley|2|DASH": {
+   "on": 1,
+   "t": 1798535807394,
+   "name": "Dash",
+   "tab": 11,
+   "sp": 18,
+   "fair": 9.54,
+   "rating": 33.1
+  },
+  "Happy Valley|2|BEAUTYGEMINI": {
+   "on": 1,
+   "t": 1798535807918,
+   "name": "Beauty Gemini",
+   "tab": 8,
+   "sp": 11.2,
+   "fair": 9.04,
+   "rating": 33.3
+  },
+  "Happy Valley|2|RISINGELITE": {
+   "on": 1,
+   "t": 1798535808418,
+   "name": "Rising Elite",
+   "tab": 7,
+   "sp": 13.55,
+   "fair": 9.05,
+   "rating": 33.3
+  },
+  "Happy Valley|2|PODIUM": {
+   "on": 1,
+   "t": 1798535809003,
+   "name": "Podium",
+   "tab": 1,
+   "sp": 2.75,
+   "fair": 7.24,
+   "rating": 34.1
+  },
+  "Happy Valley|2|VIGORELLEEGANT": {
+   "on": 1,
+   "t": 1798535809808,
+   "name": "Vigor Elleegant",
+   "tab": 2,
+   "sp": 6.45,
+   "fair": 6.36,
+   "rating": 34.6
   }
  }
 }
