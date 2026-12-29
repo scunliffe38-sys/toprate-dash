@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T01:51:43.071Z",
+ "saved": "2026-12-29T01:51:46.622Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -352,6 +352,15 @@
    "sp": 3.2,
    "fair": 2.96,
    "rating": 88.63
+  },
+  "Gosford|4|NATIONALNEWS": {
+   "on": 1,
+   "t": 1798509103355,
+   "name": "National News",
+   "tab": 8,
+   "sp": 2.35,
+   "fair": 5.36,
+   "rating": 86.84
   }
  }
 }
