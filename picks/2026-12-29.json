@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T09:16:52.861Z",
+ "saved": "2026-12-29T09:17:01.635Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -613,6 +613,69 @@
    "sp": 6.45,
    "fair": 6.36,
    "rating": 34.6
+  },
+  "Happy Valley|3|CASAPRIMO": {
+   "on": 1,
+   "t": 1798535813738,
+   "name": "Casa Primo",
+   "tab": 8,
+   "sp": 7.6,
+   "fair": 5.22,
+   "rating": 53.9
+  },
+  "Happy Valley|3|GENIUSBABY": {
+   "on": 1,
+   "t": 1798535814800,
+   "name": "Genius Baby",
+   "tab": 12,
+   "sp": 5,
+   "fair": 6.19,
+   "rating": 53.3
+  },
+  "Happy Valley|3|GOODJOB": {
+   "on": 1,
+   "t": 1798535815363,
+   "name": "Good Job",
+   "tab": 5,
+   "sp": 12.15,
+   "fair": 6.31,
+   "rating": 53.2
+  },
+  "Happy Valley|3|FRIENDSOFSHAJING": {
+   "on": 1,
+   "t": 1798535816044,
+   "name": "Friends Of Shajing",
+   "tab": 3,
+   "sp": 4.45,
+   "fair": 8.15,
+   "rating": 52.3
+  },
+  "Happy Valley|3|GROUPER": {
+   "on": 1,
+   "t": 1798535816978,
+   "name": "Grouper",
+   "tab": 7,
+   "sp": 9.95,
+   "fair": 8.19,
+   "rating": 52.3
+  },
+  "Happy Valley|3|SYNERGYINACTION": {
+   "on": 1,
+   "t": 1798535818567,
+   "name": "Synergy In Action",
+   "tab": 9,
+   "sp": 4.75,
+   "fair": 11.45,
+   "rating": 51.1
+  },
+  "Happy Valley|4|WINMETHOD": {
+   "on": 1,
+   "t": 1798535821612,
+   "name": "Win Method",
+   "tab": 6,
+   "sp": 4.3,
+   "fair": 4.19,
+   "rating": 57.7
   }
  }
 }
