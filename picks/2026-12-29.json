@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T04:55:39.925Z",
+ "saved": "2026-12-29T04:55:45.714Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -469,6 +469,24 @@
    "sp": 3.5,
    "fair": 4.69,
    "rating": 82.55
+  },
+  "Gosford|8|HY": {
+   "on": 1,
+   "t": 1798520141499,
+   "name": "Hy",
+   "tab": 1,
+   "sp": 2.1,
+   "fair": 2.93,
+   "rating": 83.73
+  },
+  "Gosford|8|BIVOUELLA": {
+   "on": 1,
+   "t": 1798520142881,
+   "name": "Bivouella",
+   "tab": 11,
+   "sp": 3.4,
+   "fair": 5.45,
+   "rating": 81.95
   }
  }
 }
