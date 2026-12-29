@@ -1,25 +1,25 @@
 {
- "started": "2026-12-29T12:15:31",
+ "started": "2026-12-29T13:01:08",
  "dates": [
   "2026-12-29",
   "2026-12-30"
  ],
- "reason": "Corowa scratched R3 #15",
+ "reason": "Bowraville Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 358,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-30",
  "card_source": "toprate",
  "extract": "2026-12-28T21:25:16+00:00",
- "finished": "2026-12-29T12:34:35",
+ "finished": "2026-12-29T13:20:27",
  "going": {
   "Gosford": "Good 4",
   "Yarra Glen": "Good 4",
-  "Bowraville": "Good 4",
+  "Bowraville": "Good 3",
   "Corowa": "Good 4",
   "Happy Valley": "Good"
  },
  "scratchings": 131,
  "dashboard": "toprate_week_v2_2026-12-29.html",
- "fingerprint": "c062430033d3"
+ "fingerprint": "cd68b54297d6"
 }
