@@ -1,25 +1,22 @@
 {
- "started": "2026-12-29T13:01:08",
+ "started": "2026-12-30T03:12:55",
  "dates": [
-  "2026-12-29",
   "2026-12-30"
  ],
- "reason": "Bowraville Good 4 -> Good 3",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 358,
+ "acceptors": 504,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-30",
  "card_source": "toprate",
- "extract": "2026-12-28T21:25:16+00:00",
- "finished": "2026-12-29T13:20:27",
+ "extract": "2026-12-29T16:10:03+00:00",
+ "finished": "2026-12-30T03:57:43",
  "going": {
-  "Gosford": "Good 4",
-  "Yarra Glen": "Good 4",
-  "Bowraville": "Good 3",
-  "Corowa": "Good 4",
-  "Happy Valley": "Good"
+  "Bendigo": "Good 4",
+  "Coffs Harbour": "Soft 5",
+  "Ipswich": "Good 4"
  },
- "scratchings": 131,
- "dashboard": "toprate_week_v2_2026-12-29.html",
- "fingerprint": "cd68b54297d6"
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2026-12-30.html",
+ "fingerprint": "3a2366bc03c2"
 }
