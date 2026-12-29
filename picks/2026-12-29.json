@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T01:51:30.292Z",
+ "saved": "2026-12-29T01:51:38.461Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -307,6 +307,33 @@
    "sp": 6.5,
    "fair": 2.61,
    "rating": 80.47
+  },
+  "Gosford|3|RADICALS": {
+   "on": 1,
+   "t": 1798509092069,
+   "name": "Radicals",
+   "tab": 3,
+   "sp": 8.5,
+   "fair": 4.86,
+   "rating": 78.72
+  },
+  "Gosford|3|KOTOR": {
+   "on": 1,
+   "t": 1798509093822,
+   "name": "Kotor",
+   "tab": 7,
+   "sp": 2.35,
+   "fair": 7.1,
+   "rating": 77.73
+  },
+  "Gosford|3|PROMENADE": {
+   "on": 1,
+   "t": 1798509095114,
+   "name": "Promenade",
+   "tab": 9,
+   "sp": 3.2,
+   "fair": 8.35,
+   "rating": 77.24
   }
  }
 }
