@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "saved": "2026-12-29T04:55:26.926Z",
+ "saved": "2026-12-29T04:55:39.925Z",
  "picks": {
   "Yarra Glen|1|MONUMENTUM": {
    "on": 1,
@@ -424,6 +424,51 @@
    "sp": 9,
    "fair": 16.67,
    "rating": 95.38
+  },
+  "Gosford|7|EXTRAGLOW": {
+   "on": 1,
+   "t": 1798520134459,
+   "name": "Extraglow",
+   "tab": 8,
+   "sp": 5,
+   "fair": 8.19,
+   "rating": 80.94
+  },
+  "Gosford|7|WHATASCANDAL": {
+   "on": 1,
+   "t": 1798520135210,
+   "name": "What A Scandal",
+   "tab": 10,
+   "sp": 8.5,
+   "fair": 7.08,
+   "rating": 81.35
+  },
+  "Gosford|7|INDECISIVE": {
+   "on": 1,
+   "t": 1798520135789,
+   "name": "Indecisive",
+   "tab": 1,
+   "sp": 9.5,
+   "fair": 6.66,
+   "rating": 81.53
+  },
+  "Gosford|7|BEQUIET": {
+   "on": 1,
+   "t": 1798520136423,
+   "name": "Be Quiet",
+   "tab": 4,
+   "sp": 4,
+   "fair": 6.2,
+   "rating": 81.72
+  },
+  "Gosford|7|STRATAFY": {
+   "on": 1,
+   "t": 1798520137101,
+   "name": "Stratafy",
+   "tab": 2,
+   "sp": 3.5,
+   "fair": 4.69,
+   "rating": 82.55
   }
  }
 }
