@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T04:34:30.264Z",
+ "saved": "2026-12-30T07:02:54.926Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -190,6 +190,15 @@
    "sp": 7,
    "fair": 13.53,
    "rating": 81.48
+  },
+  "Pinjarra|4|BATCITY": {
+   "on": 1,
+   "t": 1798614171858,
+   "name": "Batcity",
+   "tab": 6,
+   "sp": 2.2,
+   "fair": 2.11,
+   "rating": 81.88
   }
  }
 }
