@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T07:05:08.285Z",
+ "saved": "2026-12-30T07:05:24.695Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -201,13 +201,8 @@
    "rating": 81.88
   },
   "Pinjarra|4|PRIDEOFOMAHA": {
-   "on": 1,
-   "t": 1798614203411,
-   "name": "Pride Of Omaha",
-   "tab": 4,
-   "sp": 4.2,
-   "fair": 7.1,
-   "rating": 78.41
+   "on": 0,
+   "t": 1798614321652
   },
   "Pinjarra|4|WATTOSWARRIOR": {
    "on": 1,
