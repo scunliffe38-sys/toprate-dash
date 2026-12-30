@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T07:20:57.434Z",
+ "saved": "2026-12-30T07:21:11.637Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -311,6 +311,42 @@
    "sp": 8.5,
    "fair": 8.62,
    "rating": 83.27
+  },
+  "Pinjarra|5|MAGICSWOOP": {
+   "on": 1,
+   "t": 1798615265606,
+   "name": "Magic Swoop",
+   "tab": 4,
+   "sp": 6,
+   "fair": 7.15,
+   "rating": 75.14
+  },
+  "Pinjarra|5|LUCKYEIGHTYEIGHT": {
+   "on": 1,
+   "t": 1798615266544,
+   "name": "Lucky Eighty Eight",
+   "tab": 6,
+   "sp": 8.5,
+   "fair": 6.98,
+   "rating": 75.22
+  },
+  "Pinjarra|5|BRUTALCOMEBACK": {
+   "on": 1,
+   "t": 1798615267276,
+   "name": "Brutal Comeback",
+   "tab": 8,
+   "sp": 4,
+   "fair": 6.97,
+   "rating": 75.31
+  },
+  "Pinjarra|5|WREXHAM": {
+   "on": 1,
+   "t": 1798615268623,
+   "name": "Wrexham",
+   "tab": 2,
+   "sp": 3.4,
+   "fair": 4.76,
+   "rating": 76.21
   }
  }
 }
