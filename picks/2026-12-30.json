@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T02:21:39.275Z",
+ "saved": "2026-12-30T02:21:44.865Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -28,6 +28,24 @@
    "sp": 5.5,
    "fair": 7.39,
    "rating": 78.6
+  },
+  "Bendigo|2|SUPERIORDAME": {
+   "on": 1,
+   "t": 1798597300087,
+   "name": "Superior Dame",
+   "tab": 14,
+   "sp": 2.25,
+   "fair": 2.05,
+   "rating": 82.65
+  },
+  "Bendigo|2|REIGNCAPITAL": {
+   "on": 1,
+   "t": 1798597301690,
+   "name": "Reign Capital",
+   "tab": 8,
+   "sp": 3.6,
+   "fair": 6.27,
+   "rating": 79.34
   }
  }
 }
