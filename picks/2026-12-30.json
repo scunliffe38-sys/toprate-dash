@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T07:20:17.425Z",
+ "saved": "2026-12-30T07:20:24.190Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -275,6 +275,15 @@
    "sp": 51,
    "fair": 60.67,
    "rating": 68.33
+  },
+  "Pinjarra|7|ASUMMERFLING": {
+   "on": 1,
+   "t": 1798615221028,
+   "name": "A Summer Fling",
+   "tab": 1,
+   "sp": 4.6,
+   "fair": 2.87,
+   "rating": 86.25
   }
  }
 }
