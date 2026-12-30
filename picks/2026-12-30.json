@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T04:25:06.482Z",
+ "saved": "2026-12-30T04:25:12.786Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -118,6 +118,24 @@
    "sp": 3.3,
    "fair": 2.53,
    "rating": 81.83
+  },
+  "Bendigo|6|SPARK": {
+   "on": 1,
+   "t": 1798604708046,
+   "name": "Spark",
+   "tab": 6,
+   "sp": 2.65,
+   "fair": 4.37,
+   "rating": 80.14
+  },
+  "Bendigo|6|YUUKI": {
+   "on": 1,
+   "t": 1798604709698,
+   "name": "Yuuki",
+   "tab": 1,
+   "sp": 4.8,
+   "fair": 4.87,
+   "rating": 79.67
   }
  }
 }
