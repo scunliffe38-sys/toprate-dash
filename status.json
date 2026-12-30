@@ -1,24 +1,17 @@
 {
- "started": "2026-12-30T20:00:47",
+ "started": "2026-12-30T23:52:41",
  "dates": [
-  "2026-12-30"
+  "2026-12-31",
+  "2027-01-01",
+  "2027-01-02"
  ],
- "reason": "Pinjarra scratched R6 #3",
- "status": "ok",
- "acceptors": 504,
+ "reason": "morning harvest rerun",
+ "status": "failed",
+ "acceptors": 635,
  "rider_share": 1.0,
- "extract_max_date": "2026-12-30",
+ "extract_max_date": "2027-01-02",
  "card_source": "toprate",
- "extract": "2026-12-29T16:10:03+00:00",
- "finished": "2026-12-30T20:19:49",
- "going": {
-  "Bendigo": "Good 3",
-  "Coffs Harbour": "Good 4",
-  "Ipswich": "Good 3",
-  "Pinjarra": "Good 3",
-  "Canberra": "Good 4"
- },
- "scratchings": 123,
- "dashboard": "toprate_week_v2_2026-12-30.html",
- "fingerprint": "84de153f0047"
+ "extract": "2026-12-30T12:49:37+00:00",
+ "error": "rate_day.py failed rc=1: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/toprate/auslearned_live.py\", line 212, in build\n    sc = score_card(g, year=int(d0)); sc.index = g.index; parts.append(sc)\n  File \"/root/toprate/auslearned_live.py\", line 158, in score_card\n    out[c] = AL._predict(_ensemble(t, year), X)\n                         ~~~~~~~~~^^^^^^^^^\n  File \"/root/toprate/auslearned_live.py\", line 97, in _ensemble\n    raise RuntimeError(f'auslearned_live: no cached ensemble {key}; run auslearned_nightly.py')\nRuntimeError: auslearned_live: no cached ensemble win_2027_1136371_fdab5ee2; run auslearned_nightly.py\n",
+ "finished": "2026-12-31T01:17:07"
 }
