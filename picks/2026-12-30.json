@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T04:25:01.809Z",
+ "saved": "2026-12-30T04:25:06.482Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -91,6 +91,33 @@
    "sp": 2.2,
    "fair": 2.5,
    "rating": 83.22
+  },
+  "Bendigo|5|PINAMILLOY": {
+   "on": 1,
+   "t": 1798604702529,
+   "name": "Pinamilloy",
+   "tab": 7,
+   "sp": 2.9,
+   "fair": 3.82,
+   "rating": 81.86
+  },
+  "Bendigo|5|UPOLU": {
+   "on": 1,
+   "t": 1798604703379,
+   "name": "Upolu",
+   "tab": 1,
+   "sp": 5.5,
+   "fair": 10.81,
+   "rating": 78.94
+  },
+  "Bendigo|6|FRENCHACCORD": {
+   "on": 1,
+   "t": 1798604705982,
+   "name": "French Accord",
+   "tab": 3,
+   "sp": 3.3,
+   "fair": 2.53,
+   "rating": 81.83
   }
  }
 }
