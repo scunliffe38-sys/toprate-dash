@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T02:21:31.555Z",
+ "saved": "2026-12-30T02:21:35.595Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -10,6 +10,15 @@
    "sp": 2.7,
    "fair": 2.69,
    "rating": 81.38
+  },
+  "Bendigo|1|RENECCA": {
+   "on": 1,
+   "t": 1798597292412,
+   "name": "Renecca",
+   "tab": 13,
+   "sp": 5,
+   "fair": 6.79,
+   "rating": 78.76
   }
  }
 }
