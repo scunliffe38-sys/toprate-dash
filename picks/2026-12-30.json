@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T02:21:49.520Z",
+ "saved": "2026-12-30T02:21:53.199Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -55,6 +55,24 @@
    "sp": 6.5,
    "fair": 10.89,
    "rating": 77.8
+  },
+  "Bendigo|3|KOKESHI": {
+   "on": 1,
+   "t": 1798597309984,
+   "name": "Kokeshi",
+   "tab": 11,
+   "sp": 3,
+   "fair": 2.85,
+   "rating": 80.58
+  },
+  "Bendigo|3|MISNEACH": {
+   "on": 1,
+   "t": 1798597312680,
+   "name": "Misneach",
+   "tab": 6,
+   "sp": 4.6,
+   "fair": 5.95,
+   "rating": 78.5
   }
  }
 }
