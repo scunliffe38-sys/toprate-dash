@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T04:25:19.025Z",
+ "saved": "2026-12-30T04:25:25.420Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -145,6 +145,33 @@
    "sp": 2.2,
    "fair": 2.55,
    "rating": 86.05
+  },
+  "Bendigo|8|MONGOLIANEAGLE": {
+   "on": 1,
+   "t": 1798604720074,
+   "name": "Mongolian Eagle",
+   "tab": 2,
+   "sp": 2.5,
+   "fair": 3.2,
+   "rating": 86.78
+  },
+  "Bendigo|8|PERFECTNIGHT": {
+   "on": 1,
+   "t": 1798604722198,
+   "name": "Perfect Night",
+   "tab": 14,
+   "sp": 8.5,
+   "fair": 6.5,
+   "rating": 84.67
+  },
+  "Bendigo|8|POWEROFTIME": {
+   "on": 1,
+   "t": 1798604725042,
+   "name": "Power Of Time",
+   "tab": 7,
+   "sp": 5,
+   "fair": 6.66,
+   "rating": 84.6
   }
  }
 }
