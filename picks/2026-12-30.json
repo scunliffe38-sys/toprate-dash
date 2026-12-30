@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T07:06:11.463Z",
+ "saved": "2026-12-30T07:20:17.425Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -221,6 +221,60 @@
    "sp": 6,
    "fair": 8.51,
    "rating": 77.86
+  },
+  "Pinjarra|6|GOODVIBES": {
+   "on": 1,
+   "t": 1798615214375,
+   "name": "Good Vibes",
+   "tab": 1,
+   "sp": 9,
+   "fair": 5.68,
+   "rating": 74.95
+  },
+  "Pinjarra|6|TRADEDMYSHOES": {
+   "on": 1,
+   "t": 1798615214375,
+   "name": "Traded My Shoes",
+   "tab": 7,
+   "sp": 4.8,
+   "fair": 6.15,
+   "rating": 74.76
+  },
+  "Pinjarra|6|VILLAGEGIRL": {
+   "on": 1,
+   "t": 1798615214375,
+   "name": "Village Girl",
+   "tab": 4,
+   "sp": 5,
+   "fair": 6.61,
+   "rating": 74.5
+  },
+  "Pinjarra|6|RUNPATTIERUN": {
+   "on": 1,
+   "t": 1798615214375,
+   "name": "Run Pattie Run",
+   "tab": 2,
+   "sp": 4.8,
+   "fair": 7.24,
+   "rating": 74.27
+  },
+  "Pinjarra|6|GINGERBREADGIRL": {
+   "on": 1,
+   "t": 1798615214375,
+   "name": "Gingerbread Girl",
+   "tab": 8,
+   "sp": 6.5,
+   "fair": 12.27,
+   "rating": 72.8
+  },
+  "Pinjarra|6|MORTGAGEMAN": {
+   "on": 1,
+   "t": 1798615214375,
+   "name": "Mortgage Man",
+   "tab": 9,
+   "sp": 51,
+   "fair": 60.67,
+   "rating": 68.33
   }
  }
 }
