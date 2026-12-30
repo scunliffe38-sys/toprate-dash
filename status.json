@@ -1,24 +1,24 @@
 {
- "started": "2026-12-30T15:36:02",
+ "started": "2026-12-30T19:00:48",
  "dates": [
   "2026-12-30"
  ],
- "reason": "Ipswich scratched R5 #3; Canberra scratched R4 #6",
+ "reason": "Pinjarra Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 504,
  "rider_share": 1.0,
  "extract_max_date": "2026-12-30",
  "card_source": "toprate",
  "extract": "2026-12-29T16:10:03+00:00",
- "finished": "2026-12-30T15:56:21",
+ "finished": "2026-12-30T19:21:29",
  "going": {
   "Bendigo": "Good 3",
   "Coffs Harbour": "Good 4",
   "Ipswich": "Good 3",
-  "Pinjarra": "Good 4",
+  "Pinjarra": "Good 3",
   "Canberra": "Good 4"
  },
  "scratchings": 122,
  "dashboard": "toprate_week_v2_2026-12-30.html",
- "fingerprint": "ac8784c87431"
+ "fingerprint": "17a8ab9cc56f"
 }
