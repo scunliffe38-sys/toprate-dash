@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T07:20:24.190Z",
+ "saved": "2026-12-30T07:20:51.871Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -284,6 +284,24 @@
    "sp": 4.6,
    "fair": 2.87,
    "rating": 86.25
+  },
+  "Pinjarra|7|HOPETORULE": {
+   "on": 1,
+   "t": 1798615247818,
+   "name": "Hope To Rule",
+   "tab": 9,
+   "sp": 4,
+   "fair": 7.16,
+   "rating": 83.75
+  },
+  "Pinjarra|7|WESTERNACE": {
+   "on": 1,
+   "t": 1798615248840,
+   "name": "Western Ace",
+   "tab": 3,
+   "sp": 9,
+   "fair": 9.19,
+   "rating": 83.13
   }
  }
 }
