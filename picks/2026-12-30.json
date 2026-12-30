@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T02:21:35.595Z",
+ "saved": "2026-12-30T02:21:39.275Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -19,6 +19,15 @@
    "sp": 5,
    "fair": 6.79,
    "rating": 78.76
+  },
+  "Bendigo|1|CONVINCING": {
+   "on": 1,
+   "t": 1798597296150,
+   "name": "Convincing",
+   "tab": 9,
+   "sp": 5.5,
+   "fair": 7.39,
+   "rating": 78.6
   }
  }
 }
