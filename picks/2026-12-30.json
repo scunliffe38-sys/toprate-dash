@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "saved": "2026-12-30T04:25:25.420Z",
+ "saved": "2026-12-30T04:34:24.544Z",
  "picks": {
   "Bendigo|1|PIPERINE": {
    "on": 1,
@@ -172,6 +172,15 @@
    "sp": 5,
    "fair": 6.66,
    "rating": 84.6
+  },
+  "Bendigo|7|RECYCLEKING": {
+   "on": 1,
+   "t": 1798605261287,
+   "name": "Recycle King",
+   "tab": 2,
+   "sp": 11,
+   "fair": 7.9,
+   "rating": 82.92
   }
  }
 }
