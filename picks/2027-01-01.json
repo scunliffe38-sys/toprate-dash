@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T02:58:53.581Z",
+ "saved": "2027-01-01T02:59:26.304Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -136,6 +136,15 @@
    "sp": 3.2,
    "fair": 3.41,
    "rating": 87.04
+  },
+  "Canterbury|1|MAILMAN": {
+   "on": 1,
+   "t": 1798772363178,
+   "name": "Mailman",
+   "tab": 6,
+   "sp": 4.6,
+   "fair": 6.73,
+   "rating": 85.08
   }
  }
 }
