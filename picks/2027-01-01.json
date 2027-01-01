@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:37:51.554Z",
+ "saved": "2027-01-01T03:37:57.513Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -441,6 +441,24 @@
    "sp": 11,
    "fair": 7.74,
    "rating": 98.8
+  },
+  "Canterbury|8|SUPERNUI": {
+   "on": 1,
+   "t": 1798774674460,
+   "name": "Super Nui",
+   "tab": 8,
+   "sp": 3.4,
+   "fair": 2.98,
+   "rating": 86.76
+  },
+  "Canterbury|8|FINEVINTAGE": {
+   "on": 1,
+   "t": 1798774677042,
+   "name": "Fine Vintage",
+   "tab": 2,
+   "sp": 13,
+   "fair": 7.14,
+   "rating": 84.29
   }
  }
 }
