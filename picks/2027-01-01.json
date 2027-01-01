@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T01:45:27.041Z",
+ "saved": "2027-01-01T02:58:53.581Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -127,6 +127,15 @@
    "sp": 11,
    "fair": 15.13,
    "rating": 76.87
+  },
+  "Canterbury|1|GATINEAU": {
+   "on": 1,
+   "t": 1798772330351,
+   "name": "Gatineau",
+   "tab": 4,
+   "sp": 3.2,
+   "fair": 3.41,
+   "rating": 87.04
   }
  }
 }
