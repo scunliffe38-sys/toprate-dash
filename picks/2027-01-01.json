@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:37:29.201Z",
+ "saved": "2027-01-01T03:37:33.830Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -423,6 +423,15 @@
    "sp": 2.05,
    "fair": 2.38,
    "rating": 102.34
+  },
+  "Canterbury|7|TUNED": {
+   "on": 1,
+   "t": 1798774650782,
+   "name": "Tuned",
+   "tab": 2,
+   "sp": 4.4,
+   "fair": 5.89,
+   "rating": 99.63
   }
  }
 }
