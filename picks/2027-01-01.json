@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:37:24.137Z",
+ "saved": "2027-01-01T03:37:29.201Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -414,6 +414,15 @@
    "sp": 17,
    "fair": 9.27,
    "rating": 80.68
+  },
+  "Canterbury|7|BENEVAC": {
+   "on": 1,
+   "t": 1798774646149,
+   "name": "Benevac",
+   "tab": 8,
+   "sp": 2.05,
+   "fair": 2.38,
+   "rating": 102.34
   }
  }
 }
