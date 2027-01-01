@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T01:44:35.363Z",
+ "saved": "2027-01-01T01:44:39.471Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -91,6 +91,15 @@
    "sp": 7,
    "fair": 7.28,
    "rating": 75.05
+  },
+  "Mornington|4|ANYWAYS": {
+   "on": 1,
+   "t": 1798767876443,
+   "name": "Anyways",
+   "tab": 4,
+   "sp": 3.4,
+   "fair": 2.62,
+   "rating": 82.28
   }
  }
 }
