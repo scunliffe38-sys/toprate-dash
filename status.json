@@ -1,19 +1,19 @@
 {
- "started": "2027-01-01T15:59:02",
+ "started": "2027-01-01T16:45:42",
  "dates": [
   "2027-01-01",
   "2027-01-02",
   "2027-01-03",
   "2027-01-04"
  ],
- "reason": "Port Macquarie scratched R3 #5",
+ "reason": "Longford scratched R5 #7",
  "status": "ok",
  "acceptors": 943,
  "rider_share": 0.99,
  "extract_max_date": "2027-01-04",
  "card_source": "toprate",
  "extract": "2026-12-31T21:25:30+00:00",
- "finished": "2027-01-01T16:22:23",
+ "finished": "2027-01-01T17:09:59",
  "going": {
   "Canterbury": "Soft 5",
   "Longford": "Soft 5",
@@ -25,7 +25,7 @@
   "Port Macquarie": "Soft 7",
   "Sha Tin": "Good"
  },
- "scratchings": 212,
+ "scratchings": 213,
  "dashboard": "toprate_week_v2_2027-01-01.html",
- "fingerprint": "629ae9a74685"
+ "fingerprint": "0e48a27cecc3"
 }
