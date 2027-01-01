@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T01:45:10.307Z",
+ "saved": "2027-01-01T01:45:27.041Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -118,6 +118,15 @@
    "sp": 3.5,
    "fair": 7.77,
    "rating": 78.9
+  },
+  "Mornington|4|BRINGMEPOWER": {
+   "on": 1,
+   "t": 1798767923995,
+   "name": "Bring Me Power",
+   "tab": 2,
+   "sp": 11,
+   "fair": 15.13,
+   "rating": 76.87
   }
  }
 }
