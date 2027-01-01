@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T01:14:59.095Z",
+ "saved": "2027-01-01T01:44:35.363Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -55,6 +55,42 @@
    "sp": 4.2,
    "fair": 5.78,
    "rating": 76.86
+  },
+  "Mornington|3|LUCYSLIGHTNING": {
+   "on": 1,
+   "t": 1798767869272,
+   "name": "Lucy's Lightning",
+   "tab": 7,
+   "sp": 2.2,
+   "fair": 2.88,
+   "rating": 77.92
+  },
+  "Mornington|3|AERIALICON": {
+   "on": 1,
+   "t": 1798767870039,
+   "name": "Aerial Icon",
+   "tab": 3,
+   "sp": 3.4,
+   "fair": 4.68,
+   "rating": 76.44
+  },
+  "Mornington|3|FIREOFKUMARI": {
+   "on": 1,
+   "t": 1798767871374,
+   "name": "Fire Of Kumari",
+   "tab": 5,
+   "sp": 4.8,
+   "fair": 6.97,
+   "rating": 75.25
+  },
+  "Mornington|3|BOSSYBABE": {
+   "on": 1,
+   "t": 1798767872173,
+   "name": "Bossy Babe",
+   "tab": 4,
+   "sp": 7,
+   "fair": 7.28,
+   "rating": 75.05
   }
  }
 }
