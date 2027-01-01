@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:02:54.895Z",
+ "saved": "2027-01-01T03:07:07.162Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -207,6 +207,15 @@
    "sp": 2.45,
    "fair": 3.07,
    "rating": 87.23
+  },
+  "Canterbury|4|HEATSTROKE": {
+   "on": 1,
+   "t": 1798772824126,
+   "name": "Heatstroke",
+   "tab": 9,
+   "sp": 4,
+   "fair": 6,
+   "rating": 85.16
   }
  }
 }
