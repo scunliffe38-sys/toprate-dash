@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:35:04.808Z",
+ "saved": "2027-01-01T03:37:24.137Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -396,6 +396,24 @@
    "sp": 6,
    "fair": 5.95,
    "rating": 82.04
+  },
+  "Canterbury|6|YOURETHECHOICE": {
+   "on": 1,
+   "t": 1798774638610,
+   "name": "You're The Choice",
+   "tab": 13,
+   "sp": 3.3,
+   "fair": 7.05,
+   "rating": 81.51
+  },
+  "Canterbury|6|GIDDYGIRL": {
+   "on": 1,
+   "t": 1798774640949,
+   "name": "Giddy Girl",
+   "tab": 2,
+   "sp": 17,
+   "fair": 9.27,
+   "rating": 80.68
   }
  }
 }
