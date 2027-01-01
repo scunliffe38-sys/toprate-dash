@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T01:13:29.200Z",
+ "saved": "2027-01-01T01:14:12.590Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -19,6 +19,15 @@
    "sp": 7.5,
    "fair": 7.86,
    "rating": 74.28
+  },
+  "Mornington|1|CHEROKEEWOMAN": {
+   "on": 1,
+   "t": 1798766049419,
+   "name": "Cherokee Woman",
+   "tab": 2,
+   "sp": 21,
+   "fair": 24.86,
+   "rating": 70.61
   }
  }
 }
