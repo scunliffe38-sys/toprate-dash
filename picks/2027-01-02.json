@@ -1,0 +1,60 @@
+{
+ "date": "2027-01-02",
+ "saved": "2027-01-01T23:03:35.651Z",
+ "picks": {
+  "Geelong|3|THEECSTACY": {
+   "on": 1,
+   "t": 1798844607402,
+   "name": "The Ecstacy",
+   "tab": 1,
+   "sp": 3.9,
+   "fair": 3.06,
+   "rating": 91.78
+  },
+  "Geelong|3|EZZAHRA": {
+   "on": 1,
+   "t": 1798844609455,
+   "name": "Ezzahra",
+   "tab": 10,
+   "sp": 4.6,
+   "fair": 7.37,
+   "rating": 89.24
+  },
+  "Geelong|3|CHARTRONS": {
+   "on": 1,
+   "t": 1798844610546,
+   "name": "Chartrons",
+   "tab": 3,
+   "sp": 5.5,
+   "fair": 7.81,
+   "rating": 89.07
+  },
+  "Geelong|3|EVERMILL": {
+   "on": 1,
+   "t": 1798844611376,
+   "name": "Evermill",
+   "tab": 9,
+   "sp": 11,
+   "fair": 13.16,
+   "rating": 87.53
+  },
+  "Geelong|3|VOLCANNON": {
+   "on": 1,
+   "t": 1798844612485,
+   "name": "Volcannon",
+   "tab": 8,
+   "sp": 11,
+   "fair": 18.04,
+   "rating": 86.6
+  },
+  "Geelong|3|LIGHTBRINGER": {
+   "on": 1,
+   "t": 1798844613128,
+   "name": "Lightbringer",
+   "tab": 5,
+   "sp": 12,
+   "fair": 19.84,
+   "rating": 86.32
+  }
+ }
+}
