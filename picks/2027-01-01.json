@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T01:44:39.471Z",
+ "saved": "2027-01-01T01:44:50.745Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -100,6 +100,15 @@
    "sp": 3.4,
    "fair": 2.62,
    "rating": 82.28
+  },
+  "Mornington|4|XUXAKISS": {
+   "on": 1,
+   "t": 1798767887707,
+   "name": "Xuxa Kiss",
+   "tab": 7,
+   "sp": 3.8,
+   "fair": 8.15,
+   "rating": 78.79
   }
  }
 }
