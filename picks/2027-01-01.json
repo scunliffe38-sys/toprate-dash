@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:01:13.187Z",
+ "saved": "2027-01-01T03:02:28.444Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -183,13 +183,8 @@
    "rating": 80.67
   },
   "Canterbury|3|AMAZAKE": {
-   "on": 1,
-   "t": 1798772468088,
-   "name": "Amazake",
-   "tab": 15,
-   "sp": 5.5,
-   "fair": 4.75,
-   "rating": 80.59
+   "on": 0,
+   "t": 1798772545282
   },
   "Canterbury|3|AURORABOOM": {
    "on": 1,
