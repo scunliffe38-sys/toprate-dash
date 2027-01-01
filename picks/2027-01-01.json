@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T07:49:56.940Z",
+ "saved": "2027-01-01T07:50:01.248Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -494,6 +494,15 @@
    "sp": 3.35,
    "fair": 2.61,
    "rating": 101.3
+  },
+  "Sha Tin|9|BURMASTAR": {
+   "on": 1,
+   "t": 1798789797926,
+   "name": "Burma Star",
+   "tab": 1,
+   "sp": 3.4,
+   "fair": 5.84,
+   "rating": 74.3
   }
  }
 }
