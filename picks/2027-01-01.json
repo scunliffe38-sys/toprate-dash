@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:00:20.531Z",
+ "saved": "2027-01-01T03:00:39.679Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -163,6 +163,15 @@
    "sp": 1.55,
    "fair": 1.59,
    "rating": 87.51
+  },
+  "Canterbury|2|LOCKHEED": {
+   "on": 1,
+   "t": 1798772436588,
+   "name": "Lockheed",
+   "tab": 10,
+   "sp": 5,
+   "fair": 9.34,
+   "rating": 82.27
   }
  }
 }
