@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T07:50:23.462Z",
+ "saved": "2027-01-01T07:50:30.033Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -611,6 +611,15 @@
    "sp": 4.8,
    "fair": 10.87,
    "rating": 69.6
+  },
+  "Sha Tin|11|MONARCHCOUNTY": {
+   "on": 1,
+   "t": 1798789826819,
+   "name": "Monarch County",
+   "tab": 8,
+   "sp": 7.75,
+   "fair": 11.4,
+   "rating": 69.4
   }
  }
 }
