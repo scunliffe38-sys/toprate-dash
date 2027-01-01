@@ -1,31 +1,30 @@
 {
- "started": "2027-01-01T18:01:35",
+ "started": "2027-01-02T03:11:39",
  "dates": [
-  "2027-01-01",
   "2027-01-02",
   "2027-01-03",
   "2027-01-04"
  ],
- "reason": "Canterbury Soft 5 -> Good 4",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 943,
+ "acceptors": 1337,
  "rider_share": 0.99,
  "extract_max_date": "2027-01-04",
  "card_source": "toprate",
- "extract": "2026-12-31T21:25:30+00:00",
- "finished": "2027-01-01T18:25:20",
+ "extract": "2027-01-01T16:09:29+00:00",
+ "finished": "2027-01-02T04:40:22",
  "going": {
-  "Canterbury": "Good 4",
-  "Longford": "Soft 5",
-  "Mornington": "Good 3",
-  "Murray Bridge GH": "Good 4",
-  "Burrumbeet": "Good 3",
-  "Hanging Rock": "Good 4",
-  "Inverell": "Soft 5",
-  "Port Macquarie": "Soft 7",
-  "Sha Tin": "Good"
+  "Eagle Farm": "Soft 6",
+  "Gawler": "Good 4",
+  "Geelong": "Good 4",
+  "Mackay": "Soft 5",
+  "Randwick": "Good 4",
+  "Esperance": "Good 4",
+  "Gilgandra": "Good 4",
+  "Gundagai": "Good 4",
+  "Kembla Grange": "Good 4"
  },
- "scratchings": 213,
- "dashboard": "toprate_week_v2_2027-01-01.html",
- "fingerprint": "aee049bd9d2f"
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2027-01-02.html",
+ "fingerprint": "892265af5920"
 }
