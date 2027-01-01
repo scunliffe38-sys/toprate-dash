@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:21:44.420Z",
+ "saved": "2027-01-01T03:21:52.813Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -261,6 +261,24 @@
    "sp": 3.8,
    "fair": 7.72,
    "rating": 82.9
+  },
+  "Mornington|7|EMPRESSIVEENUFF": {
+   "on": 1,
+   "t": 1798773708829,
+   "name": "Empressive Enuff",
+   "tab": 3,
+   "sp": 3.3,
+   "fair": 4.87,
+   "rating": 80.71
+  },
+  "Mornington|7|BIGKAPOW": {
+   "on": 1,
+   "t": 1798773709742,
+   "name": "Big Kapow",
+   "tab": 11,
+   "sp": 3.3,
+   "fair": 4.61,
+   "rating": 80.94
   }
  }
 }
