@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:37:57.513Z",
+ "saved": "2027-01-01T03:38:05.182Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -459,6 +459,24 @@
    "sp": 13,
    "fair": 7.14,
    "rating": 84.29
+  },
+  "Canterbury|8|PRETTYPOWERFUL": {
+   "on": 1,
+   "t": 1798774681067,
+   "name": "Pretty Powerful",
+   "tab": 4,
+   "sp": 5,
+   "fair": 9.15,
+   "rating": 83.62
+  },
+  "Canterbury|8|FRONTEX": {
+   "on": 1,
+   "t": 1798774682162,
+   "name": "Frontex",
+   "tab": 5,
+   "sp": 4.6,
+   "fair": 10.91,
+   "rating": 83.13
   }
  }
 }
