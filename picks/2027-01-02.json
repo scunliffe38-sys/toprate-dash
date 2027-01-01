@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-01T23:03:35.651Z",
+ "saved": "2027-01-01T23:03:48.642Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -55,6 +55,42 @@
    "sp": 12,
    "fair": 19.84,
    "rating": 86.32
+  },
+  "Geelong|4|ALSDIEMEN": {
+   "on": 1,
+   "t": 1798844622875,
+   "name": "Al's Diemen",
+   "tab": 9,
+   "sp": 6,
+   "fair": 6.59,
+   "rating": 89.68
+  },
+  "Geelong|4|ROYALEMBLEM": {
+   "on": 1,
+   "t": 1798844623992,
+   "name": "Royal Emblem",
+   "tab": 10,
+   "sp": 8,
+   "fair": 5.95,
+   "rating": 89.96
+  },
+  "Geelong|4|BOLDSTRIKE": {
+   "on": 1,
+   "t": 1798844624764,
+   "name": "Bold Strike",
+   "tab": 3,
+   "sp": 5,
+   "fair": 4.79,
+   "rating": 90.48
+  },
+  "Geelong|4|CATCHTHEMOON": {
+   "on": 1,
+   "t": 1798844625571,
+   "name": "Catch The Moon",
+   "tab": 4,
+   "sp": 3.2,
+   "fair": 3.34,
+   "rating": 91.52
   }
  }
 }
