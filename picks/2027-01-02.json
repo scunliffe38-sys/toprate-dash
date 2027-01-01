@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-01T23:03:56.933Z",
+ "saved": "2027-01-01T23:04:04.806Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -109,6 +109,24 @@
    "sp": 5.5,
    "fair": 4.9,
    "rating": 88.18
+  },
+  "Geelong|5|OROVERO": {
+   "on": 1,
+   "t": 1798844639602,
+   "name": "Orovero",
+   "tab": 8,
+   "sp": 4.8,
+   "fair": 5.76,
+   "rating": 87.72
+  },
+  "Geelong|5|OVERACTIVE": {
+   "on": 1,
+   "t": 1798844641612,
+   "name": "Overactive",
+   "tab": 6,
+   "sp": 5,
+   "fair": 7.01,
+   "rating": 87.15
   }
  }
 }
