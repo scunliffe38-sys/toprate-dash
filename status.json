@@ -1,19 +1,19 @@
 {
- "started": "2027-01-01T15:02:04",
+ "started": "2027-01-01T15:30:03",
  "dates": [
   "2027-01-01",
   "2027-01-02",
   "2027-01-03",
   "2027-01-04"
  ],
- "reason": "Mornington Good 4 -> Good 3",
+ "reason": "Inverell scratched R4 #2; Port Macquarie scratched R2 #7",
  "status": "ok",
  "acceptors": 943,
  "rider_share": 0.99,
  "extract_max_date": "2027-01-04",
  "card_source": "toprate",
  "extract": "2026-12-31T21:25:30+00:00",
- "finished": "2027-01-01T15:29:03",
+ "finished": "2027-01-01T15:58:06",
  "going": {
   "Canterbury": "Soft 5",
   "Longford": "Soft 5",
@@ -25,7 +25,7 @@
   "Port Macquarie": "Soft 7",
   "Sha Tin": "Good"
  },
- "scratchings": 211,
+ "scratchings": 212,
  "dashboard": "toprate_week_v2_2027-01-01.html",
- "fingerprint": "3ee08a27551e"
+ "fingerprint": "574a491b434e"
 }
