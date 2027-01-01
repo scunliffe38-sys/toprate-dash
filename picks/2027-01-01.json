@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:37:33.830Z",
+ "saved": "2027-01-01T03:37:51.554Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -432,6 +432,15 @@
    "sp": 4.4,
    "fair": 5.89,
    "rating": 99.63
+  },
+  "Canterbury|7|COOLJAKEY": {
+   "on": 1,
+   "t": 1798774668504,
+   "name": "Cool Jakey",
+   "tab": 4,
+   "sp": 11,
+   "fair": 7.74,
+   "rating": 98.8
   }
  }
 }
