@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:23:46.952Z",
+ "saved": "2027-01-01T03:34:37.826Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -369,6 +369,15 @@
    "sp": 19,
    "fair": 11.78,
    "rating": 75.98
+  },
+  "Canterbury|5|STUNNINGFUTURE": {
+   "on": 1,
+   "t": 1798774474634,
+   "name": "Stunning Future",
+   "tab": 14,
+   "sp": 2,
+   "fair": 3.78,
+   "rating": 84.5
   }
  }
 }
