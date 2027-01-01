@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T01:14:12.590Z",
+ "saved": "2027-01-01T01:14:20.600Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -28,6 +28,24 @@
    "sp": 21,
    "fair": 24.86,
    "rating": 70.61
+  },
+  "Mornington|2|COSMICAWE": {
+   "on": 1,
+   "t": 1798766056687,
+   "name": "Cosmic Awe",
+   "tab": 12,
+   "sp": 3.3,
+   "fair": 4.4,
+   "rating": 77.78
+  },
+  "Mornington|2|BRANDONBAY": {
+   "on": 1,
+   "t": 1798766057542,
+   "name": "Brandon Bay",
+   "tab": 4,
+   "sp": 2.35,
+   "fair": 2.42,
+   "rating": 79.52
   }
  }
 }
