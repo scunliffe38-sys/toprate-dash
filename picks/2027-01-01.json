@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T07:50:01.248Z",
+ "saved": "2027-01-01T07:50:20.535Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -503,6 +503,105 @@
    "sp": 3.4,
    "fair": 5.84,
    "rating": 74.3
+  },
+  "Sha Tin|10|POWEROFVITAM": {
+   "on": 1,
+   "t": 1798789805591,
+   "name": "Power Of Vitam",
+   "tab": 2,
+   "sp": 4.3,
+   "fair": 5.92,
+   "rating": 72.6
+  },
+  "Sha Tin|10|NEGENTROPY": {
+   "on": 1,
+   "t": 1798789806929,
+   "name": "Negentropy",
+   "tab": 12,
+   "sp": 4.35,
+   "fair": 7.93,
+   "rating": 71.5
+  },
+  "Sha Tin|10|STORMMIRROR": {
+   "on": 1,
+   "t": 1798789807693,
+   "name": "Storm Mirror",
+   "tab": 7,
+   "sp": 6.65,
+   "fair": 8.38,
+   "rating": 71.3
+  },
+  "Sha Tin|10|MONOPOLISTIC": {
+   "on": 1,
+   "t": 1798789809500,
+   "name": "Monopolistic",
+   "tab": 1,
+   "sp": 4.5,
+   "fair": 10.21,
+   "rating": 70.6
+  },
+  "Sha Tin|10|SAMARKAND": {
+   "on": 1,
+   "t": 1798789810243,
+   "name": "Samarkand",
+   "tab": 10,
+   "sp": 27.7,
+   "fair": 10.56,
+   "rating": 70.5
+  },
+  "Sha Tin|10|JUNEAUSPEED": {
+   "on": 1,
+   "t": 1798789812499,
+   "name": "Juneau Speed",
+   "tab": 4,
+   "sp": 22.35,
+   "fair": 12.44,
+   "rating": 69.9
+  },
+  "Sha Tin|10|SILVERPATCH": {
+   "on": 1,
+   "t": 1798789812966,
+   "name": "Silver Patch",
+   "tab": 13,
+   "sp": 26.4,
+   "fair": 12.54,
+   "rating": 69.9
+  },
+  "Sha Tin|11|SPEEDYPOWER": {
+   "on": 1,
+   "t": 1798789814986,
+   "name": "Speedy Power",
+   "tab": 14,
+   "sp": 4.85,
+   "fair": 5.24,
+   "rating": 72.3
+  },
+  "Sha Tin|11|PACKINGGLORY": {
+   "on": 1,
+   "t": 1798789816525,
+   "name": "Packing Glory",
+   "tab": 3,
+   "sp": 5.05,
+   "fair": 8.06,
+   "rating": 70.7
+  },
+  "Sha Tin|11|PACKINGSMART": {
+   "on": 1,
+   "t": 1798789817475,
+   "name": "Packing Smart",
+   "tab": 12,
+   "sp": 11.9,
+   "fair": 8.23,
+   "rating": 70.6
+  },
+  "Sha Tin|11|THEREDHARE": {
+   "on": 1,
+   "t": 1798789820278,
+   "name": "The Red Hare",
+   "tab": 4,
+   "sp": 13.25,
+   "fair": 9.19,
+   "rating": 70.2
   }
  }
 }
