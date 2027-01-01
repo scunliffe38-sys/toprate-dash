@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:02:28.444Z",
+ "saved": "2027-01-01T03:02:49.812Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -196,13 +196,8 @@
    "rating": 80.58
   },
   "Canterbury|3|ALLOVERHARRY": {
-   "on": 1,
-   "t": 1798772470160,
-   "name": "All Over Harry",
-   "tab": 7,
-   "sp": 5.5,
-   "fair": 5.17,
-   "rating": 80.39
+   "on": 0,
+   "t": 1798772566758
   }
  }
 }
