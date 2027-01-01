@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-01T23:04:04.806Z",
+ "saved": "2027-01-01T23:04:15.800Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -127,6 +127,60 @@
    "sp": 5,
    "fair": 7.01,
    "rating": 87.15
+  },
+  "Geelong|6|PRINCESSQUE": {
+   "on": 1,
+   "t": 1798844649334,
+   "name": "Princess Que",
+   "tab": 5,
+   "sp": 7.5,
+   "fair": 8.95,
+   "rating": 93.22
+  },
+  "Geelong|6|ARCANDAM": {
+   "on": 1,
+   "t": 1798844650080,
+   "name": "Arcandam",
+   "tab": 8,
+   "sp": 4.8,
+   "fair": 7.16,
+   "rating": 93.87
+  },
+  "Geelong|6|LAADESHA": {
+   "on": 1,
+   "t": 1798844650608,
+   "name": "Laa De Sha",
+   "tab": 2,
+   "sp": 4.8,
+   "fair": 7.11,
+   "rating": 93.88
+  },
+  "Geelong|6|PORTER": {
+   "on": 1,
+   "t": 1798844651666,
+   "name": "Porter",
+   "tab": 4,
+   "sp": 8.5,
+   "fair": 7.08,
+   "rating": 93.88
+  },
+  "Geelong|6|SERGEANTMAJOR": {
+   "on": 1,
+   "t": 1798844652248,
+   "name": "Sergeant Major",
+   "tab": 10,
+   "sp": 7,
+   "fair": 6.48,
+   "rating": 94.15
+  },
+  "Geelong|6|EVERAIN": {
+   "on": 1,
+   "t": 1798844652774,
+   "name": "Everain",
+   "tab": 9,
+   "sp": 4.8,
+   "fair": 5.43,
+   "rating": 94.67
   }
  }
 }
