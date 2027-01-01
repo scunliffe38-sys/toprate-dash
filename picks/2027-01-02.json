@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-01T23:03:48.642Z",
+ "saved": "2027-01-01T23:03:56.933Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -91,6 +91,24 @@
    "sp": 3.2,
    "fair": 3.34,
    "rating": 91.52
+  },
+  "Geelong|5|DAMEOFDUBAI": {
+   "on": 1,
+   "t": 1798844633906,
+   "name": "Dame Of Dubai",
+   "tab": 9,
+   "sp": 3.7,
+   "fair": 3.74,
+   "rating": 88.99
+  },
+  "Geelong|5|NOTHINWONGHERE": {
+   "on": 1,
+   "t": 1798844636515,
+   "name": "Nothin' Wong Here",
+   "tab": 10,
+   "sp": 5.5,
+   "fair": 4.9,
+   "rating": 88.18
   }
  }
 }
