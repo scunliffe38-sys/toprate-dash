@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-01T23:04:15.800Z",
+ "saved": "2027-01-01T23:05:18.542Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -75,13 +75,8 @@
    "rating": 89.96
   },
   "Geelong|4|BOLDSTRIKE": {
-   "on": 1,
-   "t": 1798844624764,
-   "name": "Bold Strike",
-   "tab": 3,
-   "sp": 5,
-   "fair": 4.79,
-   "rating": 90.48
+   "on": 0,
+   "t": 1798844715280
   },
   "Geelong|4|CATCHTHEMOON": {
    "on": 1,
