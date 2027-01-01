@@ -1,31 +1,31 @@
 {
- "started": "2027-01-01T13:09:02",
+ "started": "2027-01-01T14:02:04",
  "dates": [
   "2027-01-01",
   "2027-01-02",
   "2027-01-03",
   "2027-01-04"
  ],
- "reason": "Canterbury Soft 6 -> Soft 5",
+ "reason": "Murray Bridge GH scratched R2 #15; Burrumbeet Good 4 -> Good 3",
  "status": "ok",
  "acceptors": 943,
  "rider_share": 0.99,
  "extract_max_date": "2027-01-04",
  "card_source": "toprate",
  "extract": "2026-12-31T21:25:30+00:00",
- "finished": "2027-01-01T13:33:22",
+ "finished": "2027-01-01T14:26:16",
  "going": {
   "Canterbury": "Soft 5",
   "Longford": "Soft 5",
   "Mornington": "Good 4",
   "Murray Bridge GH": "Good 4",
-  "Burrumbeet": "Good 4",
+  "Burrumbeet": "Good 3",
   "Hanging Rock": "Good 4",
   "Inverell": "Soft 5",
   "Port Macquarie": "Soft 7",
   "Sha Tin": "Good"
  },
- "scratchings": 208,
+ "scratchings": 209,
  "dashboard": "toprate_week_v2_2027-01-01.html",
- "fingerprint": "f69d8c8d3c9e"
+ "fingerprint": "0605739c58e8"
 }
