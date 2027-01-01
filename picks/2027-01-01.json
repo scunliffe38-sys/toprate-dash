@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:22:45.333Z",
+ "saved": "2027-01-01T03:22:49.984Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -315,6 +315,15 @@
    "sp": 5,
    "fair": 5.3,
    "rating": 83.09
+  },
+  "Mornington|8|LOTTAROC": {
+   "on": 1,
+   "t": 1798773766965,
+   "name": "Lottaroc",
+   "tab": 11,
+   "sp": 7.5,
+   "fair": 30.17,
+   "rating": 78.16
   }
  }
 }
