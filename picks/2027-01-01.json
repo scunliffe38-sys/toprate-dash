@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T01:13:10.517Z",
+ "saved": "2027-01-01T01:13:29.200Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -10,6 +10,15 @@
    "sp": 2.3,
    "fair": 2.55,
    "rating": 77.87
+  },
+  "Mornington|1|DAMECLARA": {
+   "on": 1,
+   "t": 1798766005932,
+   "name": "Dame Clara",
+   "tab": 3,
+   "sp": 7.5,
+   "fair": 7.86,
+   "rating": 74.28
   }
  }
 }
