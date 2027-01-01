@@ -1,21 +1,21 @@
 {
- "started": "2027-01-01T16:45:42",
+ "started": "2027-01-01T18:01:35",
  "dates": [
   "2027-01-01",
   "2027-01-02",
   "2027-01-03",
   "2027-01-04"
  ],
- "reason": "Longford scratched R5 #7",
+ "reason": "Canterbury Soft 5 -> Good 4",
  "status": "ok",
  "acceptors": 943,
  "rider_share": 0.99,
  "extract_max_date": "2027-01-04",
  "card_source": "toprate",
  "extract": "2026-12-31T21:25:30+00:00",
- "finished": "2027-01-01T17:09:59",
+ "finished": "2027-01-01T18:25:20",
  "going": {
-  "Canterbury": "Soft 5",
+  "Canterbury": "Good 4",
   "Longford": "Soft 5",
   "Mornington": "Good 3",
   "Murray Bridge GH": "Good 4",
@@ -27,5 +27,5 @@
  },
  "scratchings": 213,
  "dashboard": "toprate_week_v2_2027-01-01.html",
- "fingerprint": "0e48a27cecc3"
+ "fingerprint": "aee049bd9d2f"
 }
