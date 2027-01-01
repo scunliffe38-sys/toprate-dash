@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:22:21.939Z",
+ "saved": "2027-01-01T03:22:25.687Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -297,6 +297,15 @@
    "sp": 4.4,
    "fair": 3.29,
    "rating": 84.4
+  },
+  "Mornington|8|FATTYFINN": {
+   "on": 1,
+   "t": 1798773742162,
+   "name": "Fatty Finn",
+   "tab": 9,
+   "sp": 3.7,
+   "fair": 4.16,
+   "rating": 83.8
   }
  }
 }
