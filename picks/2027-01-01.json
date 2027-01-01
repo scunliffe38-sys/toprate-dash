@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T01:14:20.600Z",
+ "saved": "2027-01-01T01:14:59.095Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -46,6 +46,15 @@
    "sp": 2.35,
    "fair": 2.42,
    "rating": 79.52
+  },
+  "Mornington|2|MUMBAIMAHARANI": {
+   "on": 1,
+   "t": 1798766095990,
+   "name": "Mumbai Maharani",
+   "tab": 9,
+   "sp": 4.2,
+   "fair": 5.78,
+   "rating": 76.86
   }
  }
 }
