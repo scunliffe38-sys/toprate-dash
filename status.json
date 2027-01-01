@@ -1,18 +1,33 @@
 {
- "started": "2027-01-02T09:13:02",
+ "started": "2027-01-02T10:01:21",
  "dates": [
   "2027-01-02",
   "2027-01-03",
   "2027-01-04",
   "2027-01-05"
  ],
- "reason": "retry: Gundagai scratched R2 #1/8/11, R4 #8, R5 #9, R6 #1/9/12/16/17/18; Geelong scratched R2 #5/6, R3 #4, R4 #1/2/11, R5 #3/5/12, R6 #7, R7 #2/4/12, R8 #2/8/12/14, R9 #10, R10 #12",
- "status": "failed",
+ "reason": "Gundagai scratched R5 #4",
+ "status": "ok",
  "acceptors": 1337,
  "rider_share": 0.99,
  "extract_max_date": "2027-01-05",
  "card_source": "toprate",
  "extract": "2027-01-01T21:25:46+00:00",
- "error": "[Errno 2] No such file or directory: 'day_data.json' -> 'day_0102.json'",
- "finished": "2027-01-02T09:38:58"
+ "finished": "2027-01-02T10:26:27",
+ "going": {
+  "Eagle Farm": "Good 4",
+  "Gawler": "Good 4",
+  "Geelong": "Good 4",
+  "Mackay": "Soft 6",
+  "Randwick": "Good 4",
+  "Cranbourne": "Good 4",
+  "Esperance": "Good 4",
+  "Gilgandra": "Good 4",
+  "Gundagai": "Good 4",
+  "Kembla Grange": "Good 4",
+  "Toowoomba": "Good 4"
+ },
+ "scratchings": 268,
+ "dashboard": "toprate_week_v2_2027-01-02.html",
+ "fingerprint": "5ee3b9acc5da"
 }
