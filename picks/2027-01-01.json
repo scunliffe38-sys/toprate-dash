@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:34:47.664Z",
+ "saved": "2027-01-01T03:35:04.808Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -387,6 +387,15 @@
    "sp": 2.35,
    "fair": 2.56,
    "rating": 84.74
+  },
+  "Canterbury|6|ATHERMERCY": {
+   "on": 1,
+   "t": 1798774501768,
+   "name": "At Her Mercy",
+   "tab": 6,
+   "sp": 6,
+   "fair": 5.95,
+   "rating": 82.04
   }
  }
 }
