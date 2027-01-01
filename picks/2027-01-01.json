@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "saved": "2027-01-01T03:21:41.376Z",
+ "saved": "2027-01-01T03:21:44.420Z",
  "picks": {
   "Mornington|1|LIFETIMEBAN": {
    "on": 1,
@@ -252,6 +252,15 @@
    "sp": 10,
    "fair": 8.88,
    "rating": 82.45
+  },
+  "Mornington|6|EFFERATO": {
+   "on": 1,
+   "t": 1798773701387,
+   "name": "Efferato",
+   "tab": 2,
+   "sp": 3.8,
+   "fair": 7.72,
+   "rating": 82.9
   }
  }
 }
