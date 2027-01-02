@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:20:09.804Z",
+ "saved": "2027-01-02T04:20:19.164Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -386,6 +386,24 @@
    "sp": 6.5,
    "fair": 18.91,
    "rating": 94.6
+  },
+  "Geelong|9|FIELDELO": {
+   "on": 1,
+   "t": 1798863615075,
+   "name": "Fieldelo",
+   "tab": 11,
+   "sp": 4.6,
+   "fair": 6.09,
+   "rating": 94.69
+  },
+  "Geelong|9|SHESGOTPIZZAZZ": {
+   "on": 1,
+   "t": 1798863616125,
+   "name": "She's Got Pizzazz",
+   "tab": 1,
+   "sp": 5.5,
+   "fair": 10.53,
+   "rating": 93.17
   }
  }
 }
