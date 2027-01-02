@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T07:23:38.023Z",
+ "saved": "2027-01-02T07:23:44.891Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -822,6 +822,15 @@
    "sp": 5,
    "fair": 6.28,
    "rating": 83.04
+  },
+  "Cranbourne|7|LADYOFLUBECK": {
+   "on": 1,
+   "t": 1798874621848,
+   "name": "Lady Of Lubeck",
+   "tab": 8,
+   "sp": 5.5,
+   "fair": 6.86,
+   "rating": 82.83
   }
  }
 }
