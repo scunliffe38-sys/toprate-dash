@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:42:51.730Z",
+ "saved": "2027-01-02T04:44:42.272Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -624,6 +624,15 @@
    "sp": 5,
    "fair": 3.32,
    "rating": 92.91
+  },
+  "Eagle Farm|8|BEAUTIFULYOU": {
+   "on": 1,
+   "t": 1798865079086,
+   "name": "Beautiful You",
+   "tab": 12,
+   "sp": 13,
+   "fair": 14.77,
+   "rating": 89.1
   }
  }
 }
