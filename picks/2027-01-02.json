@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:38:04.641Z",
+ "saved": "2027-01-02T04:38:10.495Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -534,6 +534,15 @@
    "sp": 26,
    "fair": 57.11,
    "rating": 89.85
+  },
+  "Randwick|9|PRIDETOFOLLOW": {
+   "on": 1,
+   "t": 1798864687460,
+   "name": "Pride To Follow",
+   "tab": 11,
+   "sp": 9,
+   "fair": 13.63,
+   "rating": 93.47
   }
  }
 }
