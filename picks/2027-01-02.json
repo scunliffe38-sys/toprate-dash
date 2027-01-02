@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:42:04.944Z",
+ "saved": "2027-01-02T04:42:35.600Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -606,6 +606,15 @@
    "sp": 6.5,
    "fair": 9.79,
    "rating": 95.12
+  },
+  "Eagle Farm|8|LEGALITY": {
+   "on": 1,
+   "t": 1798864952482,
+   "name": "Legality",
+   "tab": 5,
+   "sp": 3.2,
+   "fair": 5.38,
+   "rating": 91.72
   }
  }
 }
