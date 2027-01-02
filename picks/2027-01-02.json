@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:49:28.665Z",
+ "saved": "2027-01-02T06:58:13.813Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -687,6 +687,33 @@
    "sp": 3.6,
    "fair": 3.97,
    "rating": 99.56
+  },
+  "Cranbourne|4|STAHNADO": {
+   "on": 1,
+   "t": 1798873088616,
+   "name": "Stahnado",
+   "tab": 5,
+   "sp": 2.7,
+   "fair": 3.79,
+   "rating": 79.76
+  },
+  "Cranbourne|4|FOXPHIRE": {
+   "on": 1,
+   "t": 1798873089723,
+   "name": "Fox Phire",
+   "tab": 10,
+   "sp": 6.5,
+   "fair": 3.92,
+   "rating": 79.71
+  },
+  "Cranbourne|4|REGALVANGUARD": {
+   "on": 1,
+   "t": 1798873090591,
+   "name": "Regal Vanguard",
+   "tab": 3,
+   "sp": 4,
+   "fair": 5.19,
+   "rating": 78.94
   }
  }
 }
