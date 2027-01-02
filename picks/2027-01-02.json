@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T02:33:12.784Z",
+ "saved": "2027-01-02T02:33:29.920Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -242,6 +242,33 @@
    "sp": 6,
    "fair": 5.01,
    "rating": 90.85
+  },
+  "Randwick|5|OSHEAMUS": {
+   "on": 1,
+   "t": 1798857204683,
+   "name": "O'sheamus",
+   "tab": 11,
+   "sp": 4,
+   "fair": 4.36,
+   "rating": 94.26
+  },
+  "Randwick|5|STEALTHFIRE": {
+   "on": 1,
+   "t": 1798857205439,
+   "name": "Stealthfire",
+   "tab": 15,
+   "sp": 6,
+   "fair": 5.03,
+   "rating": 93.97
+  },
+  "Randwick|5|HAMMOONSENSATION": {
+   "on": 1,
+   "t": 1798857206883,
+   "name": "Hammoon Sensation",
+   "tab": 6,
+   "sp": 10,
+   "fair": 10.05,
+   "rating": 92.33
   }
  }
 }
