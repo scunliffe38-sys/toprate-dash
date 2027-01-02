@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T06:58:13.813Z",
+ "saved": "2027-01-02T06:58:27.807Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -714,6 +714,15 @@
    "sp": 4,
    "fair": 5.19,
    "rating": 78.94
+  },
+  "Cranbourne|4|STATICE": {
+   "on": 1,
+   "t": 1798873104779,
+   "name": "Statice",
+   "tab": 8,
+   "sp": 18,
+   "fair": 20.5,
+   "rating": 75.17
   }
  }
 }
