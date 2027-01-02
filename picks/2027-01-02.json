@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T02:33:08.715Z",
+ "saved": "2027-01-02T02:33:12.784Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -222,13 +222,8 @@
    "rating": 85.82
   },
   "Randwick|4|EUREKAREBEL": {
-   "on": 1,
-   "t": 1798857181227,
-   "name": "Eureka Rebel",
-   "tab": 12,
-   "sp": 61,
-   "fair": 90.89,
-   "rating": 83.38
+   "on": 0,
+   "t": 1798857189759
   },
   "Randwick|4|BIGTIGER": {
    "on": 1,
