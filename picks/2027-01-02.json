@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-01T23:06:47.558Z",
+ "saved": "2027-01-02T02:32:34.354Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -166,6 +166,33 @@
    "sp": 4.8,
    "fair": 5.43,
    "rating": 94.67
+  },
+  "Randwick|3|SPICEBABY": {
+   "on": 1,
+   "t": 1798857151180,
+   "name": "Spice Baby",
+   "tab": 10,
+   "sp": 2.35,
+   "fair": 3.08,
+   "rating": 93.07
+  },
+  "Randwick|3|KRASINA": {
+   "on": 1,
+   "t": 1798857151180,
+   "name": "Krasina",
+   "tab": 7,
+   "sp": 5,
+   "fair": 3.5,
+   "rating": 92.73
+  },
+  "Randwick|3|ALEPPOPINE": {
+   "on": 1,
+   "t": 1798857151180,
+   "name": "Aleppo Pine",
+   "tab": 2,
+   "sp": 4.6,
+   "fair": 5.7,
+   "rating": 91.57
   }
  }
 }
