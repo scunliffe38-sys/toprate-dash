@@ -1,24 +1,24 @@
 {
- "started": "2027-01-02T13:01:53",
+ "started": "2027-01-02T14:01:48",
  "dates": [
   "2027-01-02",
   "2027-01-03",
   "2027-01-04",
   "2027-01-05"
  ],
- "reason": "Gundagai scratched R1 #4; Randwick scratched R3 #8",
+ "reason": "Randwick scratched R5 #17; Mackay Soft 6 -> Soft 5",
  "status": "ok",
  "acceptors": 1337,
  "rider_share": 0.99,
  "extract_max_date": "2027-01-05",
  "card_source": "toprate",
  "extract": "2027-01-01T21:25:46+00:00",
- "finished": "2027-01-02T13:25:13",
+ "finished": "2027-01-02T14:25:02",
  "going": {
   "Eagle Farm": "Good 4",
   "Gawler": "Good 4",
   "Geelong": "Good 4",
-  "Mackay": "Soft 6",
+  "Mackay": "Soft 5",
   "Randwick": "Good 4",
   "Cranbourne": "Good 4",
   "Fannie Bay": "Good",
@@ -28,7 +28,7 @@
   "Kembla Grange": "Good 4",
   "Toowoomba": "Good 4"
  },
- "scratchings": 279,
+ "scratchings": 281,
  "dashboard": "toprate_week_v2_2027-01-02.html",
- "fingerprint": "f7da6487fe72"
+ "fingerprint": "16c704d2313e"
 }
