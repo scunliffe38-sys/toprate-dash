@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:20:37.444Z",
+ "saved": "2027-01-02T04:20:45.560Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -440,6 +440,15 @@
    "sp": 5.5,
    "fair": 6.44,
    "rating": 93.8
+  },
+  "Geelong|10|SWEETHEARTED": {
+   "on": 1,
+   "t": 1798863642530,
+   "name": "Sweethearted",
+   "tab": 9,
+   "sp": 12,
+   "fair": 19.51,
+   "rating": 90.8
   }
  }
 }
