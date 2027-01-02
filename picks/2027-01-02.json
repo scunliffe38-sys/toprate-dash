@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T02:32:34.354Z",
+ "saved": "2027-01-02T02:33:04.265Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -193,6 +193,51 @@
    "sp": 4.6,
    "fair": 5.7,
    "rating": 91.57
+  },
+  "Randwick|4|HUSHHUSH": {
+   "on": 1,
+   "t": 1798857181227,
+   "name": "Hush Hush",
+   "tab": 2,
+   "sp": 4.2,
+   "fair": 3.99,
+   "rating": 91.4
+  },
+  "Randwick|4|ILOVEPRAGUE": {
+   "on": 1,
+   "t": 1798857181227,
+   "name": "I Love Prague",
+   "tab": 13,
+   "sp": 5.5,
+   "fair": 13.26,
+   "rating": 88.33
+  },
+  "Randwick|4|COSMICAVENGER": {
+   "on": 1,
+   "t": 1798857181227,
+   "name": "Cosmic Avenger",
+   "tab": 7,
+   "sp": 31,
+   "fair": 35.5,
+   "rating": 85.82
+  },
+  "Randwick|4|EUREKAREBEL": {
+   "on": 1,
+   "t": 1798857181227,
+   "name": "Eureka Rebel",
+   "tab": 12,
+   "sp": 61,
+   "fair": 90.89,
+   "rating": 83.38
+  },
+  "Randwick|4|BIGTIGER": {
+   "on": 1,
+   "t": 1798857183943,
+   "name": "Big Tiger",
+   "tab": 1,
+   "sp": 5.5,
+   "fair": 4.25,
+   "rating": 91.27
   }
  }
 }
