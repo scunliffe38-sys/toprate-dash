@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:38:22.421Z",
+ "saved": "2027-01-02T04:38:52.096Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -570,6 +570,15 @@
    "sp": 8,
    "fair": 5.02,
    "rating": 92.63
+  },
+  "Randwick|10|MYMUMSTOYBOY": {
+   "on": 1,
+   "t": 1798864729003,
+   "name": "My Mum's Toyboy",
+   "tab": 3,
+   "sp": 16,
+   "fair": 47.61,
+   "rating": 87.07
   }
  }
 }
