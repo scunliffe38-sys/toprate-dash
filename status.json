@@ -1,19 +1,19 @@
 {
- "started": "2027-01-02T08:27:49",
+ "started": "2027-01-02T11:01:13",
  "dates": [
   "2027-01-02",
   "2027-01-03",
   "2027-01-04",
   "2027-01-05"
  ],
- "reason": "morning harvest",
+ "reason": "Fannie Bay going Good; Fannie Bay scratched R1 #3/10, R4 #1/2, R5 #4/7/9/11",
  "status": "ok",
  "acceptors": 1337,
  "rider_share": 0.99,
  "extract_max_date": "2027-01-05",
  "card_source": "toprate",
  "extract": "2027-01-01T21:25:46+00:00",
- "finished": "2027-01-02T10:38:52",
+ "finished": "2027-01-02T11:24:52",
  "going": {
   "Eagle Farm": "Good 4",
   "Gawler": "Good 4",
@@ -21,13 +21,14 @@
   "Mackay": "Soft 6",
   "Randwick": "Good 4",
   "Cranbourne": "Good 4",
+  "Fannie Bay": "Good",
   "Esperance": "Good 4",
   "Gilgandra": "Good 4",
   "Gundagai": "Good 4",
   "Kembla Grange": "Good 4",
   "Toowoomba": "Good 4"
  },
- "scratchings": 268,
+ "scratchings": 276,
  "dashboard": "toprate_week_v2_2027-01-02.html",
- "fingerprint": "8396d7150744"
+ "fingerprint": "7a7053d1f55a"
 }
