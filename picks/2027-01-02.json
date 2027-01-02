@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:20:19.164Z",
+ "saved": "2027-01-02T04:20:33.275Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -404,6 +404,33 @@
    "sp": 5.5,
    "fair": 10.53,
    "rating": 93.17
+  },
+  "Geelong|9|KOKAKO": {
+   "on": 1,
+   "t": 1798863629356,
+   "name": "Kokako",
+   "tab": 13,
+   "sp": 9.5,
+   "fair": 9.5,
+   "rating": 93.47
+  },
+  "Geelong|9|HANKEEALPHA": {
+   "on": 1,
+   "t": 1798863630225,
+   "name": "Hankee Alpha",
+   "tab": 8,
+   "sp": 3.4,
+   "fair": 2.72,
+   "rating": 96.97
+  },
+  "Geelong|10|MATHEMATICIAN": {
+   "on": 1,
+   "t": 1798863633044,
+   "name": "Mathematician",
+   "tab": 11,
+   "sp": 1.85,
+   "fair": 1.74,
+   "rating": 97.46
   }
  }
 }
