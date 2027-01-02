@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:36:39.913Z",
+ "saved": "2027-01-02T04:37:38.076Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -471,6 +471,24 @@
    "sp": 5,
    "fair": 4.77,
    "rating": 93.55
+  },
+  "Randwick|8|ENAMORADA": {
+   "on": 1,
+   "t": 1798864654144,
+   "name": "Enamorada",
+   "tab": 9,
+   "sp": 2.6,
+   "fair": 1.96,
+   "rating": 100.08
+  },
+  "Randwick|8|GRAFFITITYCOON": {
+   "on": 1,
+   "t": 1798864654931,
+   "name": "Graffiti Tycoon",
+   "tab": 13,
+   "sp": 2.6,
+   "fair": 4.41,
+   "rating": 98.01
   }
  }
 }
