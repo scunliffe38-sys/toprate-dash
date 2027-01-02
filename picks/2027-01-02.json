@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:17:31.892Z",
+ "saved": "2027-01-02T04:17:50.052Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -305,6 +305,15 @@
    "sp": 19,
    "fair": 15.25,
    "rating": 86.25
+  },
+  "Geelong|7|ULTRABLUE": {
+   "on": 1,
+   "t": 1798863466982,
+   "name": "Ultra Blue",
+   "tab": 1,
+   "sp": 10,
+   "fair": 10.5,
+   "rating": 87.28
   }
  }
 }
