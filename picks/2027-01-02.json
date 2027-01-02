@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:19:28.435Z",
+ "saved": "2027-01-02T04:19:32.325Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -341,6 +341,15 @@
    "sp": 8.5,
    "fair": 15.36,
    "rating": 86.24
+  },
+  "Geelong|7|ITSAYES": {
+   "on": 1,
+   "t": 1798863569299,
+   "name": "It's A Yes",
+   "tab": 9,
+   "sp": 7.5,
+   "fair": 16.08,
+   "rating": 86.11
   }
  }
 }
