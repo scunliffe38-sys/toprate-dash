@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T07:23:44.891Z",
+ "saved": "2027-01-02T07:24:37.700Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -831,6 +831,15 @@
    "sp": 5.5,
    "fair": 6.86,
    "rating": 82.83
+  },
+  "Cranbourne|7|EMANATING": {
+   "on": 1,
+   "t": 1798874674384,
+   "name": "Emanating",
+   "tab": 11,
+   "sp": 6,
+   "fair": 11.66,
+   "rating": 81.38
   }
  }
 }
