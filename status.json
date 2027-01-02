@@ -1,19 +1,19 @@
 {
- "started": "2027-01-02T16:01:33",
+ "started": "2027-01-02T17:45:31",
  "dates": [
   "2027-01-02",
   "2027-01-03",
   "2027-01-04",
   "2027-01-05"
  ],
- "reason": "Geelong Good 4 -> Good 3; Eagle Farm Good 4 -> Good 3",
+ "reason": "Gundagai scratched R6 #13",
  "status": "ok",
  "acceptors": 1337,
  "rider_share": 0.99,
  "extract_max_date": "2027-01-05",
  "card_source": "toprate",
  "extract": "2027-01-01T21:25:46+00:00",
- "finished": "2027-01-02T16:26:56",
+ "finished": "2027-01-02T18:09:13",
  "going": {
   "Eagle Farm": "Good 3",
   "Gawler": "Good 4",
@@ -28,7 +28,7 @@
   "Kembla Grange": "Good 4",
   "Toowoomba": "Good 4"
  },
- "scratchings": 281,
+ "scratchings": 282,
  "dashboard": "toprate_week_v2_2027-01-02.html",
- "fingerprint": "9c7ea87ff172"
+ "fingerprint": "57a448fbe079"
 }
