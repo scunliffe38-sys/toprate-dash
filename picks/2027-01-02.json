@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:37:38.076Z",
+ "saved": "2027-01-02T04:38:04.641Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -489,6 +489,51 @@
    "sp": 2.6,
    "fair": 4.41,
    "rating": 98.01
+  },
+  "Randwick|9|HORSESHOEHILL": {
+   "on": 1,
+   "t": 1798864681641,
+   "name": "Horseshoe Hill",
+   "tab": 4,
+   "sp": 2.15,
+   "fair": 3.26,
+   "rating": 97.13
+  },
+  "Randwick|9|LIGHTNINGGLORY": {
+   "on": 1,
+   "t": 1798864681641,
+   "name": "Lightning Glory",
+   "tab": 6,
+   "sp": 6,
+   "fair": 3.57,
+   "rating": 96.9
+  },
+  "Randwick|9|NEPOBABY": {
+   "on": 1,
+   "t": 1798864681641,
+   "name": "Nepo Baby",
+   "tab": 1,
+   "sp": 5.5,
+   "fair": 5.19,
+   "rating": 95.94
+  },
+  "Randwick|9|JELLICIOUS": {
+   "on": 1,
+   "t": 1798864681641,
+   "name": "Jellicious",
+   "tab": 16,
+   "sp": 6.5,
+   "fair": 13.74,
+   "rating": 93.44
+  },
+  "Randwick|9|SUPERNORWEST": {
+   "on": 1,
+   "t": 1798864681641,
+   "name": "Super Norwest",
+   "tab": 14,
+   "sp": 26,
+   "fair": 57.11,
+   "rating": 89.85
   }
  }
 }
