@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:44:42.272Z",
+ "saved": "2027-01-02T04:45:51.934Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -633,6 +633,15 @@
    "sp": 13,
    "fair": 14.77,
    "rating": 89.1
+  },
+  "Eagle Farm|8|ACACIARIDGE": {
+   "on": 1,
+   "t": 1798865148782,
+   "name": "Acacia Ridge",
+   "tab": 7,
+   "sp": 26,
+   "fair": 52.05,
+   "rating": 85.87
   }
  }
 }
