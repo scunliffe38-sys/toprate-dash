@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:20:45.560Z",
+ "saved": "2027-01-02T04:20:59.083Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -449,6 +449,15 @@
    "sp": 12,
    "fair": 19.51,
    "rating": 90.8
+  },
+  "Geelong|10|SUNRISE": {
+   "on": 1,
+   "t": 1798863656025,
+   "name": "Sunrise",
+   "tab": 6,
+   "sp": 26,
+   "fair": 47.57,
+   "rating": 88.39
   }
  }
 }
