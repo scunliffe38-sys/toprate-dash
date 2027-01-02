@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:19:32.325Z",
+ "saved": "2027-01-02T04:20:09.804Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -350,6 +350,42 @@
    "sp": 7.5,
    "fair": 16.08,
    "rating": 86.11
+  },
+  "Geelong|8|TESTOFLOVE": {
+   "on": 1,
+   "t": 1798863603975,
+   "name": "Test Of Love",
+   "tab": 11,
+   "sp": 2.6,
+   "fair": 2.23,
+   "rating": 100.43
+  },
+  "Geelong|8|AFTERMATH": {
+   "on": 1,
+   "t": 1798863605171,
+   "name": "Aftermath",
+   "tab": 5,
+   "sp": 9,
+   "fair": 5.49,
+   "rating": 97.96
+  },
+  "Geelong|8|PRESSER": {
+   "on": 1,
+   "t": 1798863606003,
+   "name": "Presser",
+   "tab": 3,
+   "sp": 6.5,
+   "fair": 6.18,
+   "rating": 97.59
+  },
+  "Geelong|8|ROADCONE": {
+   "on": 1,
+   "t": 1798863606717,
+   "name": "Roadcone",
+   "tab": 9,
+   "sp": 6.5,
+   "fair": 18.91,
+   "rating": 94.6
   }
  }
 }
