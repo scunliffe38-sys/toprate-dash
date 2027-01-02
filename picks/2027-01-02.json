@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:24:40.569Z",
+ "saved": "2027-01-02T04:36:39.913Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -453,6 +453,24 @@
    "sp": 26,
    "fair": 47.57,
    "rating": 88.39
+  },
+  "Randwick|7|ARANTU": {
+   "on": 1,
+   "t": 1798864596805,
+   "name": "Arantu",
+   "tab": 11,
+   "sp": 2.3,
+   "fair": 2.49,
+   "rating": 95.34
+  },
+  "Randwick|7|KOKATAHI": {
+   "on": 1,
+   "t": 1798864596805,
+   "name": "Kokatahi",
+   "tab": 5,
+   "sp": 5,
+   "fair": 4.77,
+   "rating": 93.55
   }
  }
 }
