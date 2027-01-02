@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T07:23:25.466Z",
+ "saved": "2027-01-02T07:23:32.038Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -786,6 +786,24 @@
    "sp": 6.5,
    "fair": 6.95,
    "rating": 79.75
+  },
+  "Cranbourne|6|WATTONEARTH": {
+   "on": 1,
+   "t": 1798874607376,
+   "name": "Watt On Earth",
+   "tab": 5,
+   "sp": 4,
+   "fair": 7.38,
+   "rating": 79.58
+  },
+  "Cranbourne|6|DISSIDENTWOODS": {
+   "on": 1,
+   "t": 1798874608830,
+   "name": "Dissident Woods",
+   "tab": 2,
+   "sp": 6.5,
+   "fair": 8.27,
+   "rating": 79.25
   }
  }
 }
