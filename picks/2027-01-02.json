@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:38:52.096Z",
+ "saved": "2027-01-02T04:42:04.944Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -579,6 +579,33 @@
    "sp": 16,
    "fair": 47.61,
    "rating": 87.07
+  },
+  "Eagle Farm|7|WITHOUTPARALLEL": {
+   "on": 1,
+   "t": 1798864919262,
+   "name": "Without Parallel",
+   "tab": 14,
+   "sp": 8,
+   "fair": 4.56,
+   "rating": 97.03
+  },
+  "Eagle Farm|7|SAVAGERYVIBE": {
+   "on": 1,
+   "t": 1798864920371,
+   "name": "Savagery Vibe",
+   "tab": 1,
+   "sp": 2.5,
+   "fair": 5.11,
+   "rating": 96.73
+  },
+  "Eagle Farm|7|SWORDOFLEGACY": {
+   "on": 1,
+   "t": 1798864921617,
+   "name": "Sword Of Legacy",
+   "tab": 9,
+   "sp": 6.5,
+   "fair": 9.79,
+   "rating": 95.12
   }
  }
 }
