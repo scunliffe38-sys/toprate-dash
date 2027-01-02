@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T06:58:41.241Z",
+ "saved": "2027-01-02T06:58:45.076Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -759,6 +759,15 @@
    "sp": 6,
    "fair": 8.75,
    "rating": 80.54
+  },
+  "Cranbourne|6|XTRASTYLISH": {
+   "on": 1,
+   "t": 1798873122044,
+   "name": "Xtra Stylish",
+   "tab": 7,
+   "sp": 6,
+   "fair": 4.08,
+   "rating": 81.34
   }
  }
 }
