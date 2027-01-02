@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T07:23:32.038Z",
+ "saved": "2027-01-02T07:23:38.023Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -804,6 +804,24 @@
    "sp": 6.5,
    "fair": 8.27,
    "rating": 79.25
+  },
+  "Cranbourne|7|ALPRANCER": {
+   "on": 1,
+   "t": 1798874613262,
+   "name": "Al Prancer",
+   "tab": 2,
+   "sp": 8,
+   "fair": 6.2,
+   "rating": 83.06
+  },
+  "Cranbourne|7|LOTSOFTIME": {
+   "on": 1,
+   "t": 1798874614984,
+   "name": "Lots Of Time",
+   "tab": 5,
+   "sp": 5,
+   "fair": 6.28,
+   "rating": 83.04
   }
  }
 }
