@@ -1,19 +1,19 @@
 {
- "started": "2027-01-02T12:01:50",
+ "started": "2027-01-02T13:01:53",
  "dates": [
   "2027-01-02",
   "2027-01-03",
   "2027-01-04",
   "2027-01-05"
  ],
- "reason": "Esperance scratched R7 #6",
+ "reason": "Gundagai scratched R1 #4; Randwick scratched R3 #8",
  "status": "ok",
  "acceptors": 1337,
  "rider_share": 0.99,
  "extract_max_date": "2027-01-05",
  "card_source": "toprate",
  "extract": "2027-01-01T21:25:46+00:00",
- "finished": "2027-01-02T12:24:58",
+ "finished": "2027-01-02T13:25:13",
  "going": {
   "Eagle Farm": "Good 4",
   "Gawler": "Good 4",
@@ -28,7 +28,7 @@
   "Kembla Grange": "Good 4",
   "Toowoomba": "Good 4"
  },
- "scratchings": 277,
+ "scratchings": 279,
  "dashboard": "toprate_week_v2_2027-01-02.html",
- "fingerprint": "628793c47309"
+ "fingerprint": "f7da6487fe72"
 }
