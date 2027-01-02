@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T02:33:04.265Z",
+ "saved": "2027-01-02T02:33:08.715Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -238,6 +238,15 @@
    "sp": 5.5,
    "fair": 4.25,
    "rating": 91.27
+  },
+  "Randwick|4|JUSTMAZ": {
+   "on": 1,
+   "t": 1798857185681,
+   "name": "Just Maz",
+   "tab": 11,
+   "sp": 6,
+   "fair": 5.01,
+   "rating": 90.85
   }
  }
 }
