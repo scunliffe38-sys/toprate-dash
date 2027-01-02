@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T07:23:01.610Z",
+ "saved": "2027-01-02T07:23:19.278Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -752,8 +752,13 @@
    "rating": 81.74
   },
   "Cranbourne|5|VERYTORQUEE": {
-   "on": 0,
-   "t": 1798874578578
+   "on": 1,
+   "t": 1798874596227,
+   "name": "Very Torquee",
+   "tab": 7,
+   "sp": 6,
+   "fair": 8.75,
+   "rating": 80.54
   },
   "Cranbourne|6|XTRASTYLISH": {
    "on": 1,
