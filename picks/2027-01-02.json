@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T02:33:29.920Z",
+ "saved": "2027-01-02T02:33:43.206Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -269,6 +269,15 @@
    "sp": 10,
    "fair": 10.05,
    "rating": 92.33
+  },
+  "Randwick|5|POISENPOINT": {
+   "on": 1,
+   "t": 1798857220167,
+   "name": "Poisen Point",
+   "tab": 4,
+   "sp": 26,
+   "fair": 19.59,
+   "rating": 90.78
   }
  }
 }
