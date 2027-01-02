@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:20:33.275Z",
+ "saved": "2027-01-02T04:20:37.444Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -431,6 +431,15 @@
    "sp": 1.85,
    "fair": 1.74,
    "rating": 97.46
+  },
+  "Geelong|10|STOLIBOLLI": {
+   "on": 1,
+   "t": 1798863634404,
+   "name": "Stoli Bolli",
+   "tab": 3,
+   "sp": 5.5,
+   "fair": 6.44,
+   "rating": 93.8
   }
  }
 }
