@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:42:35.600Z",
+ "saved": "2027-01-02T04:42:51.730Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -615,6 +615,15 @@
    "sp": 3.2,
    "fair": 5.38,
    "rating": 91.72
+  },
+  "Eagle Farm|8|SPICYMISS": {
+   "on": 1,
+   "t": 1798864968492,
+   "name": "Spicy Miss",
+   "tab": 11,
+   "sp": 5,
+   "fair": 3.32,
+   "rating": 92.91
   }
  }
 }
