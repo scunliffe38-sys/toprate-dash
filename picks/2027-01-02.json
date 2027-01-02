@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T07:23:19.278Z",
+ "saved": "2027-01-02T07:23:25.466Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -768,6 +768,24 @@
    "sp": 6,
    "fair": 4.08,
    "rating": 81.34
+  },
+  "Cranbourne|6|BRICKENDON": {
+   "on": 1,
+   "t": 1798874602280,
+   "name": "Brickendon",
+   "tab": 1,
+   "sp": 7,
+   "fair": 6.66,
+   "rating": 79.89
+  },
+  "Cranbourne|6|WONDERINGSPIRIT": {
+   "on": 1,
+   "t": 1798874604955,
+   "name": "Wondering Spirit",
+   "tab": 6,
+   "sp": 6.5,
+   "fair": 6.95,
+   "rating": 79.75
   }
  }
 }
