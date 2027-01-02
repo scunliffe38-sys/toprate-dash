@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T02:33:48.683Z",
+ "saved": "2027-01-02T04:17:31.892Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -296,6 +296,15 @@
    "sp": 5,
    "fair": 8.08,
    "rating": 93.59
+  },
+  "Geelong|7|DRAMATICUS": {
+   "on": 1,
+   "t": 1798863448736,
+   "name": "Dramaticus",
+   "tab": 5,
+   "sp": 19,
+   "fair": 15.25,
+   "rating": 86.25
   }
  }
 }
