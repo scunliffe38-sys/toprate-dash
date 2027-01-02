@@ -1,34 +1,23 @@
 {
- "started": "2027-01-02T21:45:23",
+ "started": "2027-01-03T03:13:20",
  "dates": [
-  "2027-01-02",
   "2027-01-03",
   "2027-01-04",
   "2027-01-05"
  ],
- "reason": "Toowoomba scratched R6 #8/10",
+ "reason": "overnight harvest",
  "status": "ok",
- "acceptors": 1337,
- "rider_share": 0.99,
+ "acceptors": 775,
+ "rider_share": 1.0,
  "extract_max_date": "2027-01-05",
  "card_source": "toprate",
- "extract": "2027-01-01T21:25:46+00:00",
- "finished": "2027-01-02T22:08:52",
+ "extract": "2027-01-02T16:10:28+00:00",
+ "finished": "2027-01-03T04:44:07",
  "going": {
-  "Eagle Farm": "Good 3",
-  "Gawler": "Good 4",
-  "Geelong": "Good 3",
-  "Mackay": "Soft 7",
-  "Randwick": "Good 4",
-  "Cranbourne": "Good 4",
-  "Fannie Bay": "Good",
-  "Esperance": "Good 4",
-  "Gilgandra": "Good 4",
-  "Gundagai": "Good 4",
-  "Kembla Grange": "Good 4",
-  "Toowoomba": "Good 4"
+  "Albany": "Soft 5",
+  "Ascot": "Soft 5"
  },
- "scratchings": 286,
- "dashboard": "toprate_week_v2_2027-01-02.html",
- "fingerprint": "f6f9884779b7"
+ "scratchings": 0,
+ "dashboard": "toprate_week_v2_2027-01-03.html",
+ "fingerprint": "f1ac4c7da8d4"
 }
