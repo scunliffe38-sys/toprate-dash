@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "saved": "2027-01-02T04:17:50.052Z",
+ "saved": "2027-01-02T04:19:28.435Z",
  "picks": {
   "Geelong|3|THEECSTACY": {
    "on": 1,
@@ -314,6 +314,33 @@
    "sp": 10,
    "fair": 10.5,
    "rating": 87.28
+  },
+  "Geelong|7|HEIWANATAMASHI": {
+   "on": 1,
+   "t": 1798863563463,
+   "name": "Heiwana Tamashi",
+   "tab": 6,
+   "sp": 4.6,
+   "fair": 6.48,
+   "rating": 88.63
+  },
+  "Geelong|7|LOFTYTHOUGHTS": {
+   "on": 1,
+   "t": 1798863564284,
+   "name": "Lofty Thoughts",
+   "tab": 3,
+   "sp": 5.5,
+   "fair": 6.11,
+   "rating": 88.79
+  },
+  "Geelong|7|VIVACISSIMO": {
+   "on": 1,
+   "t": 1798863565253,
+   "name": "Vivacissimo",
+   "tab": 11,
+   "sp": 8.5,
+   "fair": 15.36,
+   "rating": 86.24
   }
  }
 }
